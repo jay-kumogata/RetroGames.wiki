@@ -32,6 +32,8 @@ octoはalgol系の記法を用いて、アセンブリ言語を記述しやす�
 まず、pongのサンプルを開いてみましょう。
 cf. https://johnearnest.github.io/Octo/index.html?key=jI2EPcN9
 
+![](https://raw.githubusercontent.com/jay-kumogata/Nostalgia/main/octo/screenshots/pong04.png)
+
 pongという古いゲームが動き出すので、左上の×を押してください。
 謎のカラフルなコードが表示されましたか。
 中身は説明せずに、動かしてみましょう。（リストよりランです。）
@@ -42,3 +44,13 @@ pongという古いゲームが動き出すので、左上の×を押してく�
 そして、左上の×を押すと、元の画面に戻ります。
 はい。それだけのコードです。
 
+次に、コードを説明していきます。
+
+	61 : main
+	62   va := 2  # Set left player X coord.
+	63   vb := 12 # Set left player Y coord.
+	64   vc := 63 # Set right player X coord.
+	65   vd := 12 # Set right player Y coord.
+
+octoでは、mainは特別なラベルです。
+コードは、ここを起点にして動作します。
