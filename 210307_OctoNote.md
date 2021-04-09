@@ -17,7 +17,8 @@ cf. https://johnearnest.github.io/Octo/index.html?key=yGBhxexA
 
 ### 2021-03-12
 
-Octoアセンブリ言語のサンプルゲームDeep8のキャラクタとタイトルを変更した新作ゲームが完成しました。アマビエがお札を投げて疫病を退散させるゲームです。疫病の日本上陸を阻止してください。A/S/Dキーか、←/↓/→キーで操作できます。#chip8 #octo #アマビエ cf. https://johnearnest.github.io/Octo/index.html?key=yGBhxexA
+Octoアセンブリ言語のサンプルゲームDeep8のキャラクタとタイトルを変更した新作ゲームが完成しました。アマビエがお札を投げて疫病を退散させるゲームです。疫病の日本上陸を阻止してください。A/S/Dキーか、←/↓/→キーで操作できます。#chip8 #octo #アマビエ 
+cf. https://johnearnest.github.io/Octo/index.html?key=yGBhxexA
 
 ### 2021-03-13
 
@@ -29,7 +30,8 @@ Octoアセンブリ言語のサンプルゲームDeep8のキャラクタとタ�
 
 ### 2021-03-15
 
-A new game has been completed by changing characters  of a sample game of the Octo language. It is a game in which Amabie throws Ofuda to disperse the plagues. Stop them from landing in Japan. It can be operated with the A / S / D keys. #chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=rW3O5zrM
+A new game has been completed by changing characters  of a sample game of the Octo language. It is a game in which Amabie throws Ofuda to disperse the plagues. Stop them from landing in Japan. It can be operated with the A / S / D keys. #chip8 #octo 
+cf. https://johnearnest.github.io/Octo/index.html?key=rW3O5zrM
 
 Please refer to the following URLs for Amabie(*1) and Ofuda(*2). Now in Japan, Amabie has been a character to overcome the COVID-19. I hope it will subside and the Tokyo Olympics will be held.
 - (*1) https://en.wikipedia.org/wiki/Amabie
@@ -37,11 +39,12 @@ Please refer to the following URLs for Amabie(*1) and Ofuda(*2). Now in Japan, A
 
 ### 2021-03-16
 
-ドット絵を描いたのいつぶりだろう。アマビエのお墓は結構うまく描けたかな。1984年頃に、PC-1245でマンホールライクなゲームを作った時以来かな。
+ドット絵を描いたのいつぶりだろう。アマビエのお墓は結構うまく描けたかな。1984年頃に、SHARP PC-1245でマンホールライクなゲームを作った時以来かな。
 
 ### 2021-03-17
 
-The pong was ported (notation conversion). I just changed the assembly language to octo notation. Refactoring will improve the readability, but I'm tired, so that's it. I'm also familiar with octo notation, so I will consider an original game. #chip8 cf. https://johnearnest.github.io/Octo/index.html?key=973uE4zV
+The pong was ported (notation conversion). I just changed the assembly language to octo notation. Refactoring will improve the readability, but I'm tired, so that's it. I'm also familiar with octo notation, so I will consider an original game. #chip8 
+cf. https://johnearnest.github.io/Octo/index.html?key=973uE4zV
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/pong03.png)
 
@@ -71,14 +74,14 @@ The pong was ported (notation conversion). I just changed the assembly language 
 
 ### 2021-04-04
 
-vbrixをoctoに移植(記法変換)しはじめる。
-vbrixは垂直型ブロック崩しで、案外面白いゲームだ。
+chip8向けの垂直型ブロック崩し
+[vbirx](https://github.com/badlogic/chip8/blob/master/roms/sources/VBRIX.SRC)
+をoctoに移植(記法変換)しはじめる。
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/vbrix01.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/vbrix04.png)
 
 chip8のアセンブリ言語とocto言語の対応(一部)は、次の通り。
-chip8のアセンブリ言語も複数の記法あるようで、ソースコードで微妙に異なる。
 
 | アセンブリ言語 | octo言語 |
 |---------------|----------|
@@ -89,9 +92,14 @@ chip8のアセンブリ言語も複数の記法あるようで、ソースコー
 | jmp label | jump label |
 | jsr label | label |
 
+chip8のアセンブリ言語も複数の記法あるようで、ソースコードで微妙に異なる。
+
 ### 2021-04-07
 
-[vbrix](https://johnearnest.github.io/Octo/index.html?key=drtrCk7o)が完成する。
+octo版vbrixが完成した。
+cf. https://johnearnest.github.io/Octo/index.html?key=drtrCk7o
+
+特に、下記の処理は興味深い。
 - ボールとブロックの衝突を検知すると、どのブロックに衝突したかをXY座標を3で割り論理的な座標を求める（192行から199行まで）
 - さらに論理的な座標を3倍して物理的な座標を求めて、その座標のブロックを消している（200行から209行まで）
 
