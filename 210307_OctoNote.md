@@ -10,6 +10,12 @@
 octoというchip8開発環境を発見して，最近遊んでる．まず，pongを移植(記法変換)しているとこ．
 cf. https://johnearnest.github.io/Octo/
 
+### 2021-03-08
+
+pongの移植(記法変換)ができた．アセンブリ言語をocto記法に変更しただけ．リファクタリングすると見通しがよくなると想像するが，疲れたので，ここまで．octo記法にも習熟したので，オリジナルゲームを検討するか．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/pong02.png)
+
 ### 2021-03-11
 
 octoアセンブリ言語のサンプルdeep8のキャラクタとタイトルを変更しただけの新作ゲームができました．アマビエがお札で疫病を退散させるゲームです．疫病の日本上陸を阻止してください．A/S/Dキーか，←/↓/→キーで操作できます．#chip8 #レトロゲーム #RetroGaming 
