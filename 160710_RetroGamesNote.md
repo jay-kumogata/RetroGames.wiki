@@ -18,7 +18,7 @@ oh, god. ドンキーコングは，本日が35回目のお誕生日です．
 
 ### 2016-07-14
 
-Breakout, Atari, cf. https://youtu.be/IpVIufJ4qoU , 1976.
+Breakout, Atari, https://youtu.be/IpVIufJ4qoU , 1976.
 
 ### 2016-07-16
 
@@ -26,7 +26,7 @@ pokemon goより小さいファミコンの方が欲しいです．
 
 ### 2016-09-4
 
-Space Invaders Part2, Taito, cf. https://youtu.be/kR2fjwr-TzA , 1979.
+Space Invaders Part2, Taito, https://youtu.be/kR2fjwr-TzA , 1979.
 
 ### 2016-09-19
 
@@ -50,7 +50,7 @@ BBCニュース - 任天堂ゲーム機: 写真で綴るその歴史　RT: BBC N
 
 ### 2017-01-22
 
-あそぶ！ゲーム展にて，「ゼビウス」製作チームの対談配信中．「スクロールするゲームで，（コナミのスクランブルのように）上下を撃ち分けるゲームが流行る」というマーケッティングの情報で開発したという逸話が面白いです．必見．cf. http://channel2.skipcity.jp/popup/?md=mus_asbgmtn2xvszdnk_960x540&mw=560&mh=315 
+あそぶ！ゲーム展にて，「ゼビウス」製作チームの対談配信中．「スクロールするゲームで，（コナミのスクランブルのように）上下を撃ち分けるゲームが流行る」というマーケッティングの情報で開発したという逸話が面白いです．必見．http://channel2.skipcity.jp/popup/?md=mus_asbgmtn2xvszdnk_960x540&mw=560&mh=315 
 
 
 ### 2017-02-04
@@ -97,7 +97,7 @@ Lode Runner懐かしい．#TBT
 
 ### 2018-05-01
 
-復刻ブームですね．RT: カシオの「ゲーム電卓」，復刻人気で在庫切れ　再生産へ（ITmedia NEWS） - Yahoo!ニュース cf. https://headlines.yahoo.co.jp/hl?a=20180501-00000049-zdn_n-prod 
+復刻ブームですね．RT: カシオの「ゲーム電卓」，復刻人気で在庫切れ　再生産へ（ITmedia NEWS） - Yahoo!ニュース https://headlines.yahoo.co.jp/hl?a=20180501-00000049-zdn_n-prod 
 
 ### 2018-05-19
 
@@ -164,8 +164,8 @@ haskellで書かれたエミュレータ登場．hnesという名前．ゲーム
 
 ### 2018-07-28
 
-- 【ゆっくり解説】しくじり企業 Chapter15 ～アタリ（Atari）～ cf. https://youtu.be/8zw5jh4Lkfo  
-- 【ゆっくり解説】しくじり企業 Chapter03 ～コンパイル～ cf. https://youtu.be/lxDzwNPXH-Q  
+- 【ゆっくり解説】しくじり企業 Chapter15 ～アタリ（Atari）～ https://youtu.be/8zw5jh4Lkfo  
+- 【ゆっくり解説】しくじり企業 Chapter03 ～コンパイル～ https://youtu.be/lxDzwNPXH-Q  
 
 ### 2019-09-15
 
@@ -230,8 +230,8 @@ NintendoSwitchの出来損ないみたいなゲーム機．君の名はという
 Best NAMCO Arcade Games || TR Old School Gamer Collection youtu.be/yh8WzBIXoqc
 
 あの時代のnamcoに名作が多い理由について，これまでの研究で言われていることは2点ある．
-1. 1) atari社で開発された，スプライト技術等の先進的な表現手段を，(少なくとも日本では)独占的に利用できたこと
-1. 2) 各社ともinvader後のヒット作を模索していたが，どのようなゲームが広く受け入れられるか，十分に理解できておらず，多種多様なゲームが作られた．その中で優れたものは，大ヒットとなった
+- 1) atari社で開発された，スプライト技術等の先進的な表現手段を，(少なくとも日本では)独占的に利用できたこと
+- 2) 各社ともinvader後のヒット作を模索していたが，どのようなゲームが広く受け入れられるか，十分に理解できておらず，多種多様なゲームが作られた．その中で優れたものは，大ヒットとなった
 上記2点の仮説に基づいて，実証的なデータ(立命館大学インタビュー)を分析していけば，論文1本はかけそう．
 
 geebee / bombbeeは，atari社のbreak out(ブロック崩し)の影響を受けており，当時エレメカとして存在していたpinballの要素を取り入れている．また，taitoが開発したinvaderに対し，敵が飛翔して攻撃する要素を追加することで，galaxianやgaplusへ進化を遂げている．
@@ -249,10 +249,10 @@ pacmanについては，segaのheadonの影響を大きく受けていると考�
 ### 2020-04-12
 
 ゲームマシンアーカイブの1978年を読む．年初は，ブロック崩しゲームが散見される程度だが．9月15日号の1面下段に，株式会社タイトーの広告として登場．期待の新製品であることをうかがわせる．#gmarchive 
-cf. https://onitama.tv/gamemachine/pd
+https://onitama.tv/gamemachine/archive.html
 
 ゲームマシンアーカイブの1978年8月15日号の17面．話題のマシンとして，スペースインベーダーの紹介記事．すでに，「カラフルなバックスクリーンを使った，なかなかの傑作機である．」との記載あり．#gmarchive
-cf. https://onitama.tv/gamemachine/pd
+https://onitama.tv/gamemachine/archive.html
 
 ### 2020-04-12
 
@@ -261,7 +261,7 @@ cf. https://onitama.tv/gamemachine/pd
 ### 2020-04-13
 
 ゲームマシンアーカイブの1978年8月15日号の1面．スペースインベーダーが，タイトーの広告として登場．期待の新製品であることをうかがわせる．17面に話題のマシンとして紹介記事．「カラフルなバックスクリーンを使った，なかなかの傑作機である．」との記載．#gmarchive
-cf. https://onitama.tv/gamemachine/pd
+https://onitama.tv/gamemachine/archive.html
 
 ### 2020-04-15
 
@@ -298,13 +298,13 @@ PS5もXBOX ONEも結局PCアーキテクチャに．共用化でコスト削減�
 ### 2020-05-16
 
 ニチブツ本社潜入レポート「クレイジークライマー2000」（ファミ通Wave）
-cf. https://t.co/C7xmEq1OFu
+https://t.co/C7xmEq1OFu
 ニチブツ作品の版権は，ハムスター社が有している．一般作品はアーケードアーカイブスで遊べる．成人向け作品の版権も，同社が有していると推定されるが，経営戦略上も復刻は考えにくい（同社は東芝EMIのゲーム部門が母体）．ニチブツの歴史の過半を占めた作品が，やがて闇に葬り去られるのだろう．
 
 ### 2020-05-17
 
 新生SNKの最近の業績，実はとんでもなかったんだな．2015年7月期収益が18.1億円，2019年期収益99.2億円．5.5倍．主に中国市場だろうけど．米国や日本では達成できない数字．
-cf. https://irbank.net/E35134/pl
+https://irbank.net/E35134/pl
 
 ### 2020-05-22
 
@@ -366,7 +366,6 @@ cf. https://irbank.net/E35134/pl
 
 参考
 1) [横スクロール (コンピュータゲーム)](https://ja.wikipedia.org/wiki/%E6%A8%AA%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB_(%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%B2%E3%83%BC%E3%83%A0))
-
 2) [History of Computing: Video games - Golden Age](http://thocp.net/software/games)
 
 ### 2020-09-02
@@ -384,13 +383,12 @@ segaの場合，1981年にG80基板でスペースフューリーを出してた
 ### 2020-10-18
 
 立命館大学のオーラルヒストリーで当時の経営者や管理者層がなにを考えていたは，ほぼ記録されたと思う．当時現場にいた方々も，そろそろリタイア．次は，現場がなにをしていたかを記録する段階と考えていた．もし完遂されたら非常に重要な記録だろう．
-
-cf. https://note.com/legendharumi
+https://note.com/legendharumi
 
 ### 2020-10-20
 
 鬼滅の刃のゲームアプリを開発(販売ではない)しているのは，SOLEILという企業だった．詳しく知らないので，少し見てみると，創業者の方は，もともとテクモでDEAD OR ALIVEシリーズを担当されていたみたい．テクモもいろいろあったタイミングで創業したのだろう．
-cf. https://soleilgamestudios.com/jp/
+https://soleilgamestudios.com/jp/
 
 ### 2020-10-21
 
@@ -533,13 +531,13 @@ PCエンジンの R-TYPE1,2は，よく遊んだ気が．結局最後のボス�
 
 ### 2021-02-06
 
-何事も「普通」が一番です．得点: 23点/60点．偏差値: 43.6．人生の中で，偏差値50以下は初めてかも．/  おめでとうございます！ 「普通のセガファン」 に認定されました． cf. https://segatest.sega.com/segatest/share/jp/normal.html #SEGA60th #セガい共通テスト #SEGATEST
+何事も「普通」が一番です．得点: 23点/60点．偏差値: 43.6．人生の中で，偏差値50以下は初めてかも．/  おめでとうございます！ 「普通のセガファン」 に認定されました． https://segatest.sega.com/segatest/share/jp/normal.html #SEGA60th #セガい共通テスト #SEGATEST
 
 ### 2021-02-07
 
 バッグマン．1982年製．開発は，Valadon Automation社．米国での販売は，Stern 社．日本での販売は，タイトー社との記載あり(*1)．内容は，穴を掘り，宝物を集めるプラットフォーム・ゲームか．
 
-(*1) アミューズメント通信社: ゲームマシン, 1983年6月15日号, 27面, url: https://onitama.tv/gamemachine/pd
+(*1) アミューズメント通信社: ゲームマシン, 1983年6月15日号, 27面, https://onitama.tv/gamemachine/archive.html
 
 セガは，世界一のゲーム会社ではないかもしれないけど，世界一愛されているゲーム会社なのではないかと思う．これからはも，セガはセガであってほしい． / おめでとうございます！
 「普通のセガファン」 に認定されました．
@@ -608,7 +606,7 @@ TVで民間会社が月着陸船を飛ばす話をしている．NASAは，50年
 
 ### 2021-03-28
 
-以前中村氏本人が，「ドリカムとして英国に行ったが，最初全く相手にされなかった．その後，ソニックのサウンドを担当したことが知られると，対応が180度変わった（英国でのソニック人気はすごい）．」と語っていた．が，インタビューでは，言及がない．cf. https://www.famitsu.com/news/201111/10004982.html
+以前中村氏本人が，「ドリカムとして英国に行ったが，最初全く相手にされなかった．その後，ソニックのサウンドを担当したことが知られると，対応が180度変わった（英国でのソニック人気はすごい）．」と語っていた．が，インタビューでは，言及がない．https://www.famitsu.com/news/201111/10004982.html
 
 ### 2021-03-29
 
