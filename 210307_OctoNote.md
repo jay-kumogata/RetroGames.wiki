@@ -106,4 +106,9 @@ cf. https://johnearnest.github.io/Octo/index.html?key=drtrCk7o
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/vbrix01.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/vbrix04.png)
 
+### 2021-04-09
+
+SuperChip8って，よくわかってなかったけど，hires命令で，高解像度(128x64)に切り替わって，16x16スプライトが使えるみたい．
+なんかShootingとか作れるかな．
+
 以上
