@@ -22,10 +22,36 @@ emacs環境を整えて，haskell modeを最新化．.emacs.d/init.elにいろ�
 
 ### 2021-05-01
 
+純粋関数型で状態遷移を記載しようとすると，
+
+	next_state1,...,n = now_state1,...,n
+	where
+	  next_state1 = update_state1 ( now_state1 )
+	  ...
+	  next_staten = update_staten ( now_staten )
+
+みたいになって，同じよう更新処理(update_state1,...,n)を何度も書かないといけない．
+
+具体的には，
+
+- 次の状態での隕石を計算するロジック
+- 次の状態での点数を計算するロジック
+
+が，ほぼ同じなのだが，一緒には記載できなかった．計算を
+
+- ラムダ計算と捉えるか，
+- チューリング機械と捉えるかで，
+
+直感的な記述が違うのだろうなといつも思うわけです．数式で考える人にいいのかな．
+
 Atari Asteroids 参考
 - [Golden age of arcade video games](https://en.wikipedia.org/wiki/Golden_age_of_arcade_video_games)
 - [Atari Asteroids](https://t-lcarchive.org/atari-asteroids/)
 - [Atari Asteroids: Creating a Vector Arcade Classic](https://arcadeblogger.com/2018/10/24/atari-asteroids-creating-a-vector-arcade-classic/)
+
+### 2021-05-03
+
+ステイホーム連休DAY3．昨日は1日中寝てしまった．1990年代後半に，NY観光したことがあり，1日だけ大雪が嵐のようになって，仕方ないのでホテルで1日寝てたことを思い出した．1泊200ドルぐらいだったから，もったいなかったけど，いい思い出かも．その時も疲れたんだけど，1日寝たら元気になった．
 
 ___
 Copyright (c) 2021 Kumogata Jay. All Rights Reserved.
