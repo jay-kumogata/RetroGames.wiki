@@ -20,6 +20,10 @@ emacs環境を整えて，haskell modeを最新化．.emacs.d/init.elにいろ�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/asteroids/screenshots/asteroids02.png)
 
+### 2021-04-30
+
+Atari社Asteroidsのhaskell実装．点数ロジックを追加，隕石を分裂させたら100点，消滅させたら500点にしてみた．何もないよりも，点数が増える方がやる気が出ることが分かった．IOモナドを使わなと副作用が書けなくて，結局同じことを2度も3度も書くことに．haskellには，IOモナドが必須かなと．
+
 ### 2021-05-01
 
 純粋関数型で状態遷移を記載しようとすると，
@@ -38,7 +42,6 @@ emacs環境を整えて，haskell modeを最新化．.emacs.d/init.elにいろ�
 - 次の状態での点数を計算するロジック
 
 が，ほぼ同じなのだが，一緒には記載できなかった．計算を
-
 - ラムダ計算と捉えるか，
 - チューリング機械と捉えるかで，
 
@@ -49,9 +52,24 @@ Atari Asteroids 参考
 - [Atari Asteroids](https://t-lcarchive.org/atari-asteroids/)
 - [Atari Asteroids: Creating a Vector Arcade Classic](https://arcadeblogger.com/2018/10/24/atari-asteroids-creating-a-vector-arcade-classic/)
 
+### 2021-05-02
+
+真夜中に目が覚めてしまったので，少しウォーキング．9月まではコードを書くのをやることに（禁コーディング）．ということで，ここまでの[成果](https://github.com/jay-kumogata/Nostalgia/tree/main/asteroids)をgithubに上げました．[開発記](https://github.com/jay-kumogata/Nostalgia/wiki/210427_AsteroidsNote)もwikiに上げました．そして，ステイホーム連休もDAY2に．
+
 ### 2021-05-03
 
 ステイホーム連休DAY3．昨日は1日中寝てしまった．1990年代後半に，NY観光したことがあり，1日だけ大雪が嵐のようになって，仕方ないのでホテルで1日寝てたことを思い出した．1泊200ドルぐらいだったから，もったいなかったけど，いい思い出かも．その時も疲れたんだけど，1日寝たら元気になった．
+
+### 2021-05-04
+
+ステイホーム連休DAY4．動かし方を書いておきますね．
+
+	> (gitの方から適当にdownload / cloneします)
+	> stack install gloss
+	> stack ghc Asteroids.hs
+	> ./Asteroids.exe
+
+左クリックで弾を撃って，隕石を分裂させていきましょう．小さな隕石は消滅させられます．隕石にあたるとゲームオーバー．右クリックでリプレイです．
 
 ___
 Copyright (c) 2021 Kumogata Jay. All Rights Reserved.
