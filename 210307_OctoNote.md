@@ -19,11 +19,6 @@ pongの移植(記法変換)ができた．アセンブリ言語をocto記法に�
 このurlでつながるみたい．
 cf. https://johnearnest.github.io/Octo/index.html?key=jI2EPcN9
 
-### 2021-03-11
-
-octoアセンブリ言語のサンプルdeep8のキャラクタとタイトルを変更しただけの新作ゲームができました．アマビエがお札で疫病を退散させるゲームです．疫病の日本上陸を阻止してください．A/S/Dキーか，←/↓/→キーで操作できます．#chip8 #レトロゲーム #RetroGaming 
-cf. https://johnearnest.github.io/Octo/index.html?key=yGBhxexA
-
 ### 2021-03-12
 
 Octoアセンブリ言語のサンプルゲームDeep8のキャラクタとタイトルを変更した新作ゲームが完成しました．アマビエがお札を投げて疫病を退散させるゲームです．疫病の日本上陸を阻止してください．A/S/Dキーか，←/↓/→キーで操作できます．#chip8 #octo #アマビエ 
