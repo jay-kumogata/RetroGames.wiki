@@ -19,8 +19,8 @@ octoは，chip8を開発するための環境で，エディタやアセンブ�
 
 chip8についての説明は避けて通れません．
 さまざまな言語で開発されたchip8エミュレータの記事
-[1](https://qiita.com/yukinarit/items/4bdc821f1e46b0688d0d)
-[2](https://qiita.com/whisper0077/items/b87f9a346fdf522a40fa)
+[[1]](https://qiita.com/yukinarit/items/4bdc821f1e46b0688d0d)
+[[2]](https://qiita.com/whisper0077/items/b87f9a346fdf522a40fa)
 があります．
 
 これらの記事を読めば，概ね理解できると思います．
