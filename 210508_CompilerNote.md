@@ -80,4 +80,24 @@ project案
 
 【補足】Chip8にはスタックはあるのですが，リターンアドレスだけです(データスタックは存在しない)．ここでは，スタックをレジスタ(v0~ve)で代用しました．
 
+【参考】変換系コード(compiler.hsに追記)
+
+	-- Chip8命令(Octo記法)への変換系
+	  
+	data Op
+	  = Imm Int
+	  | Reg Int
+	  deriving (Show)
+	
+	data OctoCode
+	  = EXIT Op
+	  | LDR Op Op OctoCode
+	  | ADR Op Op OctoCode
+	  deriving (Show)
+
+	octo :: Code -> Int -> OctoCode
+	octo HALT r = EXIT (Reg (r-1))
+	octo (PUSH n c) r = (LDR (Reg r) (Imm n) (octo c (r+1)))
+	octo (ADD c) r = (ADR (Reg (r-2)) (Reg (r-1)) (octo c (r-1)))
+
 以上
