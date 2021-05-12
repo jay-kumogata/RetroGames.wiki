@@ -3,7 +3,7 @@
 ### 2021-05-08
 
 project案
-- chip8命令(octo記法)への射影(関数型言語の簡単な解釈系を，chip8命令に変換 / 面白くないので放置)
+- chip8命令(octo記法)への射影(関数型言語の簡単な翻訳系を，chip8命令に変換 / 面白くないので放置)
 
 ### 2021-05-09
 
@@ -99,5 +99,60 @@ project案
 	octo HALT r = EXIT (Reg (r-1))
 	octo (PUSH n c) r = (LDR (Reg r) (Imm n) (octo c (r+1)))
 	octo (ADD c) r = (ADR (Reg (r-2)) (Reg (r-1)) (octo c (r-1)))
+
+### 2021-05-12
+
+昨日の夜(今日の朝)に，Chip8コードをOcto記法で出力する系を書きました．コードはgithubの方に後日あげますが，宣言としては下記の通り．
+
+	octostr :: OctoCode -> [String]
+
+Chip8コードを入力すると，Octa記法でのStringリストで返却します．例えば，(続く)
+
+	> octostr (LDR (Reg 0) (Imm 1) (LDR (Reg 1) (Imm 3) (ADR (Reg 0) (Reg 1) (EXIT (Reg 0)))))
+	["v0 := 1","v1 := 3","v0 += v1","exit"]
+
+というように変換されます．Octo記法では，":="は代入を，"+="は加算をそれぞれ表しています．そして，最後に，(続く)
+
+	> mapM_ putStrLn ["v0 := 1","v1 := 3","v0 += v1","exit"]
+	v0 := 1
+	v1 := 3
+	v0 += v1
+	exit
+
+というようにOctoアセンブリ言語のコードが出力されます．ちなみに，putStrLnの型は，
+
+	> :t putStrLn
+	putStrLn :: String -> IO ()
+
+なので，mapではなくて，mapM_を使います(haskell，よくわからない)．
+
+これまでの成果をまとめると，
+
+	> mapM_ putStrLn (octostr (octo (comp (Add (Val 3) (Val 1))) 0))
+	v0 := 3
+	v1 := 1
+	v0 += v1
+	exit
+
+という翻訳系が作れます．ただ，octoの宣言を，
+
+	octo ::  Int -> Code -> OctoCode
+
+にすると，関数連接(.)でもう少しエレガントにかけるかもしれないです．
+
+【参考】出力系コード(compiler.hsに追記)
+
+	-- Octoアセンブリ言語の出力系
+	
+	tostr :: Op -> String
+	tostr (Imm n) = show n
+	tostr (Reg n) = "v" ++ (show n)
+	
+	octostr :: OctoCode -> [String]
+	octostr (EXIT op) = [ "exit" ]
+	octostr (LDR op1 op2 oc)
+	  = [ (tostr op1) ++ " := " ++ (tostr op2) ] ++ (octostr oc)
+	octostr (ADR op1 op2 oc)
+	  = [ (tostr op1) ++ " += " ++ (tostr op2) ] ++ (octostr oc)
 
 以上
