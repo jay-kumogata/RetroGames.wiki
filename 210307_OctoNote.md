@@ -121,7 +121,7 @@ SuperChip8って，よくわかってなかったのですが，hires命令で�
 
 ### 2021-07-04
 
-[ufo](https://github.com/badlogic/chip8/blob/master/roms/sources/UFO.SRC)もoctoアセンブリ言語に写経してみました．
+[ufo](https://github.com/badlogic/chip8/blob/master/roms/sources/UFO.SRC) もoctoアセンブリ言語に写経してみました．
 4(Qキー)と5(Wキー)，6(Eキー)で右/上/左にミサイルを発射，2種類のUFOを撃墜します．
 15発で何回UFOを撃墜できるかを競います．
 オリジナルでは，ラベル名がアドレス表記でしたが，意味が分かるラベル名に変更した結果，ソースリストの可読性は格段に向上しました．#chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=RoehWpc2
@@ -130,5 +130,9 @@ SuperChip8って，よくわかってなかったのですが，hires命令で�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ufo04.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ufo02.png)
+
+### 2021-08-09
+
+2021年7月に作成してたufoのソースリストとスクリーンショットを [GitHub](https://github.com/jay-kumogata/Nostalgia/tree/main/octo/) に上げました．[Wiki](https://github.com/jay-kumogata/Nostalgia/wiki/210307_OctoNote) にも追記しました．
 
 以上
