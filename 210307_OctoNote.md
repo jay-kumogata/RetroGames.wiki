@@ -140,4 +140,15 @@ SuperChip8って，よくわかってなかったのですが，hires命令で�
 
 2021年7月に作成してたufoのソースリストとスクリーンショットを [GitHub](https://github.com/jay-kumogata/Nostalgia/tree/main/octo/) に上げました．[Wiki](https://github.com/jay-kumogata/Nostalgia/wiki/210307_OctoNote) にも追記しました．
 
+### 2021-09-12
+
+[Octojam 8](https://itch.io/jam/octojam-8)ででサンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
+テーカン(現コーエーテクモゲームス)の名作スターフォースを意識しました．
+落下する隕石をひたすら避けてください．A/Dキーか，←/→キーで操作できます．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=YNwwrqEG
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge04.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge03.png)
+
 以上
