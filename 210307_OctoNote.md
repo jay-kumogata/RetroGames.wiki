@@ -142,7 +142,7 @@ SuperChip8って，よくわかってなかったのですが，hires命令で�
 
 ### 2021-09-12
 
-[Octojam 8](https://itch.io/jam/octojam-8)ででサンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
+[Octojam 8](https://itch.io/jam/octojam-8)でサンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
 テーカン(現コーエーテクモゲームス)の名作スターフォースを意識しました．
 落下する隕石をひたすら避けてください．A/Dキーか，←/→キーで操作できます．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=YNwwrqEG
 
@@ -150,5 +150,25 @@ SuperChip8って，よくわかってなかったのですが，hires命令で�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge04.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge03.png)
+
+### 2021-09-25
+
+[Octojam 8](https://itch.io/jam/octojam-8)というのは，octo/chip8のプログラムコンテストのようなものらしいです．
+これは，その[参加作品](https://twitter.com/TomRintjema/status/1441408350122483723)です．
+[2ツイート目](https://twitter.com/TomRintjema/status/1441408713558945799)に記述がありますが，ボールの動きが4方向だけでなく，8方向あり，リアルな表現がされているみたいです．
+Pong時代の伝統的なテクニックです．
+
+[Octojam 8](https://itch.io/jam/octojam-8)の[参加作品](https://twitter.com/TomRintjema/status/1441392001727959048)です．
+3D迷路です．
+最初に迷路データを作っておいて，現在位置と向いている方向で，壁を表示する or 壁を表示しないというアルゴリズムだと推測します．
+実装したことはないので，適当なコメントです．
+名作ブラックオニキスを思い出します．
+その後，ブラックオニキスの販売元BPSの社長は，任天堂支援を受けて，テトリスの版権を取得しました．
+富豪になりました．
+
+### 2021-10-03
+
+[3x4アルファベット](https://twitter.com/ajbkr/status/1312839042933850112)です．
+参考になります．
 
 以上
