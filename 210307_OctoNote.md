@@ -140,6 +140,20 @@ SuperChip8って，よくわかってなかったのですが，hires命令で�
 
 2021年7月に作成してたufoのソースリストとスクリーンショットを [GitHub](https://github.com/jay-kumogata/Nostalgia/tree/main/octo/) に上げました．[Wiki](https://github.com/jay-kumogata/Nostalgia/wiki/210307_OctoNote) にも追記しました．
 
+### 2021-08-14
+
+[snake](https://github.com/massung/CHIP-8/blob/master/games/sources/snake.c8)もoctoアセンブリ言語に写経してみました．
+蛇を操作して餌を食べる有名なゲームです．
+餌を食べるたびに蛇が長く成長します．
+W/S/A/Dキーで，上/下/左/右に移動します．
+ハッスル（1977年 / グレムリン）がオリジナルでしょうか．
+当時日電製PC-8001には，移植版が存在しました．#chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=s9lZRK2j
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/snake04.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/snake09.png)
+
 ### 2021-09-12
 
 [Octojam 8](https://itch.io/jam/octojam-8)で，サンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
