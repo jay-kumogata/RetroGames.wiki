@@ -181,7 +181,7 @@ CHIP8には，1/60秒毎にカウントアップするディレイタイマが�
 
 ### 2021-09-12
 
-[Octojam 8](https://itch.io/jam/octojam-8)で，サンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
+[Octojam8](https://itch.io/jam/octojam-8)で，サンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
 テーカン（現コーエーテクモゲームス）の名作スターフォースを意識しました．
 落下する隕石をひたすら避けてください．
 A/Dキーか，←/→キーで操作できます．
@@ -194,17 +194,28 @@ A/Dキーか，←/→キーで操作できます．
 
 ### 2021-09-25
 
-[Octojam 8](https://itch.io/jam/octojam-8)というのは，octo/chip8のプログラムコンテストのようなものらしいです．
+[Octojam8](https://itch.io/jam/octojam-8)というのは，octo/chip8のプログラムコンテストのようなものらしいです．
 これは，その[参加作品](https://twitter.com/TomRintjema/status/1441408350122483723)です．
 [2ツイート目](https://twitter.com/TomRintjema/status/1441408713558945799)に記述がありますが，ボールの動きが4方向だけでなく，8方向あり，リアルな表現がされているみたいです．
 Pong時代の伝統的なテクニックです．
 
-[Octojam 8](https://itch.io/jam/octojam-8)の[参加作品](https://twitter.com/TomRintjema/status/1441392001727959048)です．
+[Octojam8](https://itch.io/jam/octojam-8)の[参加作品](https://twitter.com/TomRintjema/status/1441392001727959048)です．
 3D迷路です．
 迷路データを最初に作成しておき，現在位置と進行方向で，壁を表示するアルゴリズムだと推測します．
 但し，実装はしたことがないので，適当なコメントです．
 この画面を見ていると，名作ブラックオニキスを思い出します．
 ブラックオニキスの販売元BSPの社長は，その後に任天堂の支援を受けて，テトリスの版権を取得して，富豪になりました．
+
+### 2021-09-29
+
+[boot](https://github.com/massung/CHIP-8/blob/master/games/sources/boot.c8)もoctoアセンブリ言語に写経してみました．
+元々はChip8エミュレータでイメージを指定しない時に表示されるデモです．
+オリジナルのロゴは「CHIP-8」だったのですが，3x4ピクセルのアルファベットで名前を描いてみました．
+mの文字は，3x4ピクセルでは表現できずに若干苦労．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=cYnRGjHz
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/boot02.png)
 
 ### 2021-10-03
 
