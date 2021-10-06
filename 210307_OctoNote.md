@@ -154,6 +154,18 @@ W/S/A/Dキーで，上/下/左/右に移動します．
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/snake04.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/snake09.png)
 
+### 2021-08-29
+
+[clock](https://github.com/massung/CHIP-8/blob/master/games/sources/clock.c8)もoctoアセンブリ言語に写経してみました．
+オーソドックスなデジタル時計デモです．
+CHIP8には，1/60秒毎にカウントアップするディレイタイマが内蔵されています．
+それを計数して，数字を表示しています．
+時計や迷路は，当時デモプログラムの定番でした．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=vYOgYUe-
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/clock03.png)
+
 ### 2021-09-12
 
 [Octojam 8](https://itch.io/jam/octojam-8)で，サンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
