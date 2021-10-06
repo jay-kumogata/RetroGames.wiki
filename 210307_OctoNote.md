@@ -166,6 +166,19 @@ CHIP8には，1/60秒毎にカウントアップするディレイタイマが�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/clock03.png)
 
+### 2021-09-01
+
+[maze](https://github.com/badlogic/chip8/blob/master/roms/sources/MAZE.SRC)もoctoアセンブリ言語に写経してみました．
+少し変わった迷路デモです．
+ビットマップで右向きと左向きの対角線を作成します．
+右向きの対角線には接続点が追加します．
+いずれかを乱数でタイル状に表示していくアルゴリズムです．
+時計や迷路は，当時デモプログラムの定番でした．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=2h3CGRrv
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/maze02.png)
+
 ### 2021-09-12
 
 [Octojam 8](https://itch.io/jam/octojam-8)で，サンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
