@@ -217,6 +217,18 @@ mの文字は，3x4ピクセルでは表現できずに若干苦労．#Chip8 #Oc
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/boot02.png)
 
+### 2021-10-02
+
+[Octojam8](https://itch.io/jam/octojam-8)でサンプルゲームとして紹介されているDodgeのキャラクタを変更してみました．
+ナムコ（現バンダイナムコ）の名作ゼビウスを意識しました．
+ソルバルウを操作して，ドームとピラミッドをひたすら避けてください．
+A/Dキーか，←/→キーで操作できます．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=RjDV5jpJ
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge15.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge16.png)
+
 ### 2021-10-03
 
 3x4ピクセルで[アルファベット](https://twitter.com/ajbkr/status/1312839042933850112)を表現しています．
