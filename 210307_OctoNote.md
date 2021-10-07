@@ -185,7 +185,7 @@ CHIP8には，1/60秒毎にカウントアップするディレイタイマが�
 テーカン（現コーエーテクモゲームス）の名作スターフォースを意識しました．
 落下する隕石をひたすら避けてください．
 A/Dキーか，←/→キーで操作できます．
-#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=0CkYAPo4
+#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=qRs0BFdX
 
 そして，最後にスクリーンショットです．
 
