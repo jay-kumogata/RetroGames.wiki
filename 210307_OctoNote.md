@@ -234,4 +234,9 @@ A/Dキーか，←/→キーで操作できます．#Chip8 #Octo cf. https://joh
 3x4ピクセルで[アルファベット](https://twitter.com/ajbkr/status/1312839042933850112)を表現しています．
 参考になります．
 
+### 2021-10-06
+
+- 7月頃からマイブーム（死語）になっていたOcto/Chip8で作ったゲームとスクリーンショットを[Github](https://github.com/jay-kumogata/Nostalgia/tree/main/octo)の方に上げました
+- [Wiki](https://github.com/jay-kumogata/Nostalgia/wiki/210307_OctoNote)も加筆しました
+
 以上
