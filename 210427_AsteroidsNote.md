@@ -76,11 +76,17 @@ Atari社Asteroidsのhaskell実装の続きです．点数ロジックを追加�
 ### 2021-05-08
 
 プロジェクト案
-- Asteroids開発: 無事に公開できたので，プロジェクトとしては成就
+- Asteroids開発: 無事に公開できたので，プロジェクトとしては成就です
 
 ### 2021-05-20
 
 日本語を少し直しました．ですます調に統一しました．
+
+### 2021-08-28
+
+アステロイド（アタリ社 / 1979年）のHaskell実装を少し改良しました．ゲーム黎明期の全方位シューティングです．クリックした方向にミサイルを発射して，隕石を分裂・消滅させていきます．隕石を分裂させたら100点，消滅させたら500点です．#アタリ #アステロイド #Haskell cf. https://github.com/jay-kumogata/Nostalgia/tree/main/asteroids
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/asteroids/screenshots/asteroids00.png)
 
 ___
 Copyright (c) 2021 Kumogata Jay. All Rights Reserved.
