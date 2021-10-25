@@ -115,6 +115,15 @@ cf. https://johnearnest.github.io/Octo/index.html?key=drtrCk7o
 SuperChip8って，よくわかってなかったのですが，hires命令で，高解像度(128x64)に切り替わって，16x16スプライトが使えるみたいです．
 なんかShootingとか作れるのでしょうか．
 
+### 2021-05-05
+
+Octo環境でのChip8向けゲームとか，Atari社アステロイドのHaskell実装とか，いろいろつぶやきましたが，tweetの方は消して，wikiにまとめました．
+
+- cf. https://github.com/jay-kumogata/Nostalgia/wiki/210307_OctoNote
+- cf. https://github.com/jay-kumogata/Nostalgia/wiki/210427_AsteroidsNote
+
+未公開写真も載せておきました．ゲーム作りは運動不足になるので，しばらくお休みです．
+
 ### 2021-05-20
 
 日本語を少し直しました．ですます調に統一しました．
