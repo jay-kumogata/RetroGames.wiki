@@ -220,7 +220,7 @@ Pong時代の伝統的なテクニックです．
 [boot](https://github.com/massung/CHIP-8/blob/master/games/sources/boot.c8)もoctoアセンブリ言語に写経してみました．
 元々はChip8エミュレータでイメージを指定しない時に表示されるデモです．
 オリジナルのロゴは「CHIP-8」だったのですが，3x4ピクセルのアルファベットで名前を描いてみました．
-mの文字は，3x4ピクセルでは表現できずに若干苦労．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=cYnRGjHz
+mの文字は，3x4ピクセルでは表現できずに若干苦労しました．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=cYnRGjHz
 
 そして，最後にスクリーンショットです．
 
@@ -247,5 +247,9 @@ A/Dキーか，←/→キーで操作できます．#Chip8 #Octo cf. https://joh
 
 - 7月頃からマイブーム（死語）になっていたOcto/Chip8で作ったゲームとスクリーンショットを[Github](https://github.com/jay-kumogata/Nostalgia/tree/main/octo)の方に上げました
 - [Wiki](https://github.com/jay-kumogata/Nostalgia/wiki/210307_OctoNote)も加筆しました
+
+### 2021-11-20
+
+[5x7ピクセル](https://twitter.com/fontdasu/status/1461881782161182725)あると，結構いろいろとできるのでしょう．4x5ピクセルだと結構つらいです．
 
 以上
