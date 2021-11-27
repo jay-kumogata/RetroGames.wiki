@@ -292,6 +292,16 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind114.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind115.png)
 
+### 2021-11-17
+
+簡易版mastermindの数字フォントを変更してみました．「麻雀牌(筒子)」をモチーフにして作りはじめましたが，矢追純一氏のUFO特集で，謎の金属に刻まれている「宇宙語」みたいになってしまいました．4x5ピクセルでは，「花札」は難しくて断念しました．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=zv6u4yUz
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind123.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind124.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind126.png)
+
 ### 2021-11-20
 
 [5x7ピクセル](https://twitter.com/fontdasu/status/1461881782161182725)あると，結構いろいろとできるのでしょう．4x5ピクセルだと結構つらいです．
