@@ -248,6 +248,16 @@ A/Dキーか，←/→キーで操作できます．#Chip8 #Octo cf. https://joh
 - 7月頃からマイブーム（死語）になっていたOcto/Chip8で作ったゲームとスクリーンショットを[Github](https://github.com/jay-kumogata/Nostalgia/tree/main/octo)の方に上げました
 - [Wiki](https://github.com/jay-kumogata/Nostalgia/wiki/210307_OctoNote)も加筆しました
 
+### 2021-11-10
+
+mastermindをoctoアセンブリ言語で復刻しました．mastermindは，過去に本格版と簡易版の2種類が開発されています．ここでは，簡易版バイナリを逆コンパイルして，Viperという雑誌(1巻7号, pp.22-26)に掲載された本格版のコメントを転記しています．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=ZcpKkcEl
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind102.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind103.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind104.png)
+
 ### 2021-11-20
 
 [5x7ピクセル](https://twitter.com/fontdasu/status/1461881782161182725)あると，結構いろいろとできるのでしょう．4x5ピクセルだと結構つらいです．
