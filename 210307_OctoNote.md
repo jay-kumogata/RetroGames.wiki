@@ -302,6 +302,16 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind124.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind126.png)
 
+### 2021-11-19
+
+本格版mastermindの数字フォントも少しおしゃれに変更してみました．フォントを変更するだけで，外観の印象（ルック・アンド・フィール）が若干改善することが分かります．ビデオゲームが進化する方向性としては，やはり重要な要素なのでしょう．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=Lx6kulFm
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind223.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind224.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind225.png)
+
 ### 2021-11-20
 
 [5x7ピクセル](https://twitter.com/fontdasu/status/1461881782161182725)あると，結構いろいろとできるのでしょう．4x5ピクセルだと結構つらいです．
