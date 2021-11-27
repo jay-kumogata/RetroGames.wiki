@@ -262,6 +262,16 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 
 簡易版mastermindは，1から6までの数字を4個当てるゲームです．10回試行できます．1/2/3/Q/W/Eキーで数字を入力します．Vキーで入力をキャンセルできます．数字の値と位置が両方一致した場合は「点線」が，値のみ一致した場合は「白線」が表示されます．そのヒントを参考に数字を当てていきます．
 
+### 2021-11-13
+
+本格版mastermindもoctoアセンブリ言語で復刻してみました．Viperという雑誌(1巻7号, pp.22-26)に掲載された本格版ソースを手作業で打ち込みました．ゲームとしては動作しているみたいですが，低解像度モード(64x32)ではピクセル不足で画面が崩れました．#Chip8 #Octo  cf. https://johnearnest.github.io/Octo/index.html?key=IadqXvZS
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind202.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind203.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind204.png)
+
 ### 2021-11-20
 
 [5x7ピクセル](https://twitter.com/fontdasu/status/1461881782161182725)あると，結構いろいろとできるのでしょう．4x5ピクセルだと結構つらいです．
