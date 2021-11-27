@@ -318,7 +318,7 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 
 ### 2021-11-26
 
-snakeの実装法は，
+[snake](https://johnearnest.github.io/Octo/index.html?key=s9lZRK2j)の実装法は，
 
 - (1) 蛇の胴体の座標を事前に保存(同時に画面表示)
 - (2) キー操作で蛇の向き(上/下/左/右)を変更
