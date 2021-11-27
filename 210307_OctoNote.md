@@ -268,9 +268,19 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 
 そして，最後にスクリーンショットです．
 
-![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind202.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind203.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind204.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind205.png)
+
+### 2021-11-14
+
+高解像度モード(128x64)で動作させてみると，画面崩れは発生しませんでした．本格版では，行数が4行から5行に，数字も6個(1から6まで)から8個(0から7まで)に増えています．数字は，X/1/2/3/Q/W/E/Aキーで入力していきます．それ以外は，簡易版と同じです．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=rp9zbF4S
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind213.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind214.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind215.png)
 
 ### 2021-11-20
 
