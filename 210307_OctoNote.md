@@ -282,6 +282,16 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind214.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind215.png)
 
+### 2021-11-16
+
+簡易版mastermindの数字フォントを少しおしゃれに変更してみました．サイコロや麻雀牌バージョンも作ってみましたが，4x5ピクセルでは上手に表現できませんでした．やはりMr.ドットマンは偉大です．次は，少し和風な「花札」バージョンを作ってみます．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=pBwOheiC
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind113.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind114.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/mastermind115.png)
+
 ### 2021-11-20
 
 [5x7ピクセル](https://twitter.com/fontdasu/status/1461881782161182725)あると，結構いろいろとできるのでしょう．4x5ピクセルだと結構つらいです．
