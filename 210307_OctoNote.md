@@ -335,7 +335,7 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 [mastermind](https://johnearnest.github.io/Octo/index.html?key=Lx6kulFm)という遊技(*1)について，少し調査してみました．
 任天堂スイッチの[世界のアソビ大全51](https://www.nintendo.co.jp/switch/as7ta/)だと，「ヒットアンドブロー」というタイトルで収録されています．
 これ以外にも，ルールは同じで内容が異なる亜種が多数存在します．
-日本では，野村トーイが，「[おむすび探偵団](https://mouneru.com/toys-omusubi-tanteidan/)」という亜種を販売しています．
+日本では，野村トーイが，[おむすび探偵団](https://mouneru.com/toys-omusubi-tanteidan/)という亜種を販売しています．
 おむすびの具を当てる遊技で，具の中身があうと「お茶」，中身と場所があうと「おしんこ」が出されるという内容です．
 
 (*1) あえて「遊技」という用語を使う場合は，ボードゲーム等のビデオゲーム以外を意味します．
