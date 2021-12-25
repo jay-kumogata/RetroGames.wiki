@@ -340,4 +340,15 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 
 (*1) あえて「遊技」という用語を使う場合は，ボードゲーム等のビデオゲーム以外を意味します．
 
+### 2021-12-05
+
+[Lunar Lander](https://github.com/massung/CHIP-8/blob/master/games/sources/lander.c8)もoctoアセンブリ言語で復刻させてみました．月着陸船を操作して，月面に着陸するゲームです．W/A/Dキーで，上/左/右に移動します．Lunar Lander(1979年/アタリ)が有名な実装ですが，アポロ計画の月着離船シミュレータがオリジナルのようです．#chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=jQyyYdGT
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander02.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander03.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander04.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander05.png)
+
 以上
