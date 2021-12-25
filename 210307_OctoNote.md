@@ -347,8 +347,8 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 そして，最後にスクリーンショットです．
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander02.png)
-![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander03.png)
-![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander04.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander12.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander13.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander05.png)
 
 以上
