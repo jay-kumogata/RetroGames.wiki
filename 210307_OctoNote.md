@@ -351,4 +351,8 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander13.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander05.png)
 
+### 2021-12-07
+
+1点訂正です．正しくは「W/A/Dキーか，↑/←/→キーで，上/左/右に移動します．」でした．蛇足ですが，歴史を総括した記事を見つけました．最初の実装は，Moonlander (1973年/DEC GT-40)で，その後も，さまざまなプラットフォームで実装されているようです．cf. https://www.pcmag.com/news/50-years-on-the-moon-the-evolution-of-lunar-lander-games
+
 以上
