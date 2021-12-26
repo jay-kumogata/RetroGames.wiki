@@ -355,4 +355,15 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 
 1点訂正です．正しくは「W/A/Dキーか，↑/←/→キーで，上/左/右に移動します．」でした．蛇足ですが，歴史を総括した記事を見つけました．最初の実装は，Moonlander (1973年/DEC GT-40)で，その後も，さまざまなプラットフォームで実装されているようです．cf. https://www.pcmag.com/news/50-years-on-the-moon-the-evolution-of-lunar-lander-games
 
+### 2021-12-08
+
+本作品のオリジナルは，[Jeffrey Massung氏による実装](https://github.com/massung/CHIP-8/blob/master/games/sources/lander.c8)です．Chip8アセンブラで記載されていたソースをOcto記法に変換しています．ですので，ロジックは変更していません．時々難易度が高い地形が現れますが，これもバグではなくて仕様なのだと想像します．#chip8 #octo
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander06.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander03.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander04.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander07.png)
+
 以上
