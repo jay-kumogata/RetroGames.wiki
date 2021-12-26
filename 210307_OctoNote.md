@@ -359,6 +359,10 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 
 本作品のオリジナルは，[Jeffrey Massung氏による実装](https://github.com/massung/CHIP-8/blob/master/games/sources/lander.c8)です．Chip8アセンブラで記載されていたソースをOcto記法に変換しています．ですので，ロジックは変更していません．時々難易度が高い地形が現れますが，これもバグではなくて仕様なのだと想像します．#chip8 #octo
 
+### 2021-12-11
+
+時々難易度が高い地形も現れます．レベルとは関係なく，ランダムに現れます．難易度が十分に調整がされていないのかもしれません．また，Lunar Landerには，[1979年のUdo Pernisz氏による実装](https://github.com/yupferris/Uno8/blob/master/GamesPreprocessor/Games/Lunar%20Lander%20\(Udo%20Pernisz,%201979\).ch8)も存在します．現在，復刻の作業中ですので，近日中に公開します．#chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=jQyyYdGT
+
 そして，最後にスクリーンショットです．
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander06.png)
