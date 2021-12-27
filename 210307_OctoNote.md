@@ -370,4 +370,15 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander04.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander07.png)
 
+### 2021-12-12
+
+[Lunar Lander(Udo Pernisz氏 / 1979年)](https://github.com/yupferris/Uno8/blob/master/GamesPreprocessor/Games/Lunar%20Lander%20\(Udo%20Pernisz,%201979\).ch8)もoctoアセンブリ言語で復刻させてみました．逆コンパイルで生成したソースリストを大幅に変更しています．1/2/3キーでレベル選択後に，月着離船を月面に着陸させてください．2/Q/Eキーで，上/左/右に移動します．#chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=7BbFr8Es
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander202.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander207.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander203.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander205.png)
+
 以上
