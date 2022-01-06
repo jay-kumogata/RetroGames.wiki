@@ -3,13 +3,12 @@
 ### 2021-05-08
 
 プロジェクト案
-- Chip8命令(Octo記法)への射影
-  - 関数型言語の簡単な翻訳系が出力する中間コードをChip8命令(Octo記法)に変換
-  - 面白くないので放置
+- Octo記法への射影
+  - 関数型言語の簡単な翻訳系が出力する中間コードをOcto記法に変換
 
 ### 2021-05-09
 
-昨日の夜，昔読んだプログラミングhaskellという本の17章に説明されていた簡単な翻訳系を思い出しました．githubに[コード片](https://github.com/singleheart/programming-in-haskell/blob/master/ch17/compiler.hs)があったので，動かしてみることにしました．
+昨日の夜，昔読んだプログラミングHaskellという本の17章に説明されていた簡単な翻訳系を思い出しました．Githubに[コード片](https://github.com/singleheart/programming-in-haskell/blob/master/ch17/compiler.hs)があったので，動かしてみることにしました．
 
 例えば，
 
@@ -64,33 +63,33 @@
 
 	code2chip' :: Code -> Int -> ChipCode
 
-スタックマシン用コード(Code)と利用可能な先頭のレジスタno.を渡すと，Chip8用コードを出力します．例えば，
+スタックマシン用コード(Code)と利用可能な先頭のレジスタno.を渡すと，Chip8命令のコードを出力します．例えば，
 
 	> code2chip' (PUSH 1 (PUSH 3 (ADD HALT))) 0
 	LDR (Reg 0) (Imm 1) (LDR (Reg 1) (Imm 3) (ADR (Reg 0) (Reg 1) (EXIT (Reg 0))))
 
 というように変換されます．LDRはロード(レジスタ)命令，ADRは加算(レジスタ)命令．(Reg 0)は，レジスタv0，(Imm 1)は，直値(1)を表しています．
 
-最終的には，Chip8命令(Octo記法)を出力するコードを書けば，
+最終的には，Octo記法を出力するコードを書けば，
 
 	v0 := 1
 	v1 := 3
 	v0 += v1
 	exit (計算結果はv0に)
 
-というChip8命令(Octo記法)のコードを出力できます．
+というOcto記法のコードを出力できます．
 
 【補足】 Chip8にはスタックはあるのですが，リターンアドレスだけです(データスタックは存在しない)．ここでは，スタックをレジスタ(v0~ve)で代用しています．
 
 ### 2021-05-11
 
-関数型言語の翻訳系と，Chip8命令(Octo記法)への変換系について，いろいろつぶやきましたが，tweetの方は消して，[wiki](https://github.com/jay-kumogata/Nostalgia/wiki/210508_CompilerNote)にまとめました．
+関数型言語の翻訳系と，Chip8命令への変換系について，いろいろつぶやきましたが，tweetの方は消して，[wiki](https://github.com/jay-kumogata/Nostalgia/wiki/210508_CompilerNote)にまとめました．
 
 変換系コードも載せておきました．コーディングは運動不足になるので，しばらくお休みです．
 
 【参考】変換系コード(compiler.hsに追記)
 
-	-- Chip8命令(Octo記法)への変換系
+	-- Chip8命令への変換系
 	  
 	data Op
 	  = Imm Int
@@ -114,7 +113,7 @@
 
 	chip2octo :: ChipCode -> [String]
 
-Chip8命令のコードを入力すると，Chip8命令(Octa記法)列をStringリストで返却します．例えば，
+Chip8命令のコードを入力すると，Chip8命令(Octa記法)のコード(Stringリスト)を返却します．例えば，
 
 	> chip2octo (LDR (Reg 0) (Imm 1) (LDR (Reg 1) (Imm 3) (ADR (Reg 0) (Reg 1) (EXIT (Reg 0)))))
 	["v0 := 1","v1 := 3","v0 += v1","exit"]
@@ -127,13 +126,15 @@ Chip8命令のコードを入力すると，Chip8命令(Octa記法)列をString�
 	v0 += v1
 	exit
 
-というようにChip8命令(Octo記法)のコードが出力されます．ちなみに，putStrLnの型は，
+というようにOcto記法のコードが出力されます．ちなみに，putStrLnの型は，
 
 	> :t putStrLn
 	putStrLn :: String -> IO ()
 
 なので，mapではなくて，mapM_を使います（Haskellは難しい言語ですね）．
-ここでは，mapとmapM_の型を比較して，雰囲気を理解するだけで十分です．
+
+mapとmapM_の型を比較して，理解をすすめてください．
+MapM_は，副作用(文字列印字等)だけに意味があり，結果には意味がありません（IO ()等が返却されるだけです）．
 
 	> :t map
 	map :: (a -> b) -> [a] -> [b]
@@ -156,7 +157,7 @@ Chip8命令のコードを入力すると，Chip8命令(Octa記法)列をString�
 
 【参考】出力系コード(compiler.hsに追記)
 
-	-- Chip8命令(Octo記法)の出力系
+	-- Octo記法の出力系
 	
 	tostr :: Op -> String
 	tostr (Imm n) = show n
