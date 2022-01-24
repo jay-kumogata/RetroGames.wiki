@@ -381,4 +381,8 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander203.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander205.png)
 
+### 2022-01-16
+
+twitter界隈でwordleというゲームが流行しているみたいです．以前chip8向けで紹介したmanstermindとルールが似ています．こちらの方は，単語を当てるので，比較的難易度が低いかもしれません．単語を知っている方が有利なので，教育的な効果も高そうです．cf. https://www.famitsu.com/news/202201/07247076.html
+
 以上
