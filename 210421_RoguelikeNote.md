@@ -134,18 +134,37 @@ xeviousもシューティングを開発する前に，ストーリーを考え�
 
 ### 2022-01-23
 
-昨日位から，[Haskell実装](https://github.com/jameseb7/haskell-roguelike)を読み始めています．
+昨日位から，Haskell実装を読み始めています．
 まず一番簡単で，そんなに時間がかからないやつから読み始めるのがコツです．
+cf. https://github.com/jameseb7/haskell-roguelike
 
 ### 2022-01-24
 
 ローグライク解析(DAY1)
 
-haskellでの[超簡単な実装](https://github.com/jameseb7/haskell-roguelike)を読みすすめることにしました．
+haskellでの超簡単な実装を読みすすめることにしました．
+cf. https://github.com/jameseb7/haskell-roguelike
 
 - HaskellRoguelike / Action.hs
   - 代数的データ型Direction(3次元方向)を定義
   - 関数toOffsetは、Directionをオフセット(x, y, z, next / prev)に変換
   - 代数的データ型Actionを定義(Move + Drection, etc.)
+
+### 2022-01-25
+
+ローグライク解析(DAY2)
+
+- EntityType.hs
+  - Entityが実体(升目に入る実体: プレイヤ/エイリアン)
+  - EntityTypeがその型を定義
+    - 型シノニムEntityID: 整数Int
+    - 代数的データ型EntitySize: 小 | 大
+    - 代数的データ型AI: なし | プレイヤAI
+    - 代数的データ型Entity:
+      - 実体ID: EntitiyID
+      - 位置: (Int, Int)
+      - 実体シンボル: EntitySymbol
+      - 実体サイズ: EntitySize
+      - 人工知能: AI
 
 ___
