@@ -141,7 +141,7 @@ xeviousもシューティングを開発する前に，ストーリーを考え�
 
 ローグライク解析(DAY1)
 
-haskellでの超簡単な[実装](https://github.com/jameseb7/haskell-roguelike)を読みすすめることにしました．
+haskellでの[超簡単な実装](https://github.com/jameseb7/haskell-roguelike)を読みすすめることにしました．
 
 - HaskellRoguelike / Action.hs
   - 代数的データ型Direction(3次元方向)を定義
