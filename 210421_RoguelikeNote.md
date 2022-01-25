@@ -134,20 +134,18 @@ xeviousもシューティングを開発する前に，ストーリーを考え�
 
 ### 2022-01-23
 
-昨日位から，[ローグライクのHaskell実装](https://github.com/jameseb7/haskell-roguelike)を読み始めています．
+昨日位から，[Haskell実装](https://github.com/jameseb7/haskell-roguelike)を読み始めています．
 まず一番簡単で，そんなに時間がかからないやつから読み始めるのがコツです．
 
 ### 2022-01-24
 
 ローグライク解析(DAY1)
 
-haskellでの超簡単な実装を読みすすめることに。
-https://github.com/jameseb7/haskell-roguelike
+[haskellでの超簡単な実装](https://github.com/jameseb7/haskell-roguelike)を読みすすめることにしました．
 
-HaskellRoguelike / Action.hs
-- 代数的データ型Direction(3次元方向)を定義
-- 関数toOffsetは、Directionをオフセット(x, y, z, next / prev)に変換
-- 代数的データ型Actionを定義(Move + Drection, etc.)
-
+- HaskellRoguelike / Action.hs
+  - 代数的データ型Direction(3次元方向)を定義
+  - 関数toOffsetは、Directionをオフセット(x, y, z, next / prev)に変換
+  - 代数的データ型Actionを定義(Move + Drection, etc.)
 
 ___
