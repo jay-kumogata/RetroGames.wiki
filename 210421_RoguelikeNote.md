@@ -133,7 +133,7 @@ xeviousもシューティングを開発する前に，ストーリーを考え�
 
 ### 2022-01-23
 
-昨日位から，ローグライクの[Haskell実装](https://github.com/jameseb7/haskell-roguelike)を読み始めています．
+昨日位から，[ローグライクのHaskell実装](https://github.com/jameseb7/haskell-roguelike)を読み始めています．
 まず一番簡単で，そんなに時間がかからないやつから読み始めるのがコツです．
 
 ___
