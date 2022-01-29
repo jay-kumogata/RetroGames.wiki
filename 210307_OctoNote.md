@@ -43,7 +43,7 @@ Please refer to the following URLs for Amabie(*1) and Ofuda(*2). Now in Japan, A
 
 ### 2021-03-16
 
-ドット絵を描いたのいつぶりでしょうか．アマビエのお墓は結構うまく描けたでしょうか．1984年頃に，SHARP PC-1245でマンホールライクなゲームを作った時以来ですかね．
+ドット絵を描いたのいつぶりでしょうか．アマビエのお墓は結構うまく描けたでしょうか．1984年頃に，SHARP PC-1245でマンホールライクなゲームを作った時以来です．
 
 ### 2021-03-17
 
@@ -54,7 +54,7 @@ cf. https://johnearnest.github.io/Octo/index.html?key=973uE4zV
 
 ### 2021-03-20
 
-タイトルは80年代ナムコ風に，波キャラは伝統的な青海波模様風に，煙幕キャラはアニメーション風に，それぞれ修正しました．はじめてでも上手に描ける 入門！ドット絵道場（2021年・ナツメ社刊）という本を参考にしました．#アマビエ #amabie #chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=cXOhX6AA
+タイトルは80年代ナムコ風に，波キャラは伝統的な青海波模様風に，煙幕キャラはアニメーション風に，それぞれ修正しました．「はじめてでも上手に描ける 入門！ドット絵道場」（2021年・ナツメ社刊）という本を参考にしました．#アマビエ #amabie #chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=cXOhX6AA
 
 そして，最後にスクリーンショットです．
 
@@ -384,5 +384,15 @@ mastermindをoctoアセンブリ言語で復刻しました．mastermindは，�
 ### 2022-01-16
 
 twitter界隈でwordleというゲームが流行しているみたいです．以前chip8向けで紹介したmanstermindとルールが似ています．こちらの方は，単語を当てるので，比較的難易度が低いかもしれません．単語を知っている方が有利なので，教育的な効果も高そうです．cf. https://www.famitsu.com/news/202201/07247076.html
+
+### 2022-01-21
+
+David Winter氏によるBreakout (Brix hack / 1997年)も復刻させました．逆コンパイルで作ったソースリストに，ラベルとコメントを追記していく方法を使っています．A/Dキーか，←/→キーで，パドルが左/右に移動します．全てのブロックを崩してください．#chip8 #octo cf. https://johnearnest.github.io/Octo/index.html?key=0mk82EeX
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout05.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout06.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout07.png)
 
 以上
