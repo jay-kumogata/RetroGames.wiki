@@ -397,7 +397,7 @@ David Winter氏によるBreakout (Brix hack / 1997年)も復刻させました�
 
 ### 2022-01-31
 
-[Mastering CHIP-8](https://github.com/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908)という比較的新しい文書を見つけました．
+「[Mastering CHIP-8](https://github.com/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908)」という比較的新しい文書を見つけました．
 Google翻訳かけてみると，[案外読める](https://github-com.translate.goog/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908?_x_tr_sl=en&_x_tr_tl=ja)かもしれません．
 
 以上
