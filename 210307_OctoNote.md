@@ -2,8 +2,7 @@
 
 ### はじめに
 
-ファミコン向けに雪合戦ゲームを作っている人がいたので，僕もchip8向けに新作ゲームを作ってみることにしました．
-cf. https://twitter.com/in_mot_komani/status/1368227394385977347
+ファミコン向けに[雪合戦ゲーム](https://twitter.com/in_mot_komani/status/1368227394385977347)を作っている人がいたので，僕もchip8向けに新作ゲームを作ってみることにしました．
 
 ### 2021-03-07
 
@@ -395,5 +394,10 @@ David Winter氏によるBreakout (Brix hack / 1997年)も復刻させました�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout05.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout06.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout07.png)
+
+### 2022-01-31
+
+[Mastering CHIP-8](https://github.com/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908)という比較的新しい文書を見つけました．
+Google翻訳かけてみると，[案外読める](https://github-com.translate.goog/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908?_x_tr_sl=en&_x_tr_tl=ja)かもしれません．
 
 以上
