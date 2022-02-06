@@ -400,4 +400,11 @@ David Winter氏によるBreakout (Brix hack / 1997年)も復刻させました�
 [Mastering CHIP-8](https://github.com/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908)という比較的新しい文書を見つけました．
 Google翻訳かけてみると，[案外読める](https://github-com.translate.goog/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908?_x_tr_sl=en&_x_tr_tl=ja)かもしれません．
 
+### 2022-02-04
+
+chip8にxo-chipという拡張があるので，昨日から少し試しています．
+4色のスプライトが使えるので，過去に作ったゼビウス風のゲームのキャラクタを変更しようかなと考えています．
+今世界中で，スプライトの色が1色から4色に増えて，喜んでいるのは私だけだと思います．
+令和ですからね．
+
 以上
