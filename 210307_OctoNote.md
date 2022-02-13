@@ -414,4 +414,12 @@ Octojam8でサンプルゲームとして紹介されているDodgeのキャラ�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge23.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge24.png)
 
+### 2022-02-07
+
+もうすぐ桃の節句(ひな祭り)ということで，chip8(xo-chip)でお内裏様とお雛様を描いてみました．世界初かも．次は，三人官女に挑戦するかも．「貝覆い」というゲームを作る準備も兼ねてます．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=RaScBoUk
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama01.png)
+
 以上
