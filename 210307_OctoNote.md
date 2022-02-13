@@ -430,4 +430,12 @@ chip8(xo-chip)でお雛様を描いていくシリーズ第2弾です．雪洞�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama11.png)
 
+### 2022-02-09
+
+chip8(xo-chip)でお雛様を描いていくシリーズ第3弾です．三人官女を描いてみました．ドット絵は，illustAC( https://ac-illust.com )というサイトを参考に(マルパク)しています．xo-chipではサウンド機能も拡張されているので，BGMにも挑戦していきます．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=AkMBvOSt
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama21.png)
+
 以上
