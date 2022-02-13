@@ -438,4 +438,12 @@ chip8(xo-chip)でお雛様を描いていくシリーズ第3弾です．三人�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama21.png)
 
+### 2022-02-10
+
+chip8(xo-chip)でお雛様を描いていくシリーズ第4弾です．菱餅を描いてみました．音程が若干微妙ですが，「うれしいひなまつり」も演奏してみました．音色は変更できるのですが，あえて矩形波を使って，チップチューンっぽい仕上がりにしてみました．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=qBcaW6kf
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama31.png)
+
 以上
