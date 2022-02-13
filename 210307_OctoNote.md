@@ -422,4 +422,12 @@ Octojam8でサンプルゲームとして紹介されているDodgeのキャラ�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama01.png)
 
+### 2022-02-08
+
+chip8(xo-chip)でお雛様を描いていくシリーズ第2弾です．雪洞と台座を描いてみました．雛人形っぽくなってきました．「貝覆い」というのは，はまぐりの中に絵を描いて，神経衰弱のようにあわせていく遊びです．平安時代には遊んでいた記録があります．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=paS5Dd9g
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama11.png)
+
 以上
