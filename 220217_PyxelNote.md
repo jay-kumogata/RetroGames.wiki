@@ -37,5 +37,5 @@ pyxel 1.6.9だと若干構文が変わっています．
 	% pyxel edit *.pyxres
 	% pyxel copy_examples
 
-Asteroidsの実装がgitにあったので，動かしてみました．
+[Asteroids](https://github.com/timbledum/asteroids)の実装がGitにあったので，動かしてみました．
 ロジックをpythonで書く必要があるので，Pyxelでの開発はあまり気分が盛り上がらないです．
