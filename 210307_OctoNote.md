@@ -446,4 +446,13 @@ chip8(xo-chip)でお雛様を描いていくシリーズ第4弾です．菱餅�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama31.png)
 
+### 2022-02-26
+
+Chip8(xo-chip)でお雛様を描いていくシリーズ第5弾です．ドット絵風の色使いに変えてみました．雛祭りは女の子のお祭りなので，桃色をメイン使っています．初代ゲームボーイ風の緑色がメインでは，感じがでませんでした．雛祭りデモは完成に近づいています．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=k3SV71pE
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama41.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama42.png)
+
 以上
