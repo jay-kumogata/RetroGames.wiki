@@ -446,7 +446,7 @@ chip8(xo-chip)でお雛様を描いていくシリーズ第4弾です．菱餅�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama31.png)
 
-### 2022-02-26
+### 2022-02-25
 
 Chip8(xo-chip)でお雛様を描いていくシリーズ第5弾です．ドット絵風の色使いに変えてみました．雛祭りは女の子のお祭りなので，桃色をメイン使っています．初代ゲームボーイ風の緑色がメインでは，感じがでませんでした．雛祭りデモは完成に近づいています．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=k3SV71pE
 
@@ -454,5 +454,16 @@ Chip8(xo-chip)でお雛様を描いていくシリーズ第5弾です．ドッ�
 
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama41.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/ohinasama42.png)
+
+### 2022-02-26
+
+Octojam8のサンプルゲームDodgeのキャラクタもドット絵風の配色に変更してみました．ナムコの名作ゼビウスの音楽を演奏させてみました．権利的にはグレーかもしれませんが，オマージュ作品ということでご勘弁ください．ソルバルウを操作して，ドームとピラミッドをひたすら避けてください．A/Dキーか，←/→キーで操作できます．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=dyTBtStv
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge34.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge31.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge32.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge33.png)
 
 以上
