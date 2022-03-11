@@ -1,6 +1,7 @@
 ## Octo記法によるゲーム開発記(2022年版)
 
 ### はじめに
+
 2022年版としてスピンオフしました．
 
 ### 2022-01-16
@@ -87,5 +88,16 @@ Octojam8のサンプルゲームDodgeのキャラクタもドット絵風の配�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge31.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge32.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge33.png)
+
+### 2022-03-06
+
+ピクセルアート(16x16x4色)の練習として，ゼビウスのアンドアジェネシスを描きました．せっかく描いたので，Dodgeの敵キャラクタに登場させてみました．ソルバルウを操作して，敵キャラクタをひたすら避けてください．A/Dキーか，←/→キーで操作できます．#Chip8 #Octo cf. https://johnearnest.github.io/Octo/index.html?key=mo04OUlO
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge42.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge41.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge43.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge44.png)
 
 以上
