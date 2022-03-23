@@ -1,1 +1,1 @@
-Welcome to the Nostalgia wiki!
+Welcome to the RetroGames wiki!
