@@ -1,8 +1,8 @@
-## Octo記法によるゲーム開発記(2022年版)
+## Octo記法によるゲーム開発記(2022年編)
 
 ### はじめに
 
-2022年版としてスピンオフしました．
+2022年編としてスピンオフしました．
 
 ### 2022-01-16
 
@@ -102,12 +102,13 @@ Octojam8のサンプルゲームDodgeのキャラクタもドット絵風の配�
 
 ### 2022-03-21
 
-Octo環境を使って，ここ1年間で復刻したビデオゲームです．
+Octo/Chip8を使って，ここ1年間で復刻したビデオゲームです．その1です．
 
-- 写真1: PONG(1972年 / Atari社)
-- 写真2: Breakout(1976年 / Atari社)
-- 写真3: Lunar Lander(1979年 / Atari社)
-- 写真4: Hustle(1977年 / Gremlin社)
+- 遊びで復刻してみたビデオゲーム(その1)
+  - 写真1: PONG(1972年 / Atari社)
+  - 写真2: Breakout(1976年 / Atari社) 
+  - 写真3: Lunar Lander(1979年 / Atari社)
+  - 写真4: Hustle(1977年 / Gremlin社)
 
 そして，最後にスクリーンショットです．
 
@@ -115,5 +116,20 @@ Octo環境を使って，ここ1年間で復刻したビデオゲームです．
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout07.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander13.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/snake09.png)
+
+### 2022-03-22
+
+Octo/Chip8を使って，ここ1年間で復刻したビデオゲームです．その2です．
+
+- 遊びで復刻してみたビデオゲーム(その2)
+  - 写真1: Mastermind(1978年 / Robert Lindley氏) 
+  - 写真2: VBrix(1996年 / Paul Robson氏)
+  - 写真3: Amabie(2021年 / Original, based on Deep)
+  - 写真4: Dodge(2021年 / Original, based on Octojam8 sample)
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/octo/screenshots/mastermind114.png)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/octo/screenshots/vbrix03.png)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/octo/screenshots/amabie15.png)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/octo/screenshots/dodge44.png)
 
 以上
