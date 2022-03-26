@@ -100,4 +100,20 @@ Octojam8のサンプルゲームDodgeのキャラクタもドット絵風の配�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge43.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/dodge44.png)
 
+### 2022-03-21
+
+Octo環境を使って，ここ1年間で復刻したビデオゲームです．
+
+- 写真1: PONG(1972年 / Atari社)
+- 写真2: Breakout(1976年 / Atari社)
+- 写真3: Lunar Lander(1979年 / Atari社)
+- 写真4: Hustle(1977年 / Gremlin社)
+
+そして，最後にスクリーンショットです．
+
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/pong04.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout07.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/lander13.png)
+![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/snake09.png)
+
 以上
