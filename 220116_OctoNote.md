@@ -105,10 +105,10 @@ Octojam8のサンプルゲームDodgeのキャラクタもドット絵風の配�
 Octo/Chip8を使って，ここ1年間で復刻したビデオゲームです．その1です．
 
 - 遊びで復刻してみたビデオゲーム(その1)
-  - 写真1: PONG(1972年 / Atari社)
-  - 写真2: Breakout(1976年 / Atari社) 
-  - 写真3: Lunar Lander(1979年 / Atari社)
-  - 写真4: Hustle(1977年 / Gremlin社)
+  - 写真1: PONG(1972年 / Atari社が販売)
+  - 写真2: Breakout(1976年 / Atari社が販売) 
+  - 写真3: Lunar Lander(1979年 / Atari社が販売)
+  - 写真4: Hustle(1977年 / Gremlin社が販売)
 
 そして，最後にスクリーンショットです．
 
@@ -122,10 +122,12 @@ Octo/Chip8を使って，ここ1年間で復刻したビデオゲームです．
 Octo/Chip8を使って，ここ1年間で復刻したビデオゲームです．その2です．
 
 - 遊びで復刻してみたビデオゲーム(その2)
-  - 写真1: Mastermind(1978年 / Robert Lindley氏) 
-  - 写真2: VBrix(1996年 / Paul Robson氏)
-  - 写真3: Amabie(2021年 / Original, based on Deep)
-  - 写真4: Dodge(2021年 / Original, based on Octojam8 sample)
+  - 写真1: Mastermind(1978年 / Robert Lindley氏が開発) 
+  - 写真2: VBrix(1996年 / Paul Robson氏が開発)
+  - 写真3: Amabie(2021年 / OctoサンプルDeepのキャラクタ変更)
+  - 写真4: Dodge(2021年 / Octojam8サンプルDodgeのキャラクタ変更)
+
+そして，最後にスクリーンショットです．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/octo/screenshots/mastermind114.png)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/octo/screenshots/vbrix03.png)
