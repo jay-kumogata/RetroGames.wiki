@@ -124,8 +124,8 @@ Octo/Chip8を使って，ここ1年間で復刻したビデオゲームです．
 - 遊びで復刻してみたビデオゲーム(その2)
   - 写真1: Mastermind(1978年 / Robert Lindley氏が開発) 
   - 写真2: VBrix(1996年 / Paul Robson氏が開発)
-  - 写真3: Amabie(2021年 / OctoサンプルDeepのキャラクタ変更)
-  - 写真4: Dodge(2021年 / Octojam8サンプルDodgeのキャラクタ変更)
+  - 写真3: Amabie(2021年 / OctoサンプルDeepのキャラクタを変更)
+  - 写真4: Dodge(2021年 / Octojam8サンプルDodgeのキャラクタを変更)
 
 そして，最後にスクリーンショットです．
 
