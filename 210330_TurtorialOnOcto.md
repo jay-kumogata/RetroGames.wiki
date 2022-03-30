@@ -108,7 +108,7 @@ octoでは，ラベルを直接書いた場合は，サブルーチンコール�
 	78   v0 := 0x60  # Set V0=delay before ball launch
 	79   delay := v0 # Set delay timer to V0
 
-big_loopは，このゲームのメインループです．
+`big_loop`は，このゲームのメインループです．
 レジスタv0に，ボール発射までの待ち時間(60)をセットします．
 ディレイタイマーに，v0の値(60)をセットします．
 ディレイタイマーは，1/60秒毎に1減じられます．
@@ -117,37 +117,51 @@ big_loopは，このゲームのメインループです．
 	82   v0 := delay                  # Read delay timer into V0
 	83   if v0 != 0 then jump dt_loop # Read again delay timer if not 0
 
-次に，v0にディレイタイマーの値を読み込みます．
-v0が0でなければ，dt_loopに戻ります．
+次に，レジスタv0にディレイタイマーの値を代入します．
+レジスタv0が0でなければ，dt_loopに戻ります．
 したがって，ディレイタイマーが0になるまで，待ちを発生されることができます．
 ちなみに，1/60秒 x 60回 = 1秒間の待ちが発生します．
 このような待ち方のことを，ビジーウェイト(busy wait)と呼びます．
 何度もチェックするので，忙しい(busy)という意味です．
 
-	 v7 := random 23 # Set Y coord. to rand # AND 23 (0...23)
-	 v7 += 8         # And adjust it to is 8...31
+	85  v7 := random 23 # Set Y coord. to rand # AND 23 (0...23)
+	86  v7 += 8         # And adjust it to is 8...31
 
-v7には，ボールのY座標が代入されます．
+レジスタv7には，ボールのY座標が代入されます．
 `random`は，乱数を発生する命令に変換されます．
 0から23までの乱数を発生させた上で，8を足すので，8から31までの乱数が発生します．
 
-	 v9 := 0xff      # Set ball Y direction to up
+	88  v9 := 0xff      # Set ball Y direction to up
+	89  i := ball       # Get address of ball sprite
+	90  sprite v6 v7 1  # Draw ball
 
-v9には，ボールのY軸方向の速度が代入されます．
--1(0xff)なので，上方向に移動することになります．
+レジスタv9に，ボールのY軸方向の速度を代入します．
+-1(0xff)なので，上方向に移動します．
+レジスタiに，ボールのスプライトの先頭アドレスが代入します．
+レジスタv6がX座標で，レジスタv7がY座標の位置に，ボールのスプライトを表示します．
 
-	 i := ball       # Get address of ball sprite
-	 sprite v6 v7 1  # Draw ball
-	
-	: padl_loop
-	 i := paddle    # Get address of paddle sprite
-	 sprite va vb 6 # Draw left paddle
-	 sprite vc vd 6 # Draw right paddle
-	 
-	 # Set V0 to KEY 1 and Subtract 2 from Y coord. of left paddle if KEY in 1 is pressed
-	 v0 := OCTO_KEY_1 if v0 key then vb += 0xfe 
-	 # Set V0 to KEY 4 and Add 2 to Y coord. of left paddle if KEY in 4 is pressed
-	 v0 := OCTO_KEY_Q if v0 key then vb += 2
+	92 : padl_loop
+	93   i := paddle    # Get address of paddle sprite
+	94   sprite va vb 6 # Draw left paddle
+	95   sprite vc vd 6 # Draw right paddle
+
+`padl_loop`は，このゲームのサブループです．
+レジスタiに，パドルのスプライトの先頭アドレスを代入します．
+レジスタvaがX座標で，レジスタvbがY座標の位置に，左パドルのスプライトを表示します．
+レジスタvcがX座標で，レジスタvdがY座標の位置に，右パドルのスプライトを表示します．
+
+	97   # Set V0 to KEY 1 and Subtract 2 from Y coord. of left paddle if KEY in 1 is pressed
+	98   v0 := OCTO_KEY_1 if v0 key then vb += 0xfe 
+
+`OCTO_KEY_1`は，あらかじめ定義された定数です．
+`1`のキーコードが定義されています．
+したがって，レジスタv0に`OCTO_KEY_1`が代入されます．
+`v0 key`は，v0に代入されたキーコードのキー(ここでは，`1`キー)が押された場合は真(TRUE)で，押されていない場合は偽(FALSE)になります．
+真の場合には，レジスタvb(左パドルのY座標)が-2(0xfe)されます(2だけ減ります)．
+結果として，左パドルの位置が，上に2ピクセル移動します．
+
+	99   # Set V0 to KEY 4 and Add 2 to Y coord. of left paddle if KEY in 4 is pressed
+	100   v0 := OCTO_KEY_Q if v0 key then vb += 2
 	 
 	 v0 := 31       # Set V0 to max Y coord.  | These three lines are here to
 	 vb &= v0       # AND VB with V0          | adjust the paddle position if
