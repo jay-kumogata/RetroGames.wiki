@@ -162,6 +162,9 @@ octoでは，ラベルを直接書いた場合は，サブルーチンコール�
 
 	99   # Set V0 to KEY 4 and Add 2 to Y coord. of left paddle if KEY in 4 is pressed
 	100   v0 := OCTO_KEY_Q if v0 key then vb += 2
+
+このコードは前と同じです．
+`Q`キーが押された場合には，左パドルの位置が，下に2ピクセル移動します．
 	 
 	 v0 := 31       # Set V0 to max Y coord.  | These three lines are here to
 	 vb &= v0       # AND VB with V0          | adjust the paddle position if
