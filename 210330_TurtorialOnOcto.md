@@ -72,23 +72,23 @@ octoでは，`:=`はレジスタへの代入です．
 octoでは，`#`から改行までは，コメントです．
 
 すなわち，このコードでは，
-レジスタvaに，左のプレイヤのX座標(初期値)を代入します．
-レジスタvbに，左のプレイヤのY座標(初期値)を代入します．
-レジスタvcに，右のプレイヤのX座標(初期値)を代入します．
-レジスタvdに，右のプレイヤのY座標(初期値)を代入します．
+`va`レジスタに，左のプレイヤのX座標(初期値)を代入します．
+`vb`レジスタに，左のプレイヤのY座標(初期値)を代入します．
+`vc`レジスタに，右のプレイヤのX座標(初期値)を代入します．
+`vd`レジスタに，右のプレイヤのY座標(初期値)を代入します．
 
 	67   i := paddle    # Get address of paddle sprite
 	68   sprite va vb 6 # Draw left paddle
 	69   sprite vc vd 6 # Draw right paddle
 
 次のコードをみてみましょう．
-レジスタiは，16ビッドレジスタです．
+`i`レジスタは，16ビッドレジスタです．
 chip8のメモリ空間を全て指し示すことができます．
-レジスタiに，パドルのスプライト(1x6ピクセル)の先頭アドレスを代入します．
+`i`レジスタに，パドルのスプライト(1x6ピクセル)の先頭アドレスを代入します．
 
 octoでは，chip8のdraw命令を`sprite`と記述します．
-レジスタva,vbの位置に縦6ピクセル分(左パドル)を表示します．
-レジスタvc,vdの位置に縦6ピクセル分(右パドル)を表示します．
+`va`レジスタ,`vb`の位置に縦6ピクセル分(左パドル)を表示します．
+`vc`レジスタ,`vd`の位置に縦6ピクセル分(右パドル)を表示します．
 
 	71  ve := 0    # Set score to 00
 	72  draw_score # Draw score
@@ -101,24 +101,24 @@ octoでは，ラベルを直接書いた場合は，サブルーチンコール�
 	74   v6 := 3 # Set X coord. of ball to 3
 	75   v8 := 2 # Set ball X direction to right
 
-レジスタv6に，ボールのX座標(3)をセットします．
-レジスタv8に，ボールのX方向(右)をセットします．
+`v6`レジスタに，ボールのX座標(3)をセットします．
+`v8`レジスタに，ボールのX方向(右)をセットします．
 
 	77 : big_loop
 	78   v0 := 0x60  # Set V0=delay before ball launch
 	79   delay := v0 # Set delay timer to V0
 
 `big_loop`は，このゲームのメインループです．
-レジスタv0に，ボール発射までの待ち時間(60)をセットします．
-ディレイタイマーに，v0の値(60)をセットします．
+レジスタ`v0`に，ボール発射までの待ち時間(60)をセットします．
+ディレイタイマーに，`v0`の値(60)をセットします．
 ディレイタイマーは，1/60秒毎に1減じられます．
 
 	81 : dt_loop
 	82   v0 := delay                  # Read delay timer into V0
 	83   if v0 != 0 then jump dt_loop # Read again delay timer if not 0
 
-次に，レジスタv0にディレイタイマーの値を代入します．
-レジスタv0が0でなければ，dt_loopに戻ります．
+次に，レジスタ`v0`にディレイタイマーの値を代入します．
+レジスタ`v0`が0でなければ，dt_loopに戻ります．
 したがって，ディレイタイマーが0になるまで，待ちを発生されることができます．
 ちなみに，1/60秒 x 60回 = 1秒間の待ちが発生します．
 このような待ち方のことを，ビジーウェイト(busy wait)と呼びます．
@@ -127,7 +127,7 @@ octoでは，ラベルを直接書いた場合は，サブルーチンコール�
 	85  v7 := random 23 # Set Y coord. to rand # AND 23 (0...23)
 	86  v7 += 8         # And adjust it to is 8...31
 
-レジスタv7には，ボールのY座標が代入されます．
+`v7`レジスタには，ボールのY座標が代入されます．
 `random`は，乱数を発生する命令に変換されます．
 0から23までの乱数を発生させた上で，8を足すので，8から31までの乱数が発生します．
 
@@ -135,10 +135,10 @@ octoでは，ラベルを直接書いた場合は，サブルーチンコール�
 	89  i := ball       # Get address of ball sprite
 	90  sprite v6 v7 1  # Draw ball
 
-レジスタv9に，ボールのY軸方向の速度を代入します．
+`v9`レジスタに，ボールのY軸方向の速度を代入します．
 -1(0xff)なので，上方向に移動します．
-レジスタiに，ボールのスプライトの先頭アドレスが代入します．
-レジスタv6がX座標で，レジスタv7がY座標の位置に，ボールのスプライトを表示します．
+`i`レジスタに，ボールのスプライトの先頭アドレスが代入します．
+`v6`レジスタがX座標で，`v7`レジスタがY座標の位置に，ボールのスプライトを表示します．
 
 	92 : padl_loop
 	93   i := paddle    # Get address of paddle sprite
@@ -146,18 +146,18 @@ octoでは，ラベルを直接書いた場合は，サブルーチンコール�
 	95   sprite vc vd 6 # Draw right paddle
 
 `padl_loop`は，このゲームのサブループです．
-レジスタiに，パドルのスプライトの先頭アドレスを代入します．
-レジスタvaがX座標で，レジスタvbがY座標の位置に，左パドルのスプライトを表示します．
-レジスタvcがX座標で，レジスタvdがY座標の位置に，右パドルのスプライトを表示します．
+`i`レジスタに，パドルのスプライトの先頭アドレスを代入します．
+`va`レジスタがX座標で，`vb`レジスタがY座標の位置に，左パドルのスプライトを表示します．
+`vc`レジスタがX座標で，`vd`レジスタがY座標の位置に，右パドルのスプライトを表示します．
 
 	97   # Set V0 to KEY 1 and Subtract 2 from Y coord. of left paddle if KEY in 1 is pressed
 	98   v0 := OCTO_KEY_1 if v0 key then vb += 0xfe 
 
 `OCTO_KEY_1`は，あらかじめ定義された定数です．
 `1`のキーコードが定義されています．
-したがって，レジスタv0に`OCTO_KEY_1`が代入されます．
-`v0 key`は，v0に代入されたキーコードのキー(ここでは，`1`キー)が押された場合は真(TRUE)で，押されていない場合は偽(FALSE)になります．
-真の場合には，レジスタvb(左パドルのY座標)が-2(0xfe)されます(2だけ減ります)．
+したがって，`v0`レジスタに`OCTO_KEY_1`が代入されます．
+`v0 key`は，`v0`に代入されたキーコードのキー(ここでは，`1`キー)が押された場合は真(TRUE)で，押されていない場合は偽(FALSE)になります．
+真の場合には，`vb`レジスタ(左パドルのY座標)が-2(0xfe)されます(2だけ減ります)．
 結果として，左パドルの位置が，上に2ピクセル移動します．
 
 	99   # Set V0 to KEY 4 and Add 2 to Y coord. of left paddle if KEY in 4 is pressed
@@ -165,40 +165,73 @@ octoでは，ラベルを直接書いた場合は，サブルーチンコール�
 
 このコードは前と同じです．
 `Q`キーが押された場合には，左パドルの位置が，下に2ピクセル移動します．
-	 
-	 v0 := 31       # Set V0 to max Y coord.  | These three lines are here to
-	 vb &= v0       # AND VB with V0          | adjust the paddle position if
-	 sprite va vb 6 # Draw left paddle        | it is out of the screen
 
-	 # Set V0 to KEY C and Subtract 2 from Y coord. of right paddle if KEY in C is pressed
-	 v0 := OCTO_KEY_4 if v0 key then vd += 0xfe
-	 # Set V0 to KEY D and Add 2 to Y coord. of right paddle  if KEY in D is pressed 
-	 v0 := OCTO_KEY_R if v0 key then vd += 2
+	102   v0 := 31       # Set V0 to max Y coord.  | These three lines are here to
+	103   vb &= v0       # AND VB with V0          | adjust the paddle position if
+	104   sprite va vb 6 # Draw left paddle        | it is out of the screen
 
-	  v0 := 31       # Set V0 to max Y coord.  | These three lines are here to
-	  vd &= v0       # AND VD with V0          | adjust the paddle position if
-	  sprite vc vd 6 # Draw right paddle       | it is out of the screen
+`v0`レジスタに，Y座標の最大値(31)を代入します．
+`vb`レジスタ(左パドルのY座標)と論理積(AND)をとることで，左パドルが画面外に出た時の位置を補正します．
+`vb`レジスタが32まで増加した時には，31と論理積(AND)をとることで，0に戻ります．
 
-	  i := ball      # Get address of ball sprite
-	  sprite v6 v7 1 # Draw ball
-	
-	 v6 += v8  # Compute next X coord of the ball
-	 v7 += v9  # Compute next Y coord of the ball
-	
-	 v0 := 63  # Set V0 to max X location
-	 v6 &= v0  # AND V6 with V0
-	 
-	 v1 := 31  # Set V1 to max Y location
-	 v7 &= v1  # AND V7 with V1
-	 
-	 if v6 == 2  then jump left_side  # if ball at left
-	 if v6 == 63 then jump right_side # if ball at right
- 
-	: ball_loop
-	 if v7 == 31 then v9 := 0xff  #  Set Y direction to up if ball at bottom 
-	 if v7 == 0  then v9 := 1     # Set Y direction to down if ball at top
-	 sprite v6 v7 1               # Draw ball
-	 jump padl_loop               #
+	106   # Set V0 to KEY C and Subtract 2 from Y coord. of right paddle if KEY in C is pressed
+	107   v0 := OCTO_KEY_4 if v0 key then vd += 0xfe
+	108   # Set V0 to KEY D and Add 2 to Y coord. of right paddle  if KEY in D is pressed 
+	109   v0 := OCTO_KEY_R if v0 key then vd += 2
+
+このコードも前と同じです．
+`4`キーが押された場合には，右パドルの位置が，上に2ピクセル移動します．
+`R`キーが押された場合には，右パドルの位置が，下に2ピクセル移動します．
+
+	111   v0 := 31       # Set V0 to max Y coord.  | These three lines are here to
+	112   vd &= v0       # AND VD with V0          | adjust the paddle position if
+	113   sprite vc vd 6 # Draw right paddle       | it is out of the screen
+
+このコードも前と同じです．
+右パドルが画面外に出た時の位置を補正します．
+
+	115   i := ball      # Get address of ball sprite
+	116   sprite v6 v7 1 # Draw ball
+
+ここからは，ボールの移動処理です．
+`i`レジスタのボールのスプライトの先頭アドレスを代入します．
+`v6`,`v7`レジスタの位置に，ボールを再表示します．
+chip8では，スプライトは排他的論理和(XOR)で表示されるため，再表示すると消去となります．
+
+	118   v6 += v8  # Compute next X coord of the ball
+	119   v7 += v9  # Compute next Y coord of the ball
+
+`v6`レジスタ(ボールのX座標)に，`v8`レジスタ(ボールのX方向の速度)を足します．
+`v7`レジスタ(ボールのY座標)に，`v9`レジスタ(ボールのY方向の速度)を足します．
+
+	121   v0 := 63  # Set V0 to max X location
+	122   v6 &= v0  # AND V6 with V0
+
+`v0`レジスタに，X座標の最大値(63)を代入します．
+`v6`レジスタ(ボールのX座標)と論理積(AND)をとることで，ボールが画面外(X座標)に出た時の位置を補正します．
+`v6`レジスタが64まで増加した時には，63と論理積(AND)をとることで，0に戻ります．
+
+	124   v1 := 31  # Set V1 to max Y location
+	125   v7 &= v1  # AND V7 with V1
+
+このコードは前と同じです．
+ボールが画面外(Y座標)に出た時の位置を補正します．
+
+	127   if v6 == 2  then jump left_side  # if ball at left
+	128   if v6 == 63 then jump right_side # if ball at right
+
+ボールがX座標の左端に到着した場合，`left_side`ラベルに移動します．
+ボールがX座標の右端に到着した場合，`right_side`ラベルに移動します．
+
+	130  : ball_loop
+	131   if v7 == 31 then v9 := 0xff  #  Set Y direction to up if ball at bottom 
+	132   if v7 == 0  then v9 := 1     # Set Y direction to down if ball at top
+	133   sprite v6 v7 1               # Draw ball
+	134   jump padl_loop               #
+
+ボールがY座標の下端に到着した場合，`v9`レジスタ(ボールのY方向の速度)に-1(0xff)を代入します．
+ボールがY座標の上端に到着した場合，`v9`レジスタ(ボールのY方向の速度)に+1を代入します．
+新しい位置にボールを表示して，`padl_loop`ラベルに移動します．
 	
 	: left_side
 	 v8 := 2       # Set X direction to right
