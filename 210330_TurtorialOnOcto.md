@@ -8,30 +8,68 @@ ___
 Z80を題材にしてもよいのですが，結構複雑なので，超簡単なアセンブリ言語を題材にしましょう．
 世界中で何人このチュートリアルを必要としているかは不明ですが，もしいるとしたら将来はIT長者かもしれません．
 
-### chip8とは
+### Chip8とは
 
 1977年に設計された仮想マシンです．
 ゲームを作るのに適しており，現在でもマニアがゲームを作り続けられています．
-octoは，chip8を開発するための環境で，エディタやアセンブラなどが一緒になっています．
+Octoは，Chip8を開発するための環境で，エディタやアセンブラなどが一緒になっています．
 だから，とても簡単にゲームが作れます．
 
-### chip8入門
+#### Chip8入門
 
-chip8についての説明は避けて通れません．
-さまざまな言語で開発されたchip8エミュレータの記事
+まず，Chip8について理解しましょう．
+さまざまな言語で開発されたChip8エミュレータの記事
 [[1]](https://qiita.com/yukinarit/items/4bdc821f1e46b0688d0d)
 [[2]](https://qiita.com/whisper0077/items/b87f9a346fdf522a40fa)
 があります．
-これらの記事を読めば，概ね理解できると思います．
+これらの記事を読めば，概ねChip8の仕様が理解できると思います．
 特に，命令セットの説明があるので，どんな命令があるかは理解しておいてください．
 
-### octo入門
+#### Chip8の歴史
 
-chip8は非常に古いので，昔のアセンブリ言語の記法を使ってプログラミングされています．
-octoはalgol系の記法を用いて，アセンブリ言語を記述しやすくしています．
-それでは，簡単な例を見ながら，octoについて説明していきます．
+(興味がなければ，この項は読み飛ばしてください．)
 
-#### pongによる説明
+筆者は，20年くらい前からChip8について調べてきました．
+当時は，英語の文書をそのまま読んでいたのですが，先日日本語に翻訳された仕様[[3]](https://yukinarit.github.io/cowgod-chip8-tech-reference-ja/)を発見しました．
+折角ですので，Chip8の歴史についてお話していきます．
+
+Chip8というのは仕様ですので，Chip8というビデオゲーム機(ハードウェア)が存在したわけではありません．
+こんな感じの解釈系を作ると，ビデオゲームが簡単に作れるかもという目的で考案された仕様です．
+その意味だと，basicなどに近い概念です．ですので，Chip8エミュレータではなくて，Chip8インタープリタという呼び方の方が正確です．
+エミュレータを書いていると，ビデオゲーム機の理解不能な動きに困惑することがままありますが，Chip8はある程度決定論的な動きをしてくれます．
+そういう意味でも，エミュレータ(インタープリタ)を書きやすい利点があります．
+
+Chip8の歴史には，何回か盛り上がり(ムーブメント)がありました．
+まず最初は，70年代後半の発表時です．
+非力なPC上で実装されて，いくつかのビデオゲームが作られました．
+当時は紙に命令を直接書いていました．
+機能を追加するには，jump命令で別の場所に飛んでから，コードを追加することが繰り返されました．
+いわゆる「スパゲッティコード」です．
+筆者も教科書では習いましたが，初めて見たのはChip8上でした．
+Chip8はこのまま役割を終えるはずでしたが，90年代にHP製電卓上で復活します．
+同時に動作させるマシン性能も向上しており，schip等の機能拡張がおこなわれました．
+schipでは，画面の解像度が4倍になりました．
+2000年代に入ると，ビデオゲームで遊びたいというよりも，プログラマの習作として，自分の環境で動作するChip8エミュレータが盛んに書かれるようになります．
+筆者も最初はC++で，次はpythonで，そしてhaskellというように，3回書いています．
+当然のように，javascriptで書く方もいて，webブラウザ上でもChip8が動くようになります．
+そんな流れの中で，ニーモニックを古臭いアセンブラではなくて，少しC風の記法に変えて，ブラウザ上で動かせるOctoという実装[[4]](https://johnearnest.github.io/Octo/)が現れました．
+筆者は，コロナ禍になり，偶然それを発見しました．
+少し遊んでみると，とてもビデオゲームが作りやすく，はまっています．
+また，Octoは，xo-chipという独自の拡張もしています．
+
+最近の若い方は，こういった低レベルの技術に興味を持ちません．
+スペインの大学は，Octoを使い低レベルに興味を持ってもらう取り組み[[5]](https://www.researchgate.net/publication/334415595_APPLICATIONS_OF_CHIP-8_A_VIRTUAL_MACHINE_FROM_THE_LATE_SEVENTIES_IN_CURRENT_DEGREES_IN_COMPUTER_ENGINEERING)を考案しているようです．
+筆者が子供の頃は，ビデオゲームで遊びたい一心で，計算機のことを自然に学べてました．
+が，最近の子供は，なかなか学ぶ機会がないのかもしれません．
+
+### Octoとは
+
+Chip8は非常に古いので，昔のアセンブリ言語の記法を使ってプログラミングされています．
+OctoはAlgol系の記法を用いて，アセンブリ言語を記述しやすくしています．
+
+#### Octo入門
+
+それでは，簡単な例を見ながら，Octoについて説明していきます．
 
 まず，pongのサンプルを動かしてみましょう．
 右のURLを押してみてください．
@@ -64,12 +102,12 @@ pongという古いゲームが動きます．
 	64   vc := 63 # Set right player X coord.
 	65   vd := 12 # Set right player Y coord.
 
-octoでは，`: name`は，ラベルを意味します．
+Octoでは，`: name`は，ラベルを意味します．
 ラベルは，最終的には番地に変換されます．
-octoでは，`: main`は特別なラベルです．
+Octoでは，`: main`は特別なラベルです．
 コードは，ここを起点にして動作します．
-octoでは，`:=`はレジスタへの代入です．
-octoでは，`#`から改行までは，コメントです．
+Octoでは，`:=`はレジスタへの代入です．
+Octoでは，`#`から改行までは，コメントです．
 
 すなわち，このコードでは，
 `va`レジスタに，左のプレイヤのX座標(初期値)を代入します．
@@ -83,10 +121,10 @@ octoでは，`#`から改行までは，コメントです．
 
 次のコードをみてみましょう．
 `i`レジスタは，16ビッドレジスタです．
-chip8のメモリ空間を全て指し示すことができます．
+Chip8のメモリ空間を全て指し示すことができます．
 `i`レジスタに，パドルのスプライト(1x6ピクセル)の先頭アドレスを代入します．
 
-octoでは，chip8のdraw命令を`sprite`と記述します．
+Octoでは，Chip8のdraw命令を`sprite`と記述します．
 `va`レジスタ,`vb`の位置に縦6ピクセル分(左パドル)を表示します．
 `vc`レジスタ,`vd`の位置に縦6ピクセル分(右パドル)を表示します．
 
@@ -95,7 +133,7 @@ octoでは，chip8のdraw命令を`sprite`と記述します．
 
 レジスタveに，初期スコア(00)をセットして，表示します．
 左のプレイヤが1の位で，右のプレイヤが10の位に保存されます．
-octoでは，ラベルを直接書いた場合は，サブルーチンコールとなります．
+Octoでは，ラベルを直接書いた場合は，サブルーチンコールとなります．
 ですので，`draw_score`と書くと，サブルーチン`draw_score`が呼び出されます．
 
 	74   v6 := 3 # Set X coord. of ball to 3
@@ -196,7 +234,7 @@ octoでは，ラベルを直接書いた場合は，サブルーチンコール�
 ここからは，ボールの移動処理です．
 `i`レジスタのボールのスプライトの先頭アドレスを代入します．
 `v6`,`v7`レジスタの位置に，ボールを再表示します．
-chip8では，スプライトは排他的論理和(XOR)で表示されるため，再表示すると消去となります．
+Chip8では，スプライトは排他的論理和(XOR)で表示されるため，再表示すると消去となります．
 
 	118   v6 += v8  # Compute next X coord of the ball
 	119   v7 += v9  # Compute next Y coord of the ball
@@ -233,119 +271,95 @@ chip8では，スプライトは排他的論理和(XOR)で表示されるため�
 ボールがY座標の上端に到着した場合，`v9`レジスタ(ボールのY方向の速度)に+1を代入します．
 新しい位置にボールを表示して，`padl_loop`ラベルに移動します．
 	
-	: left_side
-	 v8 := 2       # Set X direction to right
-	 v3 := 1       # Set V3 to 1 in case left player misses ball
-	 v0 := v7      # Set V0 to V7 Y coord. of ball
-	 v0 -= vb      # Subtract position of paddle from ball
-	 jump pad_coll # Check for collision
+
+#### 練習問題
+
+ここまでの知識を使って，続きのコードを理解しましょう．
+
+	136  : left_side
+	137   v8 := 2       # Set X direction to right
+	138   v3 := 1       # Set V3 to 1 in case left player misses ball
+	139   v0 := v7      # Set V0 to V7 Y coord. of ball
+	140   v0 -= vb      # Subtract position of paddle from ball
+	141   jump pad_coll # Check for collision
 	
-	: right_side
-	 v8 := 254  # Set X direction to left
-	 v3 := 10   # Set V3 to 10 in case right player misses ball
-	 v0 := v7   # Set V0 to V7 Y coord. of ball
-	 v0 -= vd   # Subtract position of paddle from ball
+	143  : right_side
+	144   v8 := 254  # Set X direction to left
+	145   v3 := 10   # Set V3 to 10 in case right player misses ball
+	146   v0 := v7   # Set V0 to V7 Y coord. of ball
+	147   v0 -= vd   # Subtract position of paddle from ball
 	
-	: pad_coll
-	 if vf != 1 then jump ball_lost # if ball above paddle
+	148  : pad_coll
+	149   if vf != 1 then jump ball_lost # if ball above paddle
 	 
-	 v1 := 2                       # Set V1 to 02
-	 v0 -= v1                      # Subtract V1 from V0
-	 if vf != 1 then jump ball_top # Ball at top of paddle if ball at top of paddle
+	151   v1 := 2                       # Set V1 to 02
+	152   v0 -= v1                      # Subtract V1 from V0
+	153   if vf != 1 then jump ball_top # Ball at top of paddle if ball at top of paddle
 	 
-	 v0 -= v1                      # Subtract another 2 from V0
-	 if vf != 1 then jump pad_hit  # Ball in middle of paddle if ball at middle of paddle
+	155   v0 -= v1                      # Subtract another 2 from V0
+	156   if vf != 1 then jump pad_hit  # Ball in middle of paddle if ball at middle of paddle
 	 
-	 v0 -= v1                      # Subtract another 2 from V0
-	 if vf != 1 then jump ball_bot # Ball at bottom of paddle if ball at bottom of paddle
+	158   v0 -= v1                      # Subtract another 2 from V0
+	159   if vf != 1 then jump ball_bot # Ball at bottom of paddle if ball at bottom of paddle
 	
-	: ball_lost
-	 v0 := 32      # Set lost ball beep delay
-	 buzzer := v0  # Beep for lost ball
+	161  : ball_lost
+	162   v0 := 32      # Set lost ball beep delay
+	163   buzzer := v0  # Beep for lost ball
 	 
-	 draw_score # Erase previous score
-	 ve += v3   # Add 1 or 10 to score depending on V3
-	 draw_score # Write new score
+	164   draw_score # Erase previous score
+	165   ve += v3   # Add 1 or 10 to score depending on V3
+	166   draw_score # Write new score
 	 
-	 v6 := 62                # Set ball X coord. to right side
-	 if v3 != 1 then v6 := 3 # Set ball X coord. to left side if left player got point
-	 v8 := 0xfe              # Set direction to left
-	 if v3 != 1 then v8 := 2 # Set direction to right  if left player got point
-	 jump big_loop           #
+	168   v6 := 62                # Set ball X coord. to right side
+	169   if v3 != 1 then v6 := 3 # Set ball X coord. to left side if left player got point
+	170   v8 := 0xfe              # Set direction to left
+	171   if v3 != 1 then v8 := 2 # Set direction to right  if left player got point
+	172   jump big_loop           #
 	 
-	: ball_top
-	 v9 += 0xff                    # Subtract 1 from V9, ball Y direction 
-	 if v9 == 0xfe then v9 := 0xff # Set V9=FF (-1)  if V9 == FE (-2)
-	 jump pad_hit                  #
+	174  : ball_top
+	175   v9 += 0xff                    # Subtract 1 from V9, ball Y direction 
+	176   if v9 == 0xfe then v9 := 0xff # Set V9=FF (-1)  if V9 == FE (-2)
+	177   jump pad_hit                  #
 
-	: ball_bot
-	 v9 += 1                   # Add 1 to V9, ball Y direction
-	 if v9 == 2 then v9 := 1   # Set V9=01  if V9 == 02
+	179  : ball_bot
+	180   v9 += 1                   # Add 1 to V9, ball Y direction
+	181   if v9 == 2 then v9 := 1   # Set V9=01  if V9 == 02
 	
-	: pad_hit
-	 v0 := 4        # Set beep for paddle hit
-	 buzzer := v0   # Sound beep
+	183  : pad_hit
+	184   v0 := 4        # Set beep for paddle hit
+	185   buzzer := v0   # Sound beep
 	 
-	 v6 += 1                    #
-	 if v6 == 64 then v6 += 254 #
-	 jump ball_loop             #
+	187   v6 += 1                    #
+	188   if v6 == 64 then v6 += 254 #
+	189   jump ball_loop             #
 	 
-	: draw_score
-	 i := score     # Get address of Score
-	 bcd ve         # Stores in memory BCD representation of VE
-	 load v2        # Reads V0...V2 in memory, so the score
-	 i := hex v1    # I points to hex char in V1, so the 1st score char
-	 v4 := 0x14     # Set V4 to the X coord. to draw 1st score char
-	 v5 := 0        # Set V5 to the Y coord. to draw 1st score char
-	 sprite v4 v5 5 # Draw 8*5 sprite at (V4,V5) from M[I], so char V1
-	 v4 += 0x15     # Set X to the X coord. of 2nd score char
-	 i := hex v2    # I points to hex char in V2, so 2nd score char
-	 sprite v4 v5 5 # Draw 8*5 sprite at (V4,V5) from M[I], so char V2
-	 return         # Return
+	191  : draw_score
+	192   i := score     # Get address of Score
+	193   bcd ve         # Stores in memory BCD representation of VE
+	194   load v2        # Reads V0...V2 in memory, so the score
+	195   i := hex v1    # I points to hex char in V1, so the 1st score char
+	196   v4 := 0x14     # Set V4 to the X coord. to draw 1st score char
+	197   v5 := 0        # Set V5 to the Y coord. to draw 1st score char
+	198   sprite v4 v5 5 # Draw 8*5 sprite at (V4,V5) from M[I], so char V1
+	199   v4 += 0x15     # Set X to the X coord. of 2nd score char
+	200   i := hex v2    # I points to hex char in V2, so 2nd score char
+	201   sprite v4 v5 5 # Draw 8*5 sprite at (V4,V5) from M[I], so char V2
+	202   return         # Return
 
-	: paddle
-  	 0x80 0x80 0x80 0x80 0x80 0x80
+	204  : paddle
+  	205   0x80 0x80 0x80 0x80 0x80 0x80
 	
-	: ball
-	  0x80 0x80
+	207  : ball
+	208   0x80 0x80
 	
-	: score
-	  0x00 0x00 0x00 0x00
+	210  : score
+	211   0x00 0x00 0x00 0x00
 
-### chip8の歴史
+### おわりに
 
-筆者は，20年くらい前からchip8について調べてきました．
-当時は，英語の文書をそのまま読んでいたのですが，先日日本語に翻訳された仕様[[3]](https://yukinarit.github.io/cowgod-chip8-tech-reference-ja/)を発見しました．
-折角ですので，chip8の歴史についてお話していきます．
-
-chip8というのは仕様ですので，chip8というビデオゲーム機(ハードウェア)が存在したわけではありません．
-こんな感じの解釈系を作ると，ビデオゲームが簡単に作れるかもという目的で考案された仕様です．
-その意味だと，basicなどに近い概念です．ですので，chip8エミュレータではなくて，chip8インタープリタという呼び方の方が正確です．
-エミュレータを書いていると，ビデオゲーム機の理解不能な動きに困惑することがままありますが，chip8はある程度決定論的な動きをしてくれます．
-そういう意味でも，エミュレータ(インタープリタ)を書きやすい利点があります．
-
-chip8の歴史には，何回か盛り上がり(ムーブメント)がありました．
-まず最初は，70年代後半の発表時です．
-非力なPC上で実装されて，いくつかのビデオゲームが作られました．
-当時は紙に命令を直接書いていました．
-機能を追加するには，jump命令で別の場所に飛んでから，コードを追加することが繰り返されました．
-いわゆる「スパゲッティコード」です．
-筆者も教科書では習いましたが，初めて見たのはchip8上でした．
-chip8はこのまま役割を終えるはずでしたが，90年代にHP製電卓上で復活します．
-同時に動作させるマシン性能も向上しており，schip等の機能拡張がおこなわれました．
-schipでは，画面の解像度が4倍になりました．
-2000年代に入ると，ビデオゲームで遊びたいというよりも，プログラマの習作として，自分の環境で動作するchip8エミュレータが盛んに書かれるようになります．
-筆者も最初はC++で，次はpythonで，そしてhaskellというように，3回書いています．
-当然のように，javascriptで書く方もいて，webブラウザ上でもchip8が動くようになります．
-そんな流れの中で，ニーモニックを古臭いアセンブラではなくて，少しC風の記法に変えて，ブラウザ上で動かせるoctoという実装[[4]](https://johnearnest.github.io/Octo/)が現れました．
-筆者は，コロナ禍になり，偶然それを発見しました．
-少し遊んでみると，とてもビデオゲームが作りやすく，はまっています．
-また，octoは，xo-chipという独自の拡張もしています．
-
-最近の若い方は，こういった低レベルの技術に興味を持ちません．
-スペインの大学は，octoを使い低レベルに興味を持ってもらう取り組み[[5]](https://www.researchgate.net/publication/334415595_APPLICATIONS_OF_chip8_A_VIRTUAL_MACHINE_FROM_THE_LATE_SEVENTIES_IN_CURRENT_DEGREES_IN_COMPUTER_ENGINEERING)を考案しているようです．
-筆者が子供の頃は，ビデオゲームで遊びたい一心で，計算機のことを自然に学べてました．
-が，最近の子供は，なかなか学ぶ機会がないのかもしれません．
+この文書では，Octoという環境でChip8向けゲームを作る方法を説明しました．
+この文章は，書きかけです．
+今後加筆される可能性が高いです．
 
 ___
 
