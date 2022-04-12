@@ -4,7 +4,7 @@
 
 ### 2021-07-28
 
-[ゲーム研究の手引き(文化庁)](https://digrajapan.org/app-def/S-102/DiGRAJ_WP/wp-content/uploads/2019/06/guide_to_game_studies_v2_public.pdf)を読んだ時の簡単なまとめです．その1です．
+[ゲーム研究の手引き（文化庁）](https://digrajapan.org/app-def/S-102/DiGRAJ_WP/wp-content/uploads/2019/06/guide_to_game_studies_v2_public.pdf)を読んだ時の簡単なまとめです．その1です．
 
 - Part 1 ゲーム研究の全体マップ（松永伸司）
   - 1.ゲーム研究の地図を作る
