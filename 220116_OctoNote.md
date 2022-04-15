@@ -134,4 +134,10 @@ Octo/Chip8を使って，ここ1年間で復刻したビデオゲームです．
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/octo/screenshots/amabie15.png)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/octo/screenshots/dodge44.png)
 
+### 2022-04-11
+
+これまでは，Wikiに書いていた文章をMarkdown化して，Gitリポジトリに移動しておきました．
+中身は変わっていませんので，特に気にしないでください．
+cf. https://github.com/jay-kumogata/RetroGames/tree/main/doc
+
 以上
