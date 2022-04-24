@@ -136,8 +136,15 @@ Octo/Chip8を使って，ここ1年間で復刻したビデオゲームです．
 
 ### 2022-04-11
 
-これまでは，Wikiに書いていた文章をMarkdown化して，Gitリポジトリに移動しておきました．
-中身は変わっていませんので，特に気にしないでください．
+これまでは，Wikiに書いていた文章をMarkdown化して，GitHubリポジトリに移動しました．
+記載した内容は特に変更していません．
 cf. https://github.com/jay-kumogata/RetroGames/tree/main/doc
+
+### 2022-04-23
+
+昨年作っていたマスターマインド(簡易版/本格版)のソースコードをGitHubに上げ忘れていました．
+GitHubに上げましたので，そのお知らせです．
+Pyxelに移植を検討していますが，少し逡巡しています．
+cf. https://github.com/jay-kumogata/RetroGames/tree/main/octo/
 
 以上
