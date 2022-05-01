@@ -50,3 +50,23 @@ Pyxelを少し練習しました．pngファイルが読み込めるみたいで
 Chip8版のキャラクタ(数字等)が，6x6ピクセルなので3倍弱に拡大して，Pyxel版のキャラクタ(数字)は16x16ピクセルで描くことにしました．
 Chip8の画面(64x32ピクセル)は，3倍に拡大して，192x96ピクセルで初期化しました．
 画面設計は完了です．
+
+### 2022-05-01
+
+Alan Turingという数学者にいます．
+彼の業績には，Turing Machine(計算モデル)，Turing Test(人工知能)，Turing Bombe(暗号解読)があります．
+そして，晩年の業績として，Turing Patterns(セルオートマトン)があります．
+とある偏微分方程式を数値的に解くと，自然界で見られる模様が現れるというものです(産業的な応用は現時点では不明です)．
+[Python](https://ipython-books.github.io/124-simulating-a-partial-differential-equation-reaction-diffusion-systems-and-turing-patterns/)実装があるので，練習も兼ねて，Pyxelで表示させてみました．
+
+最初はランダムな状態から開始されています．
+時間が経過していくと，島ができてくるのが分かります．
+Pyxelでは，パレットが固定されているので，ヒートマップのような表示はできません．
+ここでは，負の値は暗い色で，正の値は明るい色で表示されるように工夫しました．
+しかしながら，計算機が遅い時代に手で計算してたAlan Turingは，やはり天才です．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/turing/screenshots/turing01.gif)
+
+Turing Patternsを表示するには，いろいろなモデルがあるようです．
+ここでは，元東京大学教授の南雲仁一氏が考案した「FitzHugh–Nagumoモデル」を利用しています．
+他にも，「Gray-Scottモデル」等があるようですが，Pyxelの練習ですでので，これ以上は深入りしないことにします．
