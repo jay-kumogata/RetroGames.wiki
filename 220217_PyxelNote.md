@@ -70,3 +70,9 @@ Pyxelでは，パレットが固定されているので，ヒートマップの
 Turing Patternsを表示するには，いろいろなモデルがあるようです．
 ここでは，元東京大学教授の南雲仁一氏が考案した「FitzHugh–Nagumoモデル」を利用しています．
 他にも，「Gray-Scottモデル」等があるようですが，Pyxelの練習ですでので，これ以上は深入りしないことにします．
+
+### 2022-05-02
+
+[Github Wiki](https://github.com/jay-kumogata/RetroGames/wiki/220217_PyxelNote)の方にも転載しました．
+また，[ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/turing)も上げました．<br>
+一連のtweetsは，絵的には美しくないので，しばらくしたら削除すると思います．ナウシカみたい．
