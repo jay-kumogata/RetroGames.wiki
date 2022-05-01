@@ -74,5 +74,5 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 ### 2022-05-02
 
 [Github Wiki](https://github.com/jay-kumogata/RetroGames/wiki/220217_PyxelNote)の方にも転載しました．
-また，[ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/turing)も上げました．<br>
-一連のtweetsは，絵的には美しくないので，しばらくしたら削除すると思います．ナウシカみたい．
+また，[ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/turing)も上げました．
+一連のtweetsは，絵的には美しくないので，しばらくしたら削除すると思います．ナウシカのセリフみたいですね．
