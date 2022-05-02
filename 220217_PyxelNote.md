@@ -54,8 +54,8 @@ Chip8の画面(64x32ピクセル)は，3倍に拡大して，192x96ピクセル�
 ### 2022-05-01
 
 Alan Turingという数学者がいます．
-彼の大きな業績には，Turing Machine(計算モデル)，Turing Test(人工知能)，Turing Bombe(暗号解読)があります．
-そして，晩年の大きな業績として，Turing Patterns(セルオートマトン)もあります．
+彼の大きな業績としては，Turing Machine(計算モデル)，Turing Test(人工知能)，Turing Bombe(暗号解読)が有名です．
+そして，晩年のあまり知られていない業績として，Turing Pattern(セルオートマトン)もあります．
 とある偏微分方程式を数値的に解くと，自然界で見られる模様が現れるというものです(産業的な応用は現時点では不明です)．
 [Python実装](https://ipython-books.github.io/124-simulating-a-partial-differential-equation-reaction-diffusion-systems-and-turing-patterns/)があるので，練習も兼ねて，Pyxelで表示させてみました．
 
