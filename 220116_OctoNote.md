@@ -18,6 +18,11 @@ David Winter氏によるBreakout (Brix hack / 1997年)も復刻させました�
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout06.png)
 ![](https://github.com/jay-kumogata/Nostalgia/blob/main/octo/screenshots/breakout07.png)
 
+### 2022-01-23
+
+昨年末にしかかりになってた，breakoutのocto化を終わらせました．
+ゲーム作りはしばらくお休み予定です（そもそもはじめてもないかもしれませんが）．
+
 ### 2022-01-31
 
 [Mastering CHIP-8](https://github.com/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908)という比較的新しい文書を見つけました．
@@ -146,29 +151,5 @@ cf. https://github.com/jay-kumogata/RetroGames/tree/main/doc
 GitHubに上げましたので，そのお知らせです．
 Pyxelに移植を検討していますが，少し逡巡しています．
 cf. https://github.com/jay-kumogata/RetroGames/tree/main/octo/
-
-### 2022-05-08
-
-mastermindシリーズには，下記のバージョンがあります．
-
-- 簡易版(4行): クラシック数字 / デザイン数字 / 麻雀数字
-- 本格版(5行): クラシック数字 / デザイン数字
-
-また，mastermindのアルゴリズムは，下記の通りです．
-
-- (1) 初期画面表示
-- (2) 解答(ANS)作成　乱数(0から7まで:5行バージョンの場合 ⇒ 1から6まで: 4行バージョンの場合)
-  - ⇒数字の種類を8種類から6種類にすることで簡単にしている(5行⇒4行)
-- (3) キー(IN)入力(1から6まで)　F→キャンセルロジック
-- (4) バー表示
-  - (4-1) ドットバー
-    - 場所と数字が一致した場合に表示　一致数+1
-    - COPY(=ANS)　⇔　IN を比較
-    - 4個とも一致したら、あたり　⇒　(5) 解答表示へ
-  - (4-2) 白いバー
-    - ドットバーは除いて、数字が一致した時に表示
-    - COPY(=ANS) × INで総当たり(ドットバーを表示したところは除外しておく)で比較
-- ステップ(3)から(4)までを10回繰り返す
-- (5) 解答表示(ANS)　⇒　点滅
 
 以上
