@@ -82,7 +82,7 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 15年以上前に書いたPython版Chip8エミュレータ([PyChip8](https://github.com/jay-kumogata/PyChip8))をPyxelで書き直しました．
 Pyxelの場合には，1画面を処理する毎に，ロジック更新(update())と画面更新(draw())が実行されます．
 そのため，Chip8エミュレータのようなプログラムは，比較的書きやすいです．
-おまけ機能として，Chip8の1ドットをPyxelの4x4x16色ピクセルで表現してみました．#Pyxel #Chip8
+おまけ機能として，Chip8の1ドットをPyxelの4x4x16色ピクセルで表現してみました．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelchip8/screenshots/PONG01.gif)
 
@@ -92,30 +92,26 @@ Pyxelの場合には，1画面を処理する毎に，ロジック更新(update(
 OctoからPyxelに変換する変換系を書く方が楽しそうですが，まずはお手軽に模擬系を書くことにしました．
 昔書いたコードがほぼ流用できました．
 VBRIXが動作しない等，若干精度が悪いみたいですが，そこは放置かなと考えています．
-3dnesの技術を使うと，キャラクターをグレードアップできるかもしれません．
-
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelchip8/screenshots/PONG02.gif)
+3DNesの技術を使うと，キャラクターをグレードアップできるかもしれません．
 
 Chip8の場合には，draw_sprite命令の前に，iレジスタにスプライトの先頭番地を保存します．
 そのアドレス毎に，属性情報を事前に準備しておけば，キャラクタに色(16色)を塗ることができそうです．
-ちなみに，3dnesの場合には，3次元ピクセルを事前に用意しておいて，3次元表示を実現しているようです．
+ちなみに，3DNesの場合には，3次元ピクセルを事前に用意しておいて，3次元表示を実現しているのではないかと想像しています．
 
 ### 2022-05-07
 
 Pyxel版Chip8エミュレータ(PyxelChip8(仮称))の進捗です．
 VBRIXが動作しない不具合は，エミュレーションのスレッドを分離することで直りました．
 その結果，動きが速くなってしまったので，適当にスリープ処理を入れています．
-vsyncタイミングも超適当な実装なので，明日修正するかもしれません．#Pyxel #Chip8
+vsyncタイミングも超適当な実装なので，明日修正するかもしれません．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelchip8/screenshots/VBRIX02.gif)
 
 Chip8命令でキー入力を待つ命令を模擬するコードで，単純にウェイト処理していると，キー入力を監視する処理にCPU時間が割り当てられず，永遠にウェイトしてしまう不具合でした．
 前回Pygameを利用した時に修正していた不具合でしたが，同じ間違いをしてしまいました．
-Pygameを利用した前回のコードを見て，「なぜスレッドを起動しているのだろうか」と素朴に考えてしまいました．#Pyxel #Chip8
-
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelchip8/screenshots/VBRIX01.gif)
+Pygameを利用した前回のコードを見て，「なぜスレッドを起動しているのだろうか」と素朴に考えてしまいました．
 
 ソースコードを綺麗にして，[GitHub](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pyxelchip8)の方に上げておきました．
 Readmeも適当な英語で書いておきました(スペルも結構忘れてますね)．
 vsyncタイミング修正も未着手なので，そこも適当実装です(そもそも実機は存在しないので，多少適当でも許されるでしょう)．
-Pythonの練習もできたので，次はオリジナルのゲームを作りたいです．#Pyxel #Chip8 
+Pythonの練習もできたので，次はオリジナルのゲームを作りたいです． 
