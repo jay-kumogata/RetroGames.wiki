@@ -76,3 +76,26 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 [Github Wiki](https://github.com/jay-kumogata/RetroGames/wiki/220217_PyxelNote)の方にも転載しました．
 また，[ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/turing)も上げました．
 一連のtweetsは，絵的には美しくないので，しばらくしたら削除すると思います(ナウシカのセリフではありませんが)．
+
+### 2022-05-05
+
+15年以上前に書いたPython版Chip8エミュレータ[PyChip8](https://github.com/jay-kumogata/PyChip8)をPyxelで書き直しました．
+Pyxelの場合には，1画面を処理する毎に，ロジック更新(update())と画面更新(draw())が実行されます．
+そのため，Chip8エミュレータのようなプログラムは，比較的書きやすいです．
+おまけ機能として，Chip8の1ドットをPyxelの4x4x16色ピクセルで表現してみました．#Pyxel #Chip8
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelchip8/screenshots/PONG01.gif)
+
+### 2022-05-06
+
+3月頃に、Chip8アセンブリ言語(Octo)をPyxelに変換する夢をみました．
+OctoからPyxelに変換する変換系を書く方が楽しそうですが，まずはお手軽に模擬系を書くことにしました．
+昔書いたコードがほぼ流用できました．
+VBRIXが動作しない等，若干精度が悪いみたいですが，そこは放置かなと考えています．
+3dnesの技術を使うと，キャラクターをグレードアップできるかもしれません．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelchip8/screenshots/PONG02.gif)
+
+Chip8の場合には，draw_sprite命令の前に，iレジスタにスプライトの先頭番地を保存します．
+そのアドレス毎に，属性情報を事前に準備しておけば，キャラクタに色(16色)を塗ることができそうです．
+ちなみに，3dnesの場合には，3次元ピクセルを事前に用意しておいて，3次元表示を実現しているようです．
