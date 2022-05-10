@@ -79,7 +79,7 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 
 ### 2022-05-05
 
-15年以上前に書いたPython版Chip8エミュレータ[PyChip8](https://github.com/jay-kumogata/PyChip8)をPyxelで書き直しました．
+15年以上前に書いたPython版Chip8エミュレータ([PyChip8](https://github.com/jay-kumogata/PyChip8))をPyxelで書き直しました．
 Pyxelの場合には，1画面を処理する毎に，ロジック更新(update())と画面更新(draw())が実行されます．
 そのため，Chip8エミュレータのようなプログラムは，比較的書きやすいです．
 おまけ機能として，Chip8の1ドットをPyxelの4x4x16色ピクセルで表現してみました．#Pyxel #Chip8
