@@ -127,3 +127,9 @@ Pythonの練習もできたので，次はオリジナルのゲームを作り�
 昨日の夜，PyxelChip8で自作ゲーム「アマビエ」を動かしてみました．特に問題なく動きました．アマビエが活躍して，このまま疫病終息するといいですね．そろそろ起床しようかな．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelchip8/screenshots/amabie02.gif)
+
+### 2022-05-15
+
+最初のGIFアニメだと，アマビエが疫病にやられるシーンが繰り返されるので，縁起が悪いですね．本当は，アマビエがお札を投げて，疫病を退治するゲームです．GIFアニメを取り直しました．それと，前回から色味を赤っぽく変更しています．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelchip8/screenshots/amabie01.gif)
