@@ -152,4 +152,10 @@ GitHubに上げましたので，そのお知らせです．
 Pyxelに移植を検討していますが，少し逡巡しています．
 cf. https://github.com/jay-kumogata/RetroGames/tree/main/octo/
 
+### 2022-06-08
+
+COSMAC VIPとCHIP-8の設計者Joseph Weisbecker氏の娘さんJoyce Weisbecker氏が，世界最初の女性ゲームデザイナーに認定されているそうです．
+日本人最初の女性ゲームデザイナーは，高橋はるみちゃんでしょうか．
+cf. https://www.fastcompany.com/90147592/rediscovering-historys-lost-first-female-video-game-designer
+
 以上
