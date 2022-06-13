@@ -176,3 +176,13 @@ pyxelで表示させているのは，最後にpyxelchip8と組み合わせて�
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini04.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini05.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini06.gif)
+
+### 2022-06-12
+
+今日も，ウォーキング(散歩)を2時間位してきました(昨日と同じルートです)．
+その後に，筐体のデザインを改造してみました．
+ゲーム毎に筐体デザインを変えることにしました．
+これは，アマビエ専用です．アマビエイラストと青海波(波模様)を書き加えてみました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini07.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini08.gif)
