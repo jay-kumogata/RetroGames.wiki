@@ -151,7 +151,7 @@ PyxelChip8のコードの大半は、15年前に書いたものです．
 プライベートでは，コーディングではなくて，なるべくウォーキングすることにします．
 Pyxelの宣伝に少しは役立てたでしょうか．
 
-### 2022-06-11
+### 2022-06-09
 
 他の方が筐体を組み立てる様子にあこがれて，ドット絵で筐体を描きはじめました．
 外枠はできあがりました．
@@ -159,8 +159,20 @@ pyxelで表示させているのは，最後にpyxelchip8と組み合わせて�
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini01.gif)
 
-### 2022-06-12
+### 2022-06-10
 
 筐体のデザインは，どうしよう．タイトルは，Amabieにしよう．右にイラストを書こうかな．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini02.gif)
+
+### 2022-06-11
+
+ウォーキング(散歩)を2時間位してきました．
+その後に，少しPyxelをいじったら，筐体の中でChip8が動くようになりました．
+他のゲームも動くことを考えたら，Chip8 Mini等の汎用的なタイトルの方がいいのかもしれません．
+今日はここまでで，ゲーム漁りにいきます．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini03.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini04.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini05.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini06.gif)
