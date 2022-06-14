@@ -170,9 +170,6 @@ pyxelで表示させているのは，最後にpyxelchip8と組み合わせて�
 他のゲームも動くことを考えたら，Chip8 Mini等の汎用的なタイトルの方がいいのかもしれません．
 今日はここまでで，ゲーム漁りにいきます．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini03.gif)
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini04.gif)
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini05.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini06.gif)
 
 ### 2022-06-12
@@ -182,5 +179,4 @@ pyxelで表示させているのは，最後にpyxelchip8と組み合わせて�
 ゲーム毎に筐体デザインを変えることにしました．
 これは，アマビエ専用です．アマビエイラストと青海波(波模様)を書き加えてみました．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini07.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini08.gif)
