@@ -180,3 +180,11 @@ pyxelで表示させているのは，最後にpyxelchip8と組み合わせて�
 これは，アマビエ専用です．アマビエイラストと青海波(波模様)を書き加えてみました．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini08.gif)
+
+### 2022-06-17
+
+今週は，Breakoutの筐体デザインを考えていました．
+Atari製の筐体を参考にしているつもりですが，少し派手すぎかもしれません．
+David Winter氏のBreakoutをChip8で動かしています．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini09.gif)
