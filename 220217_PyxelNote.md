@@ -157,11 +157,11 @@ Pyxelの宣伝に少しは役立てたでしょうか．
 外枠はできあがりました．
 pyxelで表示させているのは，最後にpyxelchip8と組み合わせて，筐体の中でchip8を動かすためです．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Amabie01.gif)
 
 筐体のデザインは，どうしよう．タイトルは，Amabieにしよう．右にイラストを書こうかな．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini02.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Amabie02.gif)
 
 ### 2022-06-11
 
@@ -170,7 +170,7 @@ pyxelで表示させているのは，最後にpyxelchip8と組み合わせて�
 他のゲームも動くことを考えたら，Chip8 Mini等の汎用的なタイトルの方がいいのかもしれません．
 今日はここまでで，ゲーム漁りにいきます．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini06.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Amabie06.gif)
 
 ### 2022-06-12
 
@@ -179,7 +179,7 @@ pyxelで表示させているのは，最後にpyxelchip8と組み合わせて�
 ゲーム毎に筐体デザインを変えることにしました．
 これは，アマビエ専用です．アマビエイラストと青海波(波模様)を書き加えてみました．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini08.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Amabie08.gif)
 
 ### 2022-06-17
 
@@ -187,4 +187,4 @@ pyxelで表示させているのは，最後にpyxelchip8と組み合わせて�
 Atari製の筐体を参考にしているつもりですが，少し派手すぎかもしれません．
 David Winter氏のBreakoutをChip8で動かしています．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/chip8mini09.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Breakout01.gif)
