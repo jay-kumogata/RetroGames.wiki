@@ -188,3 +188,31 @@ Atari製の筐体を参考にしているつもりですが，少し派手すぎ
 David Winter氏のBreakoutをChip8で動かしています．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Breakout01.gif)
+
+### 2022-06-22
+
+今週は，Snakeの筐体デザインを考えていました．
+肝心のSnakeが動かなかったので，少し調べると，「0x8XY5 : VX = VX - VY, VF = Not Borrow」命令に実装誤りがあり，15年越しに修正しました．
+画面はアンバーディスプレイ風にしてみました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Snake01.gif)
+
+0x8XY5命令を，
+
+	  VX = VX - VY
+	  if VX < 0 then
+	    VF=0
+	    VX=VX+0x100
+	  else
+	    VF=1
+
+と実装していました．VX≡VF<0の場合，VF=0x100になってしまいます．
+
+	  VX = VX - VY
+	  if VX < 0 then
+	    VX=VX+0x100
+	    VF=0
+	  else
+	    VF=1
+
+と実装すると，VF=0になり，正しく動作します．
