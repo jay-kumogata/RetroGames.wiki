@@ -189,6 +189,10 @@ David Winter氏のBreakoutをChip8で動かしています．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Breakout01.gif)
 
+### 2022-06-18
+
+一応，[ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/chip8mini)を公開しました．
+
 ### 2022-06-22
 
 今週は，Snakeの筐体デザインを考えていました．
