@@ -220,3 +220,12 @@ David Winter氏のBreakoutをChip8で動かしています．
 	    VF=1
 
 と実装すると，VF=0になり，正しく動作します．
+
+### 2022-06-25
+
+[GitHub](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/chip8mini)の方にソースコードを上げました．
+「0xFX55 : Save V0..VX in memory starting at M(I)」命令と「0xFX65 : Load V0..VX from memory starting at M(I)」命令の実装誤りも修正しました．
+仕様からは読み取れませんが，副作用として，Iレジスタがインクリメントされるようです．
+Mastermind(4row)は，そのように実装されていました．
+
+以上
