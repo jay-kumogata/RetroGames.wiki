@@ -232,7 +232,7 @@ Mastermind(4row)は，そのように実装されていました．
 
 Chip8Miniの第4弾は，MasterMind筐体です．
 バブルンとボブルンがマスターマインドを遊んでいるイラストを入れていました．
-海野和子氏へのオマージュです(タイトー社の著作権侵害ではありません)．
+海野和子氏へのオマージュです(タイトー社の著作権を侵害する意図は全くありません)．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Mastermind01.gif)
 
