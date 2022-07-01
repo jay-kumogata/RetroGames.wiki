@@ -200,7 +200,6 @@ Chip8Miniの第3弾は，Snakeを動かす筐体デザインです．
 画面はアンバーディスプレイ風にしてみました．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Snake01.gif)
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Snake02.gif)
 
 0x8XY5命令を，
 
@@ -235,5 +234,9 @@ Chip8Miniの第4弾は，MasterMindを動かす筐体デザインです．
 先日の[ZUNTATA NIGHTスペシャル『ZUNTATA35周年記念祭』](https://www.youtube.com/watch?v=u9inj3uCxOQ)に出演していた海野和子氏へのオマージュとして，バブルンとボブルンがマスターマインドで遊んでいるイラストを描いてみました(タイトー社の著作権を侵害する意図は全くありません)．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Mastermind01.gif)
+
+Chip8Miniの第3弾としてデザインしたSnake筐体に，蛇のイラストを描いてみました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Snake02.gif)
 
 以上
