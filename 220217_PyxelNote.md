@@ -195,7 +195,7 @@ David Winter氏のBreakoutをChip8で動かしています．
 
 ### 2022-06-22
 
-今週は，Snakeの筐体デザインを考えていました．
+Chip8Miniの第3弾は，Snakeを動かす筐体デザインです．
 肝心のSnakeが動かなかったので，少し調べると，「0x8XY5 : VX = VX - VY, VF = Not Borrow」命令に実装誤りがあり，15年越しに修正しました．
 画面はアンバーディスプレイ風にしてみました．
 
@@ -230,9 +230,8 @@ Mastermind(4row)は，そのように実装されていました．
 
 ### 2022-07-01
 
-Chip8Miniの第4弾は，MasterMind筐体です．
-バブルンとボブルンがマスターマインドを遊んでいるイラストを入れていました．
-海野和子氏へのオマージュです(タイトー社の著作権を侵害する意図は全くありません)．
+Chip8Miniの第4弾は，MasterMindを動かす筐体デザインです．
+先日の[ZUNTATA NIGHTスペシャル『ZUNTATA35周年記念祭』](https://www.youtube.com/watch?v=u9inj3uCxOQ)に出演していた海野和子氏へのオマージュとして，バブルンとボブルンがマスターマインドで遊んでいるイラストを描いてみました(タイトー社の著作権を侵害する意図は全くありません)．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Mastermind01.gif)
 
