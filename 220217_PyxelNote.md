@@ -228,4 +228,12 @@ David Winter氏のBreakoutをChip8で動かしています．
 仕様からは読み取れませんが，副作用として，Iレジスタがインクリメントされるようです．
 Mastermind(4row)は，そのように実装されていました．
 
+### 2022-07-01
+
+Chip8Miniの第4弾は，MasterMind筐体です．
+バブルンとボブルンがマスターマインドを遊んでいるイラストを入れていました．
+海野和子氏へのオマージュです(タイトー社の著作権侵害ではありません)．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Mastermind01.gif)
+
 以上
