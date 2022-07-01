@@ -200,6 +200,7 @@ Chip8Miniの第3弾は，Snakeを動かす筐体デザインです．
 画面はアンバーディスプレイ風にしてみました．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Snake01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Snake02.gif)
 
 0x8XY5命令を，
 
