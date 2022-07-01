@@ -230,12 +230,13 @@ Mastermind(4row)は，そのように実装されていました．
 
 ### 2022-07-01
 
-Chip8Miniの第4弾は，MasterMindを動かす筐体デザインです．
-先日の[ZUNTATA NIGHTスペシャル『ZUNTATA35周年記念祭』](https://www.youtube.com/watch?v=u9inj3uCxOQ)に出演していた海野和子氏へのオマージュとして，バブルンとボブルンがマスターマインドで遊んでいるイラストを描いてみました(タイトー社の著作権を侵害する意図は全くありません)．
+Chip8Miniの第4弾として，今週はMasterMindを動かす筐体デザインを考えていました．
+先日の[ZUNTATA NIGHTスペシャル『ZUNTATA35周年記念祭』](https://www.youtube.com/watch?v=u9inj3uCxOQ)に出演していた海野和子氏へのオマージュとして，バブルンとボブルンがマスターマインドで遊んでいるイラストを描いてみました．
+タイトー社の著作権を侵害する意図は全くありません．問題あるようでしたら，ご連絡下さい．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Mastermind01.gif)
 
-Chip8Miniの第3弾としてデザインしたSnake筐体に，蛇のイラストを描いてみました．
+Chip8Miniの第3弾として，先週デザインしたSnake筐体に，蛇のイラストを描き加えてみました．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Snake02.gif)
 
