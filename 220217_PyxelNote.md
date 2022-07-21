@@ -240,4 +240,13 @@ Chip8Miniの第3弾として，先週デザインしたSnake筐体に，蛇の�
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Snake02.gif)
 
+### 2022-07-20
+
+Pyxelで，ニキシー管時計を作りはじめました．
+まず，ニキシー管のドット絵を描いてみましたが，少しおもちゃっぽい感じの仕上がりです．
+電源をOFF/ONすると，LEDチェック（カウントアップ）が走るLED電卓を持っていたのですが，そのことを思い出しました．
+この続きを作るかは微妙です．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/nixie/screenshots/Nixie01.gif)
+
 以上
