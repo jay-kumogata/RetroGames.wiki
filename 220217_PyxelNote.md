@@ -249,4 +249,12 @@ Pyxelで，ニキシー管時計を作りはじめました．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/nixie/screenshots/Nixie01.gif)
 
+### 2022-08-07
+
+Chip8Miniの第5弾として，今週はネオン管を使った筐体デザインを考えてみました．
+80年代後半のビアバーに飾ってあったようなネオンサインをイメージして描いてみました．
+この物質的な発展が無限に続くような，そんな楽観的な空気感が伝わるとよいのですが．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/chip8mini/screenshots/Neon01.gif)
+
 以上
