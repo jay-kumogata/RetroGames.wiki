@@ -9,7 +9,7 @@
   - [02_産業論的アプローチ](https://github.com/jay-kumogata/RetroGames/wiki/02_02_IndustrialApproach): いかにゲーム産業が発展したかを産業論として研究
     - 例: スペースインベーダーが進化してギャラクシアンが開発等
   - [03_ゲームマシンアーカイブ](https://github.com/jay-kumogata/RetroGames/wiki/02_03_GMANote): GM誌を年代別に調査
-  - 04_海外ゲーム史研究: 海外のゲーム史を調査
+  - [04_海外ゲーム史研究](https://github.com/jay-kumogata/RetroGames/wiki/02_04_WesternGames): 海外のゲーム史を調査
   - 05_野球ゲーム史研究: 野球のゲーム史を調査(→野球にスポットをあてるのは個人的な理由)
   - 06_影響論: ゲームをすることでどんな影響がでるか(→厳密には歴史ではない)
     - 例: 子供が狂暴になる等
