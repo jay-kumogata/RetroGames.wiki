@@ -16,13 +16,14 @@ _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日
 |2|2020-11-30|Seek and Destroy|Vision Software/Mindscape|Amiga/Amiga CD32|1993/1994|
 |3|2020-12-24|Defender|Williams|Arcade|1980|
 |4|2021-02-07|Bagman|Valadon Automation|Arcade|1983|
-|5|2021-07-08|Blood Money|DMA Design|Amiga|1989|
+|5|2021-04-25|Computer space|Nutting Associates|Arcade|1971|
+|6|2021-07-08|Blood Money|DMA Design|Amiga|1989|
 
 ### 2016-07-14
 
 参考文献
 
-- [1] [Breakout](https://youtu.be/IpVIufJ4qoU), Atari, 1976.
+- [1] [Breakout](https://www.youtube.com/watch?v=Cr6z3AyhRr8), Atari, 1976.
 
 ### 2016-10-16
 
@@ -42,7 +43,7 @@ _(2023-01-14) 2016年の内容です．当時は，MegaDrive mini/2が，発売�
 
 ### 2020-11-30
 
-- タイトル: [Seek and Destroy](https://twitter.com/Honzinac_/status/1182358264572502017)
+- タイトル: [Seek and Destroy](https://www.youtube.com/watch?v=dD9dhD-2Sck)
 - 開発: Vision Software
 - 販売: Mindscape
 - プラットフォーム: Amiga(1993年) / Amiga CD32(1994年)
@@ -75,3 +76,13 @@ _(2023-01-14) 上記の記載は，記憶違いの可能性あります．_
 内容は，穴を掘り，宝物を集めるプラットフォーム・ゲームのようです．
 
 (*1) アミューズメント通信社: [ゲームマシン, no.214, 1983年6月15日号](https://onitama.tv/gamemachine/pdf/19830615p.pdf), 27面.
+
+### 2021-02-12
+
+個人開発ソフトとのことです．
+ソフトはともかく（それも凄いけど），オーバーレイフィルム（画面に貼るフィルム）も自作なのでしょうか．
+凄いなと思います．
+
+### 2021-04-25
+
+自分と同い年のゲームとなると，[Computer Space](https://twitter.com/TheSpaceshipper/status/1611036625869340676)が一番近いのかもしれません．ノーランブッシュネルが開発，ナッチング・アソシエーツ社が販売しています．Space War!!よりは，年下なのですね．PONGは，子供の時に近くのボーリング場で見た記憶があります．Taitoか，Segaかのデッドコピーだと思います．
