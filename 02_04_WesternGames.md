@@ -8,12 +8,15 @@
 
 _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日本語情報は結構大量に存在します．2020年頃には，よいアイディアと考えていたようです．_
 
+調査リスト
+
 |項番|日付|タイトル|開発/販売|プラットフォーム|発売年|
 |----|---|-------|----|--------------|-----|
 |1|2016-07-14|Breakout|Atari|Arcade|1976|
 |2|2020-11-30|Seek and Destroy|Vision Software/Mindscape|Amiga/Amiga CD32|1993/1994|
-|3|2021-02-07|Bagman|Valadon Automation|Arcade|1983|
-|4|2021-07-08|Blood Money|DMA Design|Amiga|1989|
+|3|2020-12-24|Defender|Williams|Arcade|1980|
+|4|2021-02-07|Bagman|Valadon Automation|Arcade|1983|
+|5|2021-07-08|Blood Money|DMA Design|Amiga|1989|
 
 ### 2016-07-14
 
@@ -58,7 +61,7 @@ _(2023-01-14) 以降，知らない海外ゲームを紹介することに終始
 
 ### 2020-12-24
 
-ウィリアムズが開発した[ディフェンダー](https://twitter.com/davidmt/status/1576574518801285125)というゲームです．
+Williams社が開発した[Defender](https://twitter.com/davidmt/status/1576574518801285125)というゲームです．
 日本ではタイトーが販売しています．
 近所のボウリング場か，スーパーに実機があり，画面上部の全体マップ表示を見て感動した記憶があります．
 
@@ -66,8 +69,9 @@ _(2023-01-14) 上記の記載は，記憶違いの可能性あります．_
 
 ### 2021-02-07
 
-バッグマン．1982年製．開発は，Valadon Automation社です．
+[Bagman](https://twitter.com/davidmt/status/1463206920416899074)．
+1982年製．開発は，Valadon Automation社です．
 米国での販売は，Stern 社です．日本での販売は，タイトー社との記載(*1)があります．
 内容は，穴を掘り，宝物を集めるプラットフォーム・ゲームのようです．
 
-(*1) アミューズメント通信社: [ゲームマシン, 1983年6月15日号](https://onitama.tv/gamemachine/pdf/19830615p.pdf), 27面.
+(*1) アミューズメント通信社: [ゲームマシン, no.214, 1983年6月15日号](https://onitama.tv/gamemachine/pdf/19830615p.pdf), 27面.
