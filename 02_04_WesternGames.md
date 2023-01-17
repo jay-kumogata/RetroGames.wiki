@@ -15,13 +15,13 @@ _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日
 |1|2016-07-14|[Breakout](https://www.youtube.com/watch?v=Cr6z3AyhRr8)|Atari|Arcade|1976|
 |2|2020-11-30|[Seek and Destroy](https://www.youtube.com/watch?v=dD9dhD-2Sck)|Vision Software/Mindscape|Amiga/Amiga CD32|1993/1994|
 |3|2020-12-24|[Defender](https://twitter.com/davidmt/status/1576574518801285125)|Williams|Arcade|1980|
-|4|2021-02-07|[Bagman](https://twitter.com/MrVGBrow/status/1412464792577757194)|Valadon Automation/Stern(US),Taito(JP)|Arcade|1983|
+|4|2021-02-07|[Bagman](https://twitter.com/MrVGBrow/status/1412464792577757194)|Valadon Automation/Stern(NA),Taito(JP)|Arcade|1983|
 |5|2021-04-25|[Computer Space](https://twitter.com/TheSpaceshipper/status/1611036625869340676)|Nutting Associates|Arcade|1971|
 |6|2021-07-08|[Blood Money](https://twitter.com/davidmt/status/1412478796029104137)|DMA Design/Psygnosis|Amiga|1989|
-|7|2021-07-10|[Q*bert](https://twitter.com/MrVGBrow/status/1387520633140125696)|Gottlieb/Konami(JP),Sega(JP)|Arcade|1982|
+|7|2021-07-10|[Q*bert](https://twitter.com/MrVGBrow/status/1387520633140125696)|Gottlieb/Gottlieb(NA),Konami(JP),Sega(JP)|Arcade|1982|
 |8|2021-07-10|[Black Widow](https://twitter.com/MrVGBrow/status/1417880973711187975)|Atari|Arcade|1982|
 |9|2021-07-10|[Raid on Bungeling Bay](https://twitter.com/retrogametube/status/1417865867384135688)|Brøderbund|C64|1984|
-|10|2023-01-18|[Nibbler](https://twitter.com/MrVGBrow/status/1389349688726466562)|Rock-Ola/Taito(JP)|Arcade|1982|
+|10|2023-01-18|[Nibbler](https://twitter.com/MrVGBrow/status/1389349688726466562)|Rock-Ola/Rock-Ola(NA),Taito(JP)|Arcade|1982|
 
 ### 参考文献
 
