@@ -21,6 +21,7 @@ _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日
 |7|2021-07-10|[Q*bert](https://twitter.com/MrVGBrow/status/1387520633140125696)|Gottlieb/Konami(JP),Sega(JP)|Arcade|1982|
 |8|2021-07-10|[Black Widow](https://twitter.com/MrVGBrow/status/1417880973711187975)|Atari|Arcade|1982|
 |9|2021-07-10|[Raid on Bungeling Bay](https://twitter.com/retrogametube/status/1417865867384135688)|Brøderbund|C64|1984|
+|10|2023-01-18|[Nibbler](https://twitter.com/MrVGBrow/status/1389349688726466562)|Rock-Ola/Taito(JP)|Arcade|1982|
 
 ### 参考文献
 
