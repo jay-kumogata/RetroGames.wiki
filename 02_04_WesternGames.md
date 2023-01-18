@@ -12,7 +12,7 @@ _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日
 
 |項番|日付|タイトル|開発/販売|プラットフォーム|販売年|
 |----|---|-------|----|--------------|-----|
-|1|2016-07-14|[Breakout](https://www.youtube.com/watch?v=Cr6z3AyhRr8)|Atari|Arcade|1976|
+|1|2016-07-14|[Breakout](https://twitter.com/BrianRoemmele/status/1260568823671017479)|Atari|Arcade|1976|
 |2|2020-11-30|[Seek and Destroy](https://www.youtube.com/watch?v=dD9dhD-2Sck)|Vision Software/Mindscape|Amiga/Amiga CD32|1993/1994|
 |3|2020-12-24|[Defender](https://twitter.com/davidmt/status/1576574518801285125)|Williams|Arcade|1980|
 |4|2021-02-07|[Bagman](https://twitter.com/MrVGBrow/status/1412464792577757194)|Valadon Automation/Stern(NA),Taito(JP)|Arcade|1983|
@@ -29,7 +29,7 @@ _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日
 
 ### 2016-07-14
 
-Atari社Breakoutの[動画](https://www.youtube.com/watch?v=Cr6z3AyhRr8)です．
+Atari社Breakoutの[動画](https://twitter.com/BrianRoemmele/status/1260568823671017479)です．
 
 ### 2016-10-16
 
