@@ -10,7 +10,7 @@ _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日
 
 ### 調査リスト
 
-|項番|日付|タイトル|開発/販売|プラットフォーム|発売年|
+|項番|日付|タイトル|開発/販売|プラットフォーム|販売年|
 |----|---|-------|----|--------------|-----|
 |1|2016-07-14|[Breakout](https://www.youtube.com/watch?v=Cr6z3AyhRr8)|Atari|Arcade|1976|
 |2|2020-11-30|[Seek and Destroy](https://www.youtube.com/watch?v=dD9dhD-2Sck)|Vision Software/Mindscape|Amiga/Amiga CD32|1993/1994|
@@ -23,6 +23,7 @@ _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日
 |9|2021-07-10|[Raid on Bungeling Bay](https://twitter.com/retrogametube/status/1417865867384135688)|Brøderbund|C64|1984|
 |10|2023-01-18|[Nibbler](https://twitter.com/MrVGBrow/status/1389349688726466562)|Rock-Ola/Rock-Ola(NA),Taito(JP)|Arcade|1982|
 |11|2023-01-18|[Jungler](https://twitter.com/MrVGBrow/status/1343954056839106565)|Konami/Stern(NA),Konami(JP)|Arcade|1981|
+|12|2023-01-18|[Blockade](https://twitter.com/MrVGBrow/status/1343954056839106565)|Gremlin/Gremlin(NA,AU),Taito(JP)|Arcade|1976|
 
 ### 参考文献
 
@@ -32,7 +33,7 @@ Atari社Breakoutの[動画](https://www.youtube.com/watch?v=Cr6z3AyhRr8)です�
 
 ### 2016-10-16
 
-米国でも，Genesis(メガドライブのこと)とか，Atari 2600の復刻がブームのようです．
+米国でも，Genesis(Megadriveのこと)とか，Atari 2600の復刻がブームのようです．
 英国でも，Sinclairが同じことをやってた記憶があります．
 Nintendoもファミコンで同じことをやってます．
 日本では，ソニック・ザ・ヘッジホッグの評価は高くないですが，欧米ではマリオと双璧と言われています．
