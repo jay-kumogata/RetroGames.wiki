@@ -22,6 +22,7 @@ _(2023-01-14) 現時点で振り返ると，海外ゲームについても，日
 |8|2021-07-10|[Black Widow](https://twitter.com/MrVGBrow/status/1417880973711187975)|Atari|Arcade|1982|
 |9|2021-07-10|[Raid on Bungeling Bay](https://twitter.com/retrogametube/status/1417865867384135688)|Brøderbund|C64|1984|
 |10|2023-01-18|[Nibbler](https://twitter.com/MrVGBrow/status/1389349688726466562)|Rock-Ola/Rock-Ola(NA),Taito(JP)|Arcade|1982|
+|11|2023-01-18|[Jungler](https://twitter.com/MrVGBrow/status/1343954056839106565)|Konami/Stern(NA),Konami(JP)|Arcade|1981-82|
 
 ### 参考文献
 
@@ -184,5 +185,9 @@ PONG時代は，プロセッサではなくて，[TTL等の結線論理](https:/
 AmigaとArcadeが中心かと思います．
 米国と日本は，比較的同じだが，欧州はPCを中心に独自の進化を辿ったというのが定説です．
 また海外では，ビデオゲームは研究者の娯楽的な要素が強く，シミュレーションゲームが多い傾向があります．
+
+### 2023-01-18
+
+twitterで発見した，知らない洋ゲーをリスト化することにしました．
 
 以上
