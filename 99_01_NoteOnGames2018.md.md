@@ -47,7 +47,9 @@ Haskellで書かれたエミュレータ登場しました．[hnes](https://gith
 エミュレーションしてるので，いい出来とか，悪い出来とかは，本来はないのです．
 
 スペースインベーダー40周年らしいです．知り合いのお金持ちのお父さんが，実機筐体を購入して，その日1日だけ自由に遊ばせてくれたことがありました．
-その日のことは，今でも鮮明におぼえています．[写真](https://github.com/jay-kumogata/PyxelChip8/blob/main/screenshots/invaders01.gif)は，CHIP8版のオープニングです．
+その日のことは，今でも鮮明におぼえています．写真は，CHIP8版のオープニングです．
+
+![](https://github.com/jay-kumogata/PyxelChip8/blob/main/screenshots/invaders01.gif)
 
 ### 2018-06-18
 
