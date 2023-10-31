@@ -14,9 +14,9 @@
 
 ### 2017-04-19
 
-Lode Runner，懐かしいです．
+[Lode Runner](https://tozaigames.co.jp/products/loderunner_history/)，懐かしいです．
 
-[![](https://tozaigames.co.jp/products/loderunner_history/images/img_01.png)](https://tozaigames.co.jp/products/loderunner_history/)
+![](https://tozaigames.co.jp/products/loderunner_history/images/img_01.png)
 
 ### 2017-04-28
 
@@ -30,6 +30,9 @@ I'll tweet about old machines. And I'm interested in prosperity and decline of e
 
 ### 2017-12-18
 
-ファイナルファンタジーが30周年です．結局，ファミコンで，FF1/2/3，ワンダースワンで，FF1/2/4，プレステで，FF7，しかやっていません．
+[ファイナルファンタジー30周年](http://www.finalfantasy.jp/30th/)です．
+結局，ファミコンで，FinalFantasy1/2/3，ワンダースワンで，FinalFantasy1/2/4，プレステで，FinalFantasy7，しかやっていません．
+
+![](https://www.jp.square-enix.com/company/ja/news/images/FF30th_logo_yoko_RGB_web.gif)
 
 以上
