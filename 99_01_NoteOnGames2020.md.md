@@ -72,8 +72,7 @@ _(2023-10-29) 当時はコロナ禍で医療従事者が大変な時期でした
 ただ，ムーンパトロールへの言及はなく残念です．
 
 参考
-- 1) 横スクロール (コンピュータゲーム) 
-  - cf.  https://ja.wikipedia.org/wiki/%E6%A8%AA%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB_(%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%B2%E3%83%BC%E3%83%A0)
+- 1) [横スクロール (コンピュータゲーム)](https://ja.wikipedia.org/wiki/%E6%A8%AA%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB_(%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%B2%E3%83%BC%E3%83%A0))
 - 2) History of Computing: Video games - Golden Age
 
 ### 2020-10-22
