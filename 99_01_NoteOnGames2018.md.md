@@ -41,7 +41,7 @@ SONYも，任天堂も，自社プラットフォームでビジネスしてい�
 
 ### 2018-05-23
 
-Haskellで書かれたエミュレータ登場しました．[hnes](https://github.com/dbousamra/hnes)という名前です．
+Haskellで書かれたエミュレータ登場しました．[hnes](https://github.com/dbousamra/hnes) という名前です．
 ゲームができるレベルに達したのは，おそらく世界初です．偉業達成です．
 
 ### 2018-06-16
