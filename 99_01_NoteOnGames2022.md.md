@@ -12,8 +12,7 @@
 
 ### 2022-01-14
 
-ミズ・パックマンではないでしょうか．
-cf. https://twitter.com/miki800/status/1481903462119997443
+[ミズ・パックマン](https://twitter.com/miki800/status/1481903462119997443)ではないでしょうか．
 
 ### 2022-01-15
 
@@ -26,7 +25,7 @@ cf. https://twitter.com/miki800/status/1481903462119997443
 ### 2022-01-16
 
 昨日の夢は，ソニーがセガを買収する夢です．サターンクラシックが，ソニーから発売されていました．
-Twitter界隈でwordleというゲームが流行しているらしいです．MasterMindと類似したゲームです．タイトルとキャラクタを変更して，何度も何度も似たゲームが流行することが，この事例からもわかります．この変異種では，単語を知っている方が有利なので，教育的な効果も高いです．cf. https://www.famitsu.com/news/202201/07247076.html 
+Twitter界隈で[Wordle](https://www.famitsu.com/news/202201/07247076.html)というゲームが流行しているらしいです．MasterMindと類似したゲームです．タイトルとキャラクタを変更して，何度も何度も似たゲームが流行することが，この事例からもわかります．この変異種では，単語を知っている方が有利なので，教育的な効果も高いです．
 
 ### 2022-01-20
 
@@ -34,7 +33,7 @@ Twitter界隈でwordleというゲームが流行しているらしいです．M
 
 ### 2022-01-21
 
-CoDはPSでも出るのでしょうか．英語わかんないですけど．cf. https://twitter.com/XboxP3/status/1484273335139651585
+[CoD](https://twitter.com/XboxP3/status/1484273335139651585)はPSでも出るのでしょうか．英語わかんないですけど．
 
 ### 2022-01-23
 
@@ -48,8 +47,7 @@ CoDはPSでも出るのでしょうか．英語わかんないですけど．cf.
 
 ### 2022-02-01
 
-「少しダサいけど…」昭和レトロが人気“手のひら大”アーケードゲーム機も(日本テレビ系（NNN）) Yahooニュース
-cf. https://news.yahoo.co.jp/articles/832b66d53a6d9a0d4791871a872767b7c8fde737
+[「少しダサいけど…」昭和レトロが人気“手のひら大”アーケードゲーム機も(日本テレビ系（NNN）) Yahooニュース](https://news.yahoo.co.jp/articles/832b66d53a6d9a0d4791871a872767b7c8fde737)
 
 ### 2022-02-03
 
@@ -57,15 +55,13 @@ cf. https://news.yahoo.co.jp/articles/832b66d53a6d9a0d4791871a872767b7c8fde737
 
 ### 2022-02-17
 
-最近3DSを買ったのに，もう終了です．無料アプリでも落としておこう．
+最近3DSを買ったのに，[もう終了](https://twitter.com/nintendo_cs/status/1493753436944629761)です．無料アプリでも落としておこう．
 メディアで所有するのが幸福のはじまりです．そして，伝説（ゴミ屋敷）に．
-cf. https://twitter.com/nintendo_cs/status/1493753436944629761
 
 ### 2022-02-20
 
 たまたま昨日買った「PS2 真女神転生3」が，発売19周年とのことです．
-スクエニも「復刻沼」に，はまったのですね．
-cf. https://twitter.com/famitsu/status/1495341264002502657
+スクエニも「[復刻沼](https://twitter.com/famitsu/status/1495341264002502657)」に，はまったのですね．
 
 ### 2022-02-23
 
@@ -73,7 +69,7 @@ New 3DSの中にも，絶対にやることもないと思いますが，どん�
 
 ヤマダ電機のクーポンで，KioxiaのMicroSD 16GBを購入してみました．New 3DSに挿すと，特に問題なく動作しました．とりあえず，体験版ソフトを落としておこうと思っています．New 3DSは，32GBまでらしいけど，売れ筋は，64GBでした．
 
-こういうゲームあるのですね．ハードオフめぐりとか，ブックオフめぐりをしている時に，「古本とか中古ゲームを探すゲームとかあったら，おもしろいかな」と考えたことはあったけど．ゲームの中で「コンプリート」みたいな感じです．骨董品を修復していくというのは，斬新かもしれません．cf. https://twitter.com/denfaminicogame/status/1496338946489344002
+こういうゲームあるのですね．ハードオフめぐりとか，ブックオフめぐりをしている時に，「古本とか中古ゲームを探すゲームとかあったら，おもしろいかな」と考えたことはあったけど．ゲームの中で「コンプリート」みたいな感じです．[骨董品を修復していく](https://twitter.com/denfaminicogame/status/1496338946489344002)というのは，斬新かもしれません．
 
 ### 2022-03-04
 
@@ -90,7 +86,7 @@ New 3DSの中にも，絶対にやることもないと思いますが，どん�
 
 ### 2022-03-29
 
-「3章 家の中で遊ぶゲーム歴史」では，「ファミリーコンピュータ」「NINTENDO64」「Dreamcast」「Wii」「Playstation4」が紹介されています．「4章 どこでも遊べるゲームの歴史」では，「ゲームボーイ」「ニンテンドーDS」「Nintendo Switch」が紹介されています．偏っている気がするのは私だけでしょうか．cf. https://twitter.com/froebelkanbooks/status/1481176557594955776
+「3章 家の中で遊ぶゲーム歴史」では，「ファミリーコンピュータ」「NINTENDO64」「Dreamcast」「Wii」「Playstation4」が紹介されています．「4章 どこでも遊べるゲームの歴史」では，「ゲームボーイ」「ニンテンドーDS」「Nintendo Switch」が紹介されています．[偏っている気がする](https://twitter.com/froebelkanbooks/status/1481176557594955776)のは私だけでしょうか．
 
 ### 2022-04-01
 
@@ -121,8 +117,7 @@ WonderSwan Miniとか出ないでしょうか．キーボード別売で，9,800
 
 ### 2022-06-12
 
-RPGをはじめる時に職業を選ぶけど，中世には，そんな自由はなかったのではとか思ったりします．
-cf. https://twitter.com/net_mancer/status/1534624953600946176
+RPGをはじめる時に職業を選ぶけど，中世には，[そんな自由はなかった](https://twitter.com/net_mancer/status/1534624953600946176)のではとか思ったりします．
 
 ### 2022-06-16
 
@@ -154,8 +149,7 @@ XBOXも，セガがOEMしてくれたら，すぐに買います．
 
 ### 2022-07-05
 
-図書館から借りれたので，読み始めました．「その後，歴史的叙述を商業的に記述する動きはあったが，(p.23)」とか言われると，高尚な感じがします．
-cf. https://twitter.com/famitsu/status/1491351238608588802
+図書館から[借りれた](https://twitter.com/famitsu/status/1491351238608588802)ので，読み始めました．「その後，歴史的叙述を商業的に記述する動きはあったが，(p.23)」とか言われると，高尚な感じがします．
 
 ### 2022-07-08
 
@@ -177,8 +171,7 @@ cf. https://twitter.com/famitsu/status/1491351238608588802
 
 ### 2022-07-21
 
-日本の「ゲームセンター」史  新刊　娯楽施設としての変遷と社会的位置づけ
-cf. https://www.fukumura.co.jp/book/b602105.html
+[日本の「ゲームセンター」史  新刊　娯楽施設としての変遷と社会的位置づけ](https://www.fukumura.co.jp/book/b602105.html)
 
 ### 2022-07-27
 
@@ -186,8 +179,7 @@ cf. https://www.fukumura.co.jp/book/b602105.html
 
 ### 2022-07-30
 
-2022年夏号です．ツタヤで冊子も貰っておこう．
-cf. https://www.nintendo.co.jp/software/feature/magazine_2022summer/index.html?page=1&device=pc
+[2022年夏号](https://www.nintendo.co.jp/software/feature/magazine_2022summer/index.html?page=1&device=pc)です．ツタヤで冊子も貰っておこう．
 
 ### 2022-07-31
 
@@ -212,8 +204,7 @@ King Of Fighter 15は，Evo2022 の競技になっていたのですね．2000�
 
 桃鉄7とか持ってました．by Hudson.
 
-昨日見るの忘れてた．/ スプラトゥーン3 Direct 2022.8.10
-cf. https://www.youtube.com/watch?v=8kDJ52GmZxw
+昨日見るの忘れてた．/ [スプラトゥーン3 Direct 2022.8.10](https://www.youtube.com/watch?v=8kDJ52GmZxw)
 
 ### 2022-08-13
 
@@ -246,8 +237,7 @@ cf. https://www.youtube.com/watch?v=8kDJ52GmZxw
 
 ### 2022-09-18
 
-「サンソフト（サン電子）スピーク＆レスキュー / Speak & Rescue
-cf. https://youtu.be/0D7_LdjX7Pg
+[サンソフト（サン電子）スピーク＆レスキュー / Speak & Rescue](https://youtu.be/0D7_LdjX7Pg)
 
 ### 2022-09-24
 
@@ -292,13 +282,12 @@ PlayStation1も買いたいのは，あらかた買ったので，最近はSega 
 ### 2022-11-19
 
 中祐司氏，逮捕です．インサイダー取引の知識が不足していたのでしょうか．最近のセガは，ソニック推しなので，残念です．
-Report: Legendary Sonic Designer Yuji Naka Arrested In Japan cf. https://kotaku.com/yuji-naka-sonic-hedgehog-dragon-quest-arrested-crime-1849799553 
+[Report: Legendary Sonic Designer Yuji Naka Arrested In Japan](https://kotaku.com/yuji-naka-sonic-hedgehog-dragon-quest-arrested-crime-1849799553) 
 
 Elden Ringのスタジオの親会社の会長が，五輪で汚職してたというニュースです．
 
 ### 2022-12-25
 
-神ゲー・オブ・ザ・イヤー 2022 無差別級ゲームアワードで【ソニックフロンティア】に投票しました！ 
-cf. https://kamigame-of-the-year.jp/sonicfrontiers/ 
+神ゲー・オブ・ザ・イヤー 2022 無差別級ゲームアワードで【[ソニックフロンティア](https://kamigame-of-the-year.jp/sonicfrontiers/ )】に投票しました！ 
 
 以上
