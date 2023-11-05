@@ -288,6 +288,6 @@ Elden Ringのスタジオの親会社の会長が，五輪で汚職してたと�
 
 ### 2022-12-25
 
-神ゲー・オブ・ザ・イヤー 2022 無差別級ゲームアワードで【[ソニックフロンティア](https://kamigame-of-the-year.jp/sonicfrontiers/ )】に投票しました！ 
+[神ゲー・オブ・ザ・イヤー 2022 無差別級ゲームアワード](https://kamigame-of-the-year.jp/sonicfrontiers/)で，【ソニックフロンティア】に投票しました！ 
 
 以上
