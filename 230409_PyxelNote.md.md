@@ -2,7 +2,7 @@
 
 ### はじめに
 
-レトロゲームエンジン[Pyxel](https://github.com/kitao/pyxel)によるゲーム開発の記録です．
+レトロゲームエンジン [Pyxel](https://github.com/kitao/pyxel) によるゲーム開発の記録です．
 
 ### 2023-04-09
 
@@ -20,7 +20,7 @@
 
 年初から，ピンボールを作りたいと思い，数日前から作りはじめました．
 PICO-8実装を写経するという手法です．
-Isidor氏の[Pinball Pong](https://www.lexaloffle.com/bbs/?tid=28488)を写経しました．
+Isidor氏の [Pinball Pong](https://www.lexaloffle.com/bbs/?tid=28488) を写経しました．
 ピンボールというか，ピンボールとブロック崩しが融合したゲームです．
 オリジナルはランダム要素が強かったので，シミュレーション要素を強めに変更しています．
 
@@ -30,7 +30,7 @@ Isidor氏の[Pinball Pong](https://www.lexaloffle.com/bbs/?tid=28488)を写経�
 
 画面上部の障害物，画面左右のバー（5点），ゲームオーバー処理を追加しました．
 キャラクタも立体感が出るように描き直しました．
-[コード](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pinball)は，多少リファクタリングしました．
+[コード](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pinball) は，多少リファクタリングしました．
 小学生の時に，PC-8001mkIIで作ったブロック崩しを思い出します．
 あれから40年位経過したけど，やっていることに進歩がないですね．
 
@@ -44,7 +44,7 @@ Isidor氏の[Pinball Pong](https://www.lexaloffle.com/bbs/?tid=28488)を写経�
 
 ### 2023-07-17
 
-Isidor氏の[Pinball Pong](https://www.lexaloffle.com/bbs/?tid=28488)をPyxelに移植してみました．
+Isidor氏の [Pinball Pong](https://www.lexaloffle.com/bbs/?tid=28488)をPyxel に移植してみました．
 ピンボールとポンを組み合わせたようなゲームです．
 春頃に作って公開するのを忘れていました．
 任天堂ピンボールのツイートを見て，思い出しました．
@@ -52,7 +52,7 @@ Isidor氏の[Pinball Pong](https://www.lexaloffle.com/bbs/?tid=28488)をPyxelに
 
 ### 2023-07-18
 
-Pyxelで動作するPinball Pong🕹️の[ソースリスト](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pinball)📁を公開しました．
+Pyxelで動作するPinball Pong🕹️の [ソースリスト](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pinball) 📁を公開しました．
 #Pyxel #Pinball 
 
 ### 2023-09-11
@@ -71,7 +71,7 @@ Pyxelで動作するPinball Pong🕹️の[ソースリスト](https://github.co
 
 ### 2023-09-18
 
-ウィングマン氏の[ACLM](https://archive.org/details/micom-basic-magazine-issue-16-october-1983/page/n92/mode/1up)をPyxelに移植しました．
+ウィングマン氏の [ACLM](https://archive.org/details/micom-basic-magazine-issue-16-october-1983/page/n92/mode/1up) をPyxelに移植しました．
 オリジナルは，「マイコン BASIC Magazine（1983年10月号）」に掲載されています．
 自機（赤）を操作して，敵機（青）を上下左右にぶつけて倒すゲームです．
 異常に難しいので，自機と敵機が衝突した場合は，「負け」ではなく，「引分け」にルール変更しました．
@@ -92,15 +92,29 @@ Pongということで，パドルでボールを跳ね返すゲームだった�
 
 ### 2023-11-09
 
-Pyxelで動作するPinball🕹️の[ソースリスト](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pinball)📁を公開しました．
+Pyxelで動作するPinball🕹️の [ソースリスト](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pinball) 📁を公開しました．
 #Pyxel #Pinball 
 
 ### 2023-11-17
 
 Pinballの続きです．フリッパーを追加したのはよかったのですが，ボールの動きが不自然なままでした．
-そこで，重力加速度を強めにして，フリッパーの速度に応じて，ボールが上がるように修正しました．
+そこで，重力加速度を大きめにして，フリッパーの速度に応じて，ボールが上がるように修正しました．
 物理シミュレーションっぽい感じにはなりましたが，ビデオゲームとして面白いかは不明です．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pinball/screenshots/Pinball04.gif)
+
+### 2023-11-18
+
+小学生の頃に，コリントゲームをヒントに木製のピンボールを作ったことがあります．
+その時は，全然完成しませんでした．
+約45年の時を超えて，ようやくピンボールが完成しました．
+
+### 2023-11-26
+
+夏頃に花札を作ろうと思い，ドットを置きました．
+完成が遠いので，とりあえず，48枚の花札を表示するデモを作ってみました．
+matt氏作の [Hanafuda Koi-Koi (Japanese card game)](https://www.lexaloffle.com/bbs/?tid=2421) を参考にしています．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/hanafuda/screenshots/hanafuda01.png)
 
 以上
