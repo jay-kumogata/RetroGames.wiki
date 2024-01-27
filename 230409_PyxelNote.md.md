@@ -117,4 +117,16 @@ matt氏作の [Hanafuda Koi-Koi (Japanese card game)](https://www.lexaloffle.com
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/hanafuda/screenshots/hanafuda01.png)
 
+### 2024-01-01
+
+年末年始に，「[JavaScriptで簡易物理エンジンを実装する](https://thinkit.co.jp/article/8466)」という書籍を読んでました．
+練習も兼ねて，簡易物理エンジンをpythonに移植して，pyxelで表示しようとしています．
+見栄えがよくなったら，また公開するかもしれないです．
+
+### 2024-01-27
+
+デモが完成しました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxel2d/screenshots/Demo01.gif" width=256>
+
 以上
