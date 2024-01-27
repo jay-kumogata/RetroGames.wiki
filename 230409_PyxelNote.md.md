@@ -119,8 +119,8 @@ matt氏作の [Hanafuda Koi-Koi (Japanese card game)](https://www.lexaloffle.com
 
 ### 2024-01-01
 
-年末年始に，「[JavaScriptで簡易物理エンジンを実装する](https://thinkit.co.jp/article/8466)」という書籍を読んでました．
-練習も兼ねて，簡易物理エンジンをpythonに移植して，pyxelで表示しようとしています．
+年末年始に，「[JavaScriptで簡易物理エンジンを実装する](https://book.impress.co.jp/books/1122101041)」という書籍を読んでました．
+練習も兼ねて，[簡易物理エンジン](https://thinkit.co.jp/article/8466)をpythonに移植して，pyxelで表示しようとしています．
 見栄えがよくなったら，また公開するかもしれないです．
 
 ### 2024-01-27
