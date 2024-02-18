@@ -168,6 +168,6 @@ matt氏作の [Hanafuda Koi-Koi (Japanese card game)](https://www.lexaloffle.com
 
 デモが完成しました．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxel2d/screenshots/Demo01.gif" width=256>
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxel2d/screenshots/Demo03.gif" width=256>
 
 以上
