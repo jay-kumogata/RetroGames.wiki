@@ -172,14 +172,17 @@ matt氏作の [Hanafuda Koi-Koi (Japanese card game)](https://www.lexaloffle.com
 
 ### 2024-03-21
 
-デモのピクセル数を1/5にしてみました．
+[オリジナル](https://book.impress.co.jp/books/1122101041)のデモは，550x500ピクセルでした．
+ピクセル数を1/5に変更してみました．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxel2d/screenshots/Demo04.gif" width=330>
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxel2d/screenshots/Demo04.gif" width=275>
 
 ### 2024-03-29
 
-パチンコも移植してみました．
+[オリジナル](https://book.impress.co.jp/books/1122101041)で紹介されているパチンコゲームも，Pyxelに移植してみました．
+レトロな色調に変更しています．
+パチンコ玉を弾いて，下のバーに当てると10点入ります．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxel2d/screenshots/Pachinko01.gif" width=300>
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxel2d/screenshots/Pachinko01.gif" width=275>
 
 以上
