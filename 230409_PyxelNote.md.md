@@ -179,7 +179,7 @@ matt氏作の [Hanafuda Koi-Koi (Japanese card game)](https://www.lexaloffle.com
 
 ### 2024-03-29
 
-[オリジナル](https://book.impress.co.jp/books/1122101041)で紹介されているパチンコゲームも，Pyxelに移植してみました．
+[オリジナル](https://book.impress.co.jp/books/1122101041)でも紹介されていたパチンコゲームをPyxelに移植しました．
 レトロな色調に変更しています．
 パチンコ玉を弾いて，下のバーに当てると10点入ります．
 
