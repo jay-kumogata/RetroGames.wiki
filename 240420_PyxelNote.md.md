@@ -15,3 +15,5 @@ pyxelライブラリに移植しながら，勉強していくことにしまし
 tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定的にピクセルを表示しています．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike01.gif)
+
+以上
