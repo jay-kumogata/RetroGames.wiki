@@ -16,4 +16,11 @@ tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike01.gif)
 
+### 2024-04-21
+
+今日は，[Part2](https://rogueliketutorials.com/tutorials/tcod/v2/part-2/)を移植しました．
+壁にぶつかると先に進めないように実装しました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike02.gif)
+
 以上
