@@ -31,4 +31,13 @@ tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike03.gif)
 
+### 2024-04-28
+
+今日は，[Part4](https://rogueliketutorials.com/tutorials/tcod/v2/part-4/)を移植しました．
+自分の周辺だけが明るくなり，よく見えるという演出を追加しています．
+これも，tcodライブラリに含まれている機能を使っています．
+tcodライブラリには，ローグライクを作る上で便利な機能が揃っているようです．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike04.gif)
+
 以上
