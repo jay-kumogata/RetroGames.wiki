@@ -23,4 +23,12 @@ tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike02.gif)
 
+### 2024-04-27
+
+今日は，[Part3](https://rogueliketutorials.com/tutorials/tcod/v2/part-3/)を移植しました．
+ダンジョンを作成するのに，tcodライブラリが必要になったので，そこはそのままにしました．
+ブレゼンハムのアルゴリズム(近似的な直線を引くアルゴリズム)を使って，部屋間の通路を描いています．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike03.gif)
+
 以上
