@@ -14,14 +14,14 @@ pyxelライブラリに移植しながら，勉強していくことにしまし
 画面表示とキー入力については，tcodからpyxelに移植しました．
 tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定的にピクセルを表示しています．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike01.gif" width="240">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike01.gif" width="320">
 
 ### 2024-04-21
 
 今日は，[Part2](https://rogueliketutorials.com/tutorials/tcod/v2/part-2/)を移植しました．
 壁にぶつかると先に進めないように実装しました．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike02.gif" width="240">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike02.gif" width="320">
 
 ### 2024-04-27
 
@@ -29,7 +29,7 @@ tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定
 ダンジョンを作成するのに，tcodライブラリが必要になったので，そこはそのままにしました．
 ブレゼンハムのアルゴリズム(近似的な直線を引くアルゴリズム)を使って，部屋間の通路を描いています．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike03.gif" width="240">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike03.gif" width="320">
 
 ### 2024-04-28
 
@@ -38,13 +38,13 @@ tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定
 これも，tcodライブラリに含まれている機能を使っています．
 tcodライブラリには，ローグライクを作る上で便利な機能が揃っているようです．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike04.gif" width="240">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike04.gif" width="320">
 
 ### 2024-04-29
 
 今日は，[Part5](https://rogueliketutorials.com/tutorials/tcod/v2/part-5/)を移植しました．
 ダミーの敵(オークとトロール)が登場します．登場するだけで，まだ動きません．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike05.gif" width="240">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike05.gif" width="320">
 
 以上
