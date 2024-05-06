@@ -47,4 +47,13 @@ tcodライブラリには，ローグライクを作る上で便利な機能が�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike05.gif" width="320">
 
+### 2024-05-03
+
+今日は，[Part6](https://rogueliketutorials.com/tutorials/tcod/v2/part-6/)を移植しました．
+ダミーの敵(オークとトロール)が登場します．
+敵が移動して，近接攻撃すると，敵が死ぬようになりました．
+自分のHPがなくなると，自分も死ぬようになりました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike06.gif" width="320">
+
 以上
