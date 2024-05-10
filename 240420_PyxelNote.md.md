@@ -7,12 +7,14 @@
 ### 2024-04-20
 
 チョコボの不思議なダンジョン2をクリアしてから，何度かローグライクを作ろうとしましたが，その都度，挫折しました．
-tcodライブラリを使った[ローグライクチュートリアル](https://rogueliketutorials.com/tutorials/tcod/v2/)を発見したので，
-pyxelライブラリに移植しながら，勉強していくことにしました．
+TCODライブラリを使った[ローグライクチュートリアル](https://rogueliketutorials.com/tutorials/tcod/v2/)を発見したので，
+Pyxelライブラリに移植しながら，勉強していくことにしました．
 
 今日は，[Part0](https://rogueliketutorials.com/tutorials/tcod/v2/part-0/)と[Part1](https://rogueliketutorials.com/tutorials/tcod/v2/part-1/)を移植しました．
-画面表示とキー入力については，tcodからpyxelに移植しました．
-tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定的にピクセルを表示しています．
+
+画面表示とキー入力以外は，オリジナルのコードを流用することにしました．
+画面表示について，TCODでは，キャラクタ('@')が表示されますが，Pyxelでは，暫定的にピクセルを表示しています．
+また，キー入力について，TCODでは，イベントキューを使って処理していますが，Pyxelでは，直接キー入力を検出して処理しています．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike01.gif" width="320">
 
@@ -26,7 +28,7 @@ tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定
 ### 2024-04-27
 
 今日は，[Part3](https://rogueliketutorials.com/tutorials/tcod/v2/part-3/)を移植しました．
-ダンジョンを作成するのに，tcodライブラリが必要になったので，そこはそのままにしました．
+ダンジョンを作成するのに，TCODライブラリが必要になったので，そこはそのままにしました．
 ブレゼンハムのアルゴリズム(近似的な直線を引くアルゴリズム)を使って，部屋間の通路を描いています．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike03.gif" width="320">
@@ -35,8 +37,8 @@ tcodでは，キャラクタ('@')が表示されますが，pyxelでは，暫定
 
 今日は，[Part4](https://rogueliketutorials.com/tutorials/tcod/v2/part-4/)を移植しました．
 自分の周辺だけが明るくなり，よく見えるという演出を追加しています．
-これも，tcodライブラリに含まれている機能を使っています．
-tcodライブラリには，ローグライクを作る上で便利な機能が揃っているようです．
+これも，TCODライブラリに含まれている機能を使っています．
+TCODライブラリには，ローグライクを作る上で便利な機能が揃っているようです．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike04.gif" width="320">
 
