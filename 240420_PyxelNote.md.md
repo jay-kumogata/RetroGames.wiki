@@ -11,6 +11,7 @@ TCODライブラリを使った[ローグライクチュートリアル](https:/
 Pyxelライブラリに移植しながら，勉強していくことにしました．
 
 今日は，[Part0](https://rogueliketutorials.com/tutorials/tcod/v2/part-0/)と[Part1](https://rogueliketutorials.com/tutorials/tcod/v2/part-1/)を移植しました．
+画面上でプレイヤーを動かせるようになりました．
 
 画面表示とキー入力以外は，オリジナルのコードを流用することにしました．
 画面表示について，TCODでは，キャラクタ('@')が表示されますが，Pyxelでは，暫定的にピクセルを表示しています．
