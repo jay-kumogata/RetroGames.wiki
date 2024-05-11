@@ -13,16 +13,17 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 今日は，[Part0](https://rogueliketutorials.com/tutorials/tcod/v2/part-0/)と[Part1](https://rogueliketutorials.com/tutorials/tcod/v2/part-1/)を移植しました．
 画面上でプレイヤーを動かせるようになりました．
 
-画面表示とキー入力以外は，オリジナルのコードを流用することにしました．
-画面表示について，TCODでは，キャラクタ('@')が表示されますが，Pyxelでは，暫定的にピクセルを表示しています．
-また，キー入力について，TCODでは，イベントキューを使って処理していますが，Pyxelでは，直接キー入力を検出して処理しています．
+画面表示とキー入力以外は，TCOD版のコードを流用することにしました．
+画面表示について，TCOD版では，キャラクタ('@')が表示されますが，Pyxel版では，暫定的にピクセルを表示しています．
+また，キー入力について，TCOD版では，イベントキューを使って処理していますが，Pyxel版では，直接キー入力を検出して処理しています．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike01.gif" width="320">
 
 ### 2024-04-21
 
 今日は，[Part2](https://rogueliketutorials.com/tutorials/tcod/v2/part-2/)を移植しました．
-壁にぶつかると先に進めないように実装しました．
+壁と床を実装しました．
+床の上は歩けるのですが，壁にぶつかると先に進めないようになりました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike02.gif" width="320">
 
