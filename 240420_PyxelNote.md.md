@@ -10,7 +10,7 @@
 TCODライブラリを使った[ローグライクチュートリアル](https://rogueliketutorials.com/tutorials/tcod/v2/)を発見したので，
 Pyxelライブラリに移植しながら，勉強していくことにしました．
 
-今日は，[Part0](https://rogueliketutorials.com/tutorials/tcod/v2/part-0/)と[Part1](https://rogueliketutorials.com/tutorials/tcod/v2/part-1/)を移植しました．
+今日は，ローグライクチュートリアルの[Part0](https://rogueliketutorials.com/tutorials/tcod/v2/part-0/)と[Part1](https://rogueliketutorials.com/tutorials/tcod/v2/part-1/)を移植しました．
 画面上でプレイヤーを動かせるようになりました．
 
 画面表示とキー入力以外は，TCOD版のコードを流用することにしました．
@@ -21,9 +21,10 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 
 ### 2024-04-21
 
-今日は，[Part2](https://rogueliketutorials.com/tutorials/tcod/v2/part-2/)を移植しました．
-壁と床を実装しました．
-床の上は歩けるのですが，壁にぶつかると先に進めないようになりました．
+今日は，ローグライクチュートリアルの[Part2](https://rogueliketutorials.com/tutorials/tcod/v2/part-2/)を移植しました．
+壁と床を使って，マップを実装しました．
+プレイヤー(白色)は，床(水色)の上は歩けるのですが，壁(青色)にぶつかると先に進めません．
+次は，ダンジョンを自動生成していきます．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike02.gif" width="320">
 
