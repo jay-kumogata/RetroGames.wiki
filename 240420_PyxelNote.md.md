@@ -68,6 +68,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 メッセージログを表示する必要が出てきたので，ピクセル表示から，キャラクタ表示(4x5ピクセル)に変更しました．
 画面の下の方に，HPとメッセージが表示されるようになりました．
 ローグライクっぽい画面になってきました．
+また，メッセージログの窓を開くことで，過去のメッセージも確認できます．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike07.gif" width="320">
 
