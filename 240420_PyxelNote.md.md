@@ -31,6 +31,7 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 ### 2024-04-27
 
 今日は，[Part3](https://rogueliketutorials.com/tutorials/tcod/v2/part-3/)を移植しました．
+ダンジョンが自動生成されるようになりました．
 ダンジョンを作成するのに，TCODライブラリが必要になったので，そこはそのままにしました．
 ブレゼンハムのアルゴリズム(近似的な直線を引くアルゴリズム)を使って，部屋間の通路を描いています．
 
@@ -60,5 +61,14 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 自分のHPがなくなると，自分も死ぬようになりました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike06.gif" width="320">
+
+### 2024-05-04
+
+今日は，[Part7](https://rogueliketutorials.com/tutorials/tcod/v2/part-7/)を移植しました．
+メッセージログを表示する必要が出てきたので，ピクセル表示から，キャラクタ表示(4x5ピクセル)に変更しました．
+画面の下の方に，HPとメッセージが表示されるようになりました．
+ローグライクっぽい画面になってきました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike07.gif" width="320">
 
 以上
