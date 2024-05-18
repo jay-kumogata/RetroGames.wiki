@@ -17,7 +17,7 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 画面表示について，TCOD版では，キャラクタ('@')が表示されますが，Pyxel版では，暫定的にピクセルを表示しています．
 また，キー入力について，TCOD版では，イベントキューを使って処理していますが，Pyxel版では，直接キー入力を検出して処理しています．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike01.gif" width="320">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike01.gif" width="480">
 
 ### 2024-04-21
 
@@ -26,7 +26,7 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 プレイヤー(白色)は，床(水色)の上は歩けるのですが，壁(青色)にぶつかると先に進めません．
 次は，ダンジョンを自動生成していきます．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike02.gif" width="320">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike02.gif" width="480">
 
 ### 2024-04-27
 
@@ -35,7 +35,7 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 ダンジョンを作成するのに，TCODライブラリが必要になったので，そこはそのままにしました．
 ブレゼンハムのアルゴリズム(近似的な直線を引くアルゴリズム)を使って，部屋間の通路を描いています．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike03.gif" width="320">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike03.gif" width="480">
 
 ### 2024-04-28
 
@@ -44,25 +44,25 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 これも，TCODライブラリに含まれている機能を使っています．
 TCODライブラリには，ローグライクを作る上で便利な機能が揃っているようです．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike04.gif" width="320">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike04.gif" width="480">
 
-### 2024-04-29
+### 2024-05-04
 
 今日は，[Part5](https://rogueliketutorials.com/tutorials/tcod/v2/part-5/)を移植しました．
 ダミーの敵(オークとトロール)が登場します．登場するだけで，まだ動きません．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike05.gif" width="320">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike05.gif" width="480">
 
-### 2024-05-03
+### 2024-05-05
 
 今日は，[Part6](https://rogueliketutorials.com/tutorials/tcod/v2/part-6/)を移植しました．
 ダミーの敵(オークとトロール)が登場します．
 敵が移動して，近接攻撃すると，敵が死ぬようになりました．
 自分のHPがなくなると，自分も死ぬようになりました．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike06.gif" width="320">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike06.gif" width="480">
 
-### 2024-05-04
+### 2024-05-11
 
 今日は，[Part7](https://rogueliketutorials.com/tutorials/tcod/v2/part-7/)を移植しました．
 メッセージログを表示する必要が出てきたので，ピクセル表示から，キャラクタ表示(4x5ピクセル)に変更しました．
@@ -70,6 +70,15 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 ローグライクっぽい画面になってきました．
 また，メッセージログの窓を開くことで，過去のメッセージも確認できます．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike07.gif" width="320">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike07.gif" width="480">
+
+### 2024-05-12
+
+今日は，[Part8](https://rogueliketutorials.com/tutorials/tcod/v2/part-8/)を移植しました．
+アイテムが登場して，拾ったり，捨てたりできるようになりました．
+アイテムの窓を開いて，使うこともできます．
+ポーションを拾って，使うとHPが回復します．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike08.gif" width="480">
 
 以上
