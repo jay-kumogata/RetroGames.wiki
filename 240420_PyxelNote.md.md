@@ -81,4 +81,13 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike08.gif" width="480">
 
+### 2024-05-18
+
+今日は，[Part9](https://rogueliketutorials.com/tutorials/tcod/v2/part-9/)を移植しました．
+アイテムとして，巻物が使えるようになりました．
+混乱する巻物，光の巻物，火の玉の巻物が追加されました．
+火の玉の巻物を使うと，指定した範囲内の敵にダメージを与えることができます．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike09.gif" width="480">
+
 以上
