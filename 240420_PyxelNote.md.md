@@ -90,4 +90,13 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike09.gif" width="480">
 
+### 2024-05-19
+
+今日は，[Part10](https://rogueliketutorials.com/tutorials/tcod/v2/part-10/)を移植しました．
+セーブ機能とロード機能を実装しました．
+ゲームを途中で終了させると，自動的にセーブされます．
+タイトル画面で，「続きからはじめる」を選択すると，ゲームがロードされて，続きから遊べます．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike10.gif" width="480">
+
 以上
