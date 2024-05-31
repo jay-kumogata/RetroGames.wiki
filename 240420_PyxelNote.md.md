@@ -99,7 +99,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike10.gif" width="480">
 
-### 2024-05-26
+### 2024-05-24
 
 最近ローグライクのソースリストを読んでますが，何度も設計を繰り返したんだろうなという感じがします．
 欧州の古い建造物を見たような，なんか尊さすら感じるレベルです．
@@ -112,5 +112,13 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 プログラミングでも，そういうことがあるかもしれません．
 ただ，今は，正しく教育がされているのでしょう．
 当時は，Turbo Pascalでした．
+
+### 2024-05-25
+
+今日は，[Part10](https://rogueliketutorials.com/tutorials/tcod/v2/part-11/)を移植しました．
+ダンジョンに階段（'>'）を追加しました．
+階段を降りると，新しいダンジョンが現れます．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike11.gif" width="480">
 
 以上
