@@ -115,10 +115,18 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 
 ### 2024-05-25
 
-今日は，[Part10](https://rogueliketutorials.com/tutorials/tcod/v2/part-11/)を移植しました．
+今日は，[Part11](https://rogueliketutorials.com/tutorials/tcod/v2/part-11/)を移植しました．
 ダンジョンに階段（'>'）を追加しました．
 階段を降りると，新しいダンジョンが現れます．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike11.gif" width="480">
+
+### 2024-05-26
+
+今日は，[Part12](https://rogueliketutorials.com/tutorials/tcod/v2/part-12/)を移植しました．
+ダンジョンの下の階に行くほど，難しくなるように調整しました．
+具体的には，アイテムが少なくなり，敵がたくさん出てきます．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike12.gif" width="480">
 
 以上
