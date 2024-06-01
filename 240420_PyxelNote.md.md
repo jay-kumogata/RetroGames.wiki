@@ -129,4 +129,13 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike12.gif" width="480">
 
+### 2024-06-01
+
+今日は，[Part13](https://rogueliketutorials.com/tutorials/tcod/v2/part-13/)を移植しました．
+ダンジョンに剣と鎧が配置されるようになりました．
+剣と鎧を装備すると，攻撃と防御が上昇するようになりました．
+チュートリアルもこれで完了ですが，引き続き改造していこうと思います．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/roguelike/screenshots/roguelike13.gif" width="480">
+
 以上
