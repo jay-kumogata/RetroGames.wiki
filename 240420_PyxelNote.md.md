@@ -17,7 +17,7 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 画面表示について，TCOD版では，キャラクタ('@')が表示されますが，Pyxel版では，暫定的にピクセルを表示しています．
 また，キー入力について，TCOD版では，イベントキューを使って処理していますが，Pyxel版では，直接キー入力を検出して処理しています．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue01.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue01.gif" width="360">
 
 ### 2024-04-21
 
@@ -26,7 +26,7 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 プレイヤー(白色)は，床(水色)の上は歩けるのですが，壁(青色)にぶつかると先に進めません．
 次は，ダンジョンを自動生成していきます．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue02.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue02.gif" width="360">
 
 ### 2024-04-27
 
@@ -35,7 +35,7 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 ダンジョンを作成するのに，TCODライブラリが必要になったので，そこはそのままにしました．
 ブレゼンハムのアルゴリズム(近似的な直線を引くアルゴリズム)を使って，部屋間の通路を描いています．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue03.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue03.gif" width="360">
 
 ### 2024-04-28
 
@@ -44,14 +44,14 @@ Pyxelライブラリに移植しながら，勉強していくことにしまし
 これも，TCODライブラリに含まれている機能を使っています．
 TCODライブラリには，ローグライクを作る上で便利な機能が揃っているようです．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue04.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue04.gif" width="360">
 
 ### 2024-05-04
 
 今日は，[Part5](https://rogueliketutorials.com/tutorials/tcod/v2/part-5/)を移植しました．
 ダミーの敵(オークとトロール)が登場します．登場するだけで，まだ動きません．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue05.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue05.gif" width="360">
 
 ### 2024-05-05
 
@@ -60,7 +60,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 敵が移動して，近接攻撃すると，敵が死ぬようになりました．
 自分のHPがなくなると，自分も死ぬようになりました．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue06.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue06.gif" width="360">
 
 ### 2024-05-11
 
@@ -70,7 +70,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 ローグライクっぽい画面になってきました．
 また，メッセージログの窓を開くことで，過去のメッセージも確認できます．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue07.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue07.gif" width="360">
 
 ### 2024-05-12
 
@@ -79,7 +79,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 アイテムの窓を開いて，使うこともできます．
 ポーションを拾って，使うとHPが回復します．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue08.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue08.gif" width="360">
 
 ### 2024-05-18
 
@@ -88,7 +88,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 混乱する巻物，光の巻物，火の玉の巻物が追加されました．
 火の玉の巻物を使うと，指定した範囲内の敵にダメージを与えることができます．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue09.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue09.gif" width="360">
 
 ### 2024-05-19
 
@@ -97,7 +97,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 ゲームを途中で終了させると，自動的にセーブされます．
 タイトル画面で，「続きからはじめる」を選択すると，ゲームがロードされて，続きから遊べます．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue10.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue10.gif" width="360">
 
 ### 2024-05-24
 
@@ -119,7 +119,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 ダンジョンに階段（'>'）を追加しました．
 階段を降りると，新しいダンジョンが現れます．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue11.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue11.gif" width="360">
 
 ### 2024-05-26
 
@@ -127,7 +127,7 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 ダンジョンの下の階に行くほど，難しくなるように調整しました．
 具体的には，アイテムが少なくなり，敵がたくさん出てきます．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue12.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue12.gif" width="360">
 
 ### 2024-06-01
 
@@ -136,6 +136,13 @@ TCODライブラリには，ローグライクを作る上で便利な機能が�
 剣と鎧を装備すると，攻撃と防御が上昇するようになりました．
 チュートリアルもこれで完了ですが，引き続き改造していこうと思います．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue13.gif" width="480">
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/pyxelrogue/screenshots/pyxelrogue13.gif" width="360">
+
+### 2024-06-07
+
+タイトルをPyxelRogueに変更しました．
+[github](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pyxelrogue)の方にも反映しました．
+元々の計画では，ここからキャラクタのサイズや色を変更して，かっこよくする予定でした．
+が，飽きてしまったので，多分別のことをはじめてしまうと思います．
 
 以上
