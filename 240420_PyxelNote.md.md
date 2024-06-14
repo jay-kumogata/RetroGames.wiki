@@ -8,4 +8,12 @@
 
 PyxelRogueの記録を，[01_ゲーム製作: 01_ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)に移動しました．
 
+### 2024-06-14
+
+[オートレース(1画面ソフト)](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/autorace)を公開しました．
+昔懐かしい[はるみのゲームライブラリ](https://archive.org/details/Fm-7Fm-8/page/n173/mode/2up)からの移植です．
+PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画面の扱い方のノウハウ」を再利用してみました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/autorace/screenshots/autorace01.gif)
+
 以上
