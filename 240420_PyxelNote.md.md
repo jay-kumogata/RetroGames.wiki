@@ -7,6 +7,7 @@
 ### 2024-06-13
 
 PyxelRogueの記録を，[01_ゲーム製作: 01_ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)に移動しました．
+PyxelRogueの日記を[ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)にまとめました。前半の件は、詩創作的なので、読み飛ばしてください。
 
 ### 2024-06-14
 
