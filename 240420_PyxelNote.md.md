@@ -25,7 +25,7 @@ PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画�
 
 おまけで，SuperChip8（128x64ピクセル，単色）だと，どんな感じになるかも，表示させてみました．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/sombrero/screenshots/sombrero03.png)
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/sombrero/screenshots/sombrero03.png" width=128 />
 
 [ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/sombrero)も公開しています．
 
