@@ -17,4 +17,16 @@ PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画�
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/autorace/screenshots/autorace01.gif)
 
+### 2024-06-28
+
+今週なぜか話題になっていた「メキシカンハット」を，Pyxelにも移植してみました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/sombrero/screenshots/sombrero01.png" width=320 />
+
+おまけで，SuperChip8（128x64ピクセル，単色）だと，どんな感じになるかも，表示させてみました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/sombrero/screenshots/sombrero03.png)
+
+[ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/sombrero)も公開しています．
+
 以上
