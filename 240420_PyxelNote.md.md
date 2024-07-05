@@ -17,6 +17,10 @@ PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画�
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/autorace/screenshots/autorace01.gif)
 
+### 2024-06-15
+
+「40年前は，プログラミングしてる小中学生は，頭がおかしい子扱いされた」というが，正しいです。
+
 ### 2024-06-28
 
 今週なぜか話題になっていた「メキシカンハット」を，Pyxelにも移植してみました．
