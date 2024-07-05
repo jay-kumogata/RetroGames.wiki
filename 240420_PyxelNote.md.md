@@ -4,10 +4,20 @@
 
 レトロゲームエンジン [Pyxel](https://github.com/kitao/pyxel) によるゲーム開発の記録です．
 
+### 2024-04-19
+
+図書館で「Pythonではじめる数学の冒険―プログラミングで図解する代数，幾何学，三角関数」という本を借りてきました．
+9章に掲載されていた「食事する羊のプログラム」を，Pyxelに移植してみました．
+羊が牧草を食べながら移動するシミュレーションです．
+食べる牧草がなくなると，天国へ召されてしまいます．
+書籍の方では，子孫を残すロジックも紹介されていますが，興味を失ったので実装していません．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/sheep/screenshots/sheep01.gif)
+
 ### 2024-06-13
 
 PyxelRogueの記録を，[01_ゲーム製作: 01_ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)に移動しました．
-PyxelRogueの日記を[ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)にまとめました。前半の件は、詩創作的なので、読み飛ばしてください。
+PyxelRogueの日記を[ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)にまとめました．前半の件は，詩創作的なので，読み飛ばしてください．
 
 ### 2024-06-14
 
@@ -19,7 +29,7 @@ PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画�
 
 ### 2024-06-15
 
-「40年前は，プログラミングしてる小中学生は，頭がおかしい子扱いされた」というが，正しいです。
+「40年前は，プログラミングしてる小中学生は，頭がおかしい子扱いされた」というが，正しいです．
 
 ### 2024-06-28
 
@@ -38,6 +48,6 @@ PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画�
 
 ### 2024-06-30
 
-今週も雑務が多く，コードしたのは，メキシカンハットだけでした。来週も，BASICをPythonに移植します．
+今週も雑務が多く，コードしたのは，メキシカンハットだけでした．来週も，BASICをPythonに移植します．
 
 以上
