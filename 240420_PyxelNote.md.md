@@ -28,4 +28,8 @@ PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画�
 
 [ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/sombrero)も公開しています．
 
+### 2024-06-30
+
+今週も雑務が多く，コードしたのは，メキシカンハットだけでした。来週も，BASICをPythonに移植します．
+
 以上
