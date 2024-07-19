@@ -4,16 +4,6 @@
 
 レトロゲームエンジン [Pyxel](https://github.com/kitao/pyxel) によるゲーム開発の記録です．
 
-### 2024-04-19
-
-図書館で「[Pythonではじめる数学の冒険―プログラミングで図解する代数，幾何学，三角関数](https://www.oreilly.co.jp/books/9784873119304/)」という本を借りてきました．
-9章に掲載されていた「食事する羊のプログラム」を，Pyxelに移植してみました．
-羊が牧草を食べながら移動するシミュレーションです．
-食べる牧草がなくなると，天国へ召されてしまいます．
-書籍の方では，子孫を残すロジックも紹介されていますが，興味を失ったので実装していません．
-
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/sheep/screenshots/sheep01.gif)
-
 ### 2024-06-13
 
 PyxelRogueの記録を，[01_ゲーム製作: 01_ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)に移動しました．
@@ -57,5 +47,15 @@ PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画�
 牧草を食べる羊のプログラムの時は，シムアントに対抗して，シムタンポポというタンポポ畑育成ゲームを作ろうとしてたのでした．
 綿毛が風に乗って，こう広まる感じです．
 でも，なんかつまらないから，頓挫しました．
+
+### 2024-07-08
+
+図書館で「[Pythonではじめる数学の冒険―プログラミングで図解する代数，幾何学，三角関数](https://www.oreilly.co.jp/books/9784873119304/)」という本を借りてきました．
+9章に掲載されていた「食事する羊のプログラム」を，Pyxelに移植してみました．
+羊が牧草を食べながら移動するシミュレーションです．
+食べる牧草がなくなると，天国へ召されてしまいます．
+書籍の方では，子孫を残すロジックも紹介されていますが，興味を失ったので実装していません．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/sheep/screenshots/sheep01.gif)
 
 以上
