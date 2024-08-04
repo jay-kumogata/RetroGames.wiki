@@ -61,9 +61,9 @@ _(2024/08/04) 結局スイッチが対象としている「低価格(カジュ�
 
 セガは2001年にビデオゲーム機の事業から撤退したけど，それは競合社より，少なくとも23年早かったということ．同じように2020年にゲーセンの事業から撤退したけど，それも少なくとも4年早かったということ．セガは常に最先端かもしれません．
 
-### 2024-08-02
+### 2024-08-03
 
-昨日の任天堂の決算は衝撃的。なにか変調をきたしてるようだった、ここまで悪いとは。業界にいる方には、「公然の秘密㊙️」なのかもしれぬが。さらに円高で輸出産業には、マイナス多し。スイッチ2は、本当に出すのか含め、考え直した方が良い。繰り返すが、低価格、専用ハードの市場は縮小している。
+[昨日の任天堂の決算](https://www.nintendo.co.jp/ir/pdf/2024/240802_2.pdf)は衝撃的。なにか変調をきたしてるようだった、ここまで悪いとは。業界にいる方には、「公然の秘密㊙️」なのかもしれぬが。さらに円高で輸出産業には、マイナス多し。スイッチ2は、本当に出すのか含め、考え直した方が良い。繰り返すが、低価格、専用ハードの市場は縮小している。
 
 Nintendo's financial results yesterday were shocking. It seemed like something was wrong, and I couldn't believe it was this bad. It would be better to reconsider whether or not to actually release Switch 2. Once again, the market for low-priced, dedicated hardware is shrinking.
 
