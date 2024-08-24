@@ -239,8 +239,8 @@ doomって，ほんとどこでも動くんだよね．
 
 ### 2024-08-21
 
-[#PC9801CV21](https://twitter.com/hashtag/PC9801CV21?src=hashtag_click) マネキントッシュという可愛らしい愛称もありましたね❤️
-[任天堂❤️](https://twitter.com/NINtheorist/status/1825748368120820020)
+[#PC9801CV21](https://twitter.com/hashtag/PC9801CV21?src=hashtag_click) マネキントッシュという可愛らしい愛称もありましたね❤️．
+[任天堂❤️](https://twitter.com/NINtheorist/status/1825748368120820020)．
 
 ### 2024-08-22
 
