@@ -58,4 +58,23 @@ PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画�
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/sheep/screenshots/sheep01.gif)
 
+### 2024-08-27
+
+PyxelでPyxapp形式に固めて実行する方法は分かりました．
+けど，Numpyとか使ってると実行時エラーになります．NumpyもWebAssemblyで与えないと駄目なのですが，やり方がわからないから諦めます．
+
+### 2024-08-31
+
+試行錯誤の結果，5タイトルはブラウザ内で遊べるようになりました．
+
+- [Pinball](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.pinball.Pinball)
+- [ACLM](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.aclm.aclm)
+- [Nixie](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.nixie.Nixie)
+- [Hanafuda](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.hanafuda.hanafuda)
+- [Sombrero](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.sombrero.sombrero&packages=numpy)
+
+Numplyについては，ランチャーのURLにパラメータで与えられることが分かりました．
+ただ，Pyodideに含まれたパッケージに限ります．
+
+
 以上
