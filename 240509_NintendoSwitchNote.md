@@ -68,3 +68,19 @@ _(2024/08/04) 結局スイッチが対象としている「低価格(カジュ�
 Nintendo's financial results yesterday were shocking. It seemed like something was wrong, and I couldn't believe it was this bad. It would be better to reconsider whether or not to actually release Switch 2. Once again, the market for low-priced, dedicated hardware is shrinking.
 
 _(2024/08/04) 8/2に，任天堂1Q決算発表．2025年3月期1Qの連結業績は、売上高が前年同期比46.5%減の2466億3800万円、営業利益が同70.6%減の545億1000万円、経常利益が同55.3%減の1134億6900万円、純利益が同55.3%減の809億5400万円だった。また，Nintendo Switchのハードウェア販売台数は前年同期比46.3%減の210万台となったが、直前四半期と同水準を維持しており、発売から8年目に入っても安定した販売動向を示した．ただ，FY25の目標台数は1350万台だが，その達成はほぼ絶望的（というか，そもそも達成する道筋が見えない数字）．_
+
+### 2024-08-31
+
+Nintedo Switch2が発表されたら，PlayStation5が安く感じるんじゃないかと．
+
+### 2024-09-10
+
+PS5 Proが$699(119,800円)なら，Switch2が$349(49,800円)なら，凄く安い気がします．
+
+### 2024-09-11
+
+PS5の119,800円って，よく見たら，includes taxって書いてあるから，正味は，108,909円って意味かな．米国との関係で，99,800円にはできなかったんだろうね．
+
+僕はproじゃなくて無印で十分です．素人だし．
+
+以上
