@@ -4,9 +4,18 @@
 
 レトロゲームエンジン [Pyxel](https://github.com/kitao/pyxel) によるゲーム開発の記録です．
 
-### 2024-06-13
+### 2024-04-20
+
+過去の記録は，以下にあります．
+- [Pyxelによるゲーム開発記（2022年編)](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/doc/220217_PyxelNote.md)
+- [Pyxelによるゲーム開発記（2023年編)](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/doc/230409_PyxelNote.md)
+
+### 2024-06-12
 
 PyxelRogueの記録を，[01_ゲーム製作: 01_ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)に移動しました．
+
+### 2024-06-13
+
 PyxelRogueの日記を[ローグライク開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_01_RoguelikeNote.md)にまとめました．前半の件は，詩創作的なので，読み飛ばしてください．
 
 ### 2024-06-14
