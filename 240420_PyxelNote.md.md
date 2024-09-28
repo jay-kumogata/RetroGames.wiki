@@ -149,4 +149,8 @@ Asteroids開発の続報です．ビデオゲームとしては，一旦完成�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/asteroids/screenshots/asteroids01.gif" width=320 />
 
+### 2024-09-28
+
+Pinballの開発記を，[01_ゲーム製作: 02_ピンボール開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_02_PinballNote.md)にまとめました
+
 以上
