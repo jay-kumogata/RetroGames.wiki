@@ -151,6 +151,11 @@ Asteroids開発の続報です．ビデオゲームとしては，一旦完成�
 
 ### 2024-09-28
 
-Pinballの開発記を，[01_ゲーム製作: 02_ピンボール開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_02_PinballNote.md)にまとめました
+Pinballの開発記を，[01_ゲーム製作: 02_ピンボール開発記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_02_PinballNote.md)にまとめました．
+
+### 2024-09-29
+
+今年は，子供の頃から作りたかったピンボールとローグライクを作ったので，残りは縦シューティングかな．
+作り方は大体わかってるのですが，気分が上がらず．
 
 以上
