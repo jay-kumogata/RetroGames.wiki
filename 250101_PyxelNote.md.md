@@ -17,4 +17,8 @@
 - [Pyxelによるゲーム開発記（2023年編）](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/doc/230409_PyxelNote.md)
 - [Pyxelによるゲーム開発記（2024年編）](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/doc/240420_PyxelNote.md)
 
+### 2025-01-15
+
+なんかドット絵は，もっとpico8みを出さないと駄目かも．
+
 以上
