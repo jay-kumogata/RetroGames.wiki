@@ -27,4 +27,17 @@ Pyxelの公式本が，我が家にも着弾しました．
 Pyxel界隈に貢献してるから，献本いただけたのかと勘違いしたら，楽天ブックスからでした．
 無意識のうちに，予約していたみたいです．
 
+### 2025-02-01
+
+コロナ禍時代に，Chip8でMastermindを[復刻](https://github.com/jay-kumogata/PyxelChip8/tree/main/games/mastermind)しました．
+数字の代わりに麻雀牌を使うことを試してみたのですが，4x5ピクセルでは上手に表現できませんでした．
+その後に，Pyxelで遊ぶようになったので，Pyxelで麻雀牌を描いて，PythonでMastermindを動かせないか，考えてみました．
+
+### 2025-02-07
+
+去年の夏頃に，今度は麻雀を作ろうと思い，ドットを置きました． 完成が遠いので，とりあえず，麻雀牌を表示するデモを作ってみました． 
+まぐち氏作の「[mahjong! #アイロンビーズ #ドット絵 #麻雀 #mahjong](https://x.com/maguchi_tweet/status/876398803732934657)」を参考にしました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mahjong/screenshots/mahjong01.png" width="192">
+
 以上
