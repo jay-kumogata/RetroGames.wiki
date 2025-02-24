@@ -21,6 +21,14 @@
 
 なんかドット絵は，もっとpico8みを出さないと駄目かも．
 
+### 2025-01-23
+
+Pyxelでも，MasterMindを作ってみることにしました．
+新型コロナの自粛期間(いわゆる，ステイホーム)に，Octoという開発環境で，Chip8向けのゲームを作っていました．
+2021年11月頃には，[MasterMind](https://github.com/jay-kumogata/PyxelChip8/tree/main/games/mastermind)を作りました．
+もう少し正確に言うと，元々バイナリが存在していたので，それをOcto環境で逆アセンブルして，Octoアセンブラのソースコード(.o8)を作成しました．
+そのソースコードに，昔の雑誌に掲載されていたコメントを転記して完成したのが，[Octo版](https://johnearnest.github.io/Octo/index.html?key=ZcpKkcEl)でした．
+
 ### 2025-01-26
 
 Pyxelの公式本が，我が家にも着弾しました．
