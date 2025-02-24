@@ -21,14 +21,6 @@
 
 なんかドット絵は，もっとpico8みを出さないと駄目かも．
 
-### 2025-01-23
-
-Pyxelでも，MasterMindを作ってみることにしました．
-新型コロナの自粛期間(いわゆる，ステイホーム)に，Octoという開発環境で，Chip8向けのゲームを作っていました．
-2021年11月頃には，[MasterMind](https://github.com/jay-kumogata/PyxelChip8/tree/main/games/mastermind)を作りました．
-もう少し正確に言うと，元々バイナリが存在していたので，それをOcto環境で逆アセンブルして，Octoアセンブラのソースコード(.o8)を作成しました．
-そのソースコードに，昔の雑誌に掲載されていたコメントを転記して完成したのが，[Octo版](https://johnearnest.github.io/Octo/index.html?key=ZcpKkcEl)でした．
-
 ### 2025-01-26
 
 Pyxelの公式本が，我が家にも着弾しました．
@@ -47,5 +39,18 @@ Pyxel界隈に貢献してるから，献本いただけたのかと勘違いし
 まぐち氏作の「[mahjong! #アイロンビーズ #ドット絵 #麻雀 #mahjong](https://x.com/maguchi_tweet/status/876398803732934657)」を参考にしました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mahjong/screenshots/mahjong01.png" width="192">
+
+### 2025-02-24
+
+Pyxelでも，MasterMindを作ってみることにしました．
+新型コロナの自粛期間(いわゆる，ステイホーム)に，Octoという開発環境で，Chip8向けのゲームを作っていました．
+2021年11月頃には，[MasterMind](https://github.com/jay-kumogata/PyxelChip8/tree/main/games/mastermind)を作りました．
+もう少し正確に言うと，元々バイナリが存在していたので，それをOcto環境で逆アセンブルして，Octoアセンブラのソースコード(.o8)を作成しました．
+そのソースコードに，昔の雑誌に掲載されていたコメントを転記して完成したのが，[Octo版](https://johnearnest.github.io/Octo/index.html?key=ZcpKkcEl)でした．
+
+今回は，深く考えずに，Octo版のロジックを，ほぼそのままPythonに移植しました．
+そして，ロジックの方は，ほぼ完成しました．
+ドットバー(位置と数字共に一致)とホワイトバー(数字のみ一致)を調べるアルゴリズムに，少し手間取ったのです．
+が，分かってしまえば，簡単でした．
 
 以上
