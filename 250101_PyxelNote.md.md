@@ -73,7 +73,7 @@ Octo版の移植が楽しいかもしれないです．
 
 ### 2025-03-02
 
-昨日から，「アマビエ」ゲームのドット絵を置き始めました．
+昨日から，「[Amabie](https://johnearnest.github.io/Octo/index.html?key=cXOhX6AA)」を移植するために，Pyxelでドットを置き始めました．
 少し置いてみたのですが，テンションが低いです．
 今週は，「[麻雀牌でMasterMind](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)」ができたからいいことにします．
 
