@@ -53,4 +53,28 @@ Pyxelでも，MasterMindを作ってみることにしました．
 ドットバー(位置と数字共に一致)とホワイトバー(数字のみ一致)を調べるアルゴリズムに，少し手間取ったのです．
 が，分かってしまえば，簡単でした．
 
+### 2025-02-28
+
+キャラクタは，昔作った麻雀牌をドット絵を再利用することにしました．
+期せずして，前回Chip8で作った麻雀牌バージョンのリマスターになりそうです．
+前回は全然麻雀牌には見えなかった．
+矢追純一氏のUFO番組に出てくる宇宙人語みたいな感じだった．
+
+### 2025-03-01
+
+「[麻雀牌でMasterMind](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)」は，完成しました．
+適当にメッセージ等を出すようにして，終わりにしました．
+興味を失ったので，次の題材に移ることにします．
+Octo版の移植が楽しいかもしれないです．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind02.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind03.gif)
+
+### 2025-03-02
+
+昨日から，「アマビエ」ゲームのドット絵を置き始めました．
+少し置いてみたのですが，テンションが低いです．
+今週は，「麻雀牌でMasterMind(https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)」ができたからいいことにします．
+
 以上
