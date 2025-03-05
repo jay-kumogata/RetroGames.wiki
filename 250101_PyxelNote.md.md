@@ -34,6 +34,10 @@ Pyxel界隈に貢献してるから，献本いただけたのかと勘違いし
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mahjong/screenshots/mahjong01.png" width="192">
 
+### 2025-02-19
+
+頭の中で，できるなって，わかって，できるから作るのやめようと思うのですが，時間がある時に作っちゃって，できて持て余すことが多いです．そして，githubにあげたり，Xでポストしたりしています．
+
 ### 2025-02-23
 
 コロナ禍時代に，Chip8でMastermindを[復刻](https://github.com/jay-kumogata/PyxelChip8/tree/main/games/mastermind)しました．
