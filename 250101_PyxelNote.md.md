@@ -81,4 +81,18 @@ Octo版の移植が楽しいかもしれないです．
 少し置いてみたのですが，テンションが低いです．
 今週は，[麻雀牌でMasterMind](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)ができたからいいことにします．
 
+### 2025-03-07
+
+Chip8向け簡易版mastermindをピクセルリマスタしてみました．先日公開した麻雀牌のドット絵を使っています．それにあわせて，点棒のドット絵も作ってみました．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)から遊べます．
+麻雀牌と点棒の組合せは，ランダムです．
+
+### 2025-03-08
+
+Chip8のOctoアセンブラで書いたBreakoutを，Grok3に食わせて，Pyxel/Pythonに変換してみたら，結構普通に動いてしまいました．
+ただ，人間が読むには読みづらいので，人間が読むには読みづらいので，少しリファクタリングは必要だと思います．
+今ビデオゲームの復刻は，模擬器でやることが多いですが，生成AIでの変換も盛んになるかもしれません．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout01.gif)
+
 以上
