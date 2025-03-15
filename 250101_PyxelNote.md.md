@@ -157,4 +157,10 @@ Grok君は，その位なら，余裕みたいです．次は，800ライン規�
 まずは，Lunar Landerが1Kライン規模なので，これを試すことにしました．
 Grok君，君ならできる．
 
+### 2025-03-15
+
+[Breakout](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/breakout)をカラフルにしました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout03.gif)
+
 以上
