@@ -159,7 +159,9 @@ Grok君，君ならできる．
 
 ### 2025-03-15
 
-[Breakout](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/breakout)をカラフルにしました．
+Grok3で復刻した
+[Breakout](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/breakout)
+ですが，白黒だと寂しいので，少しだけカラフルにしてみました．色は毎回ランダムに決まります．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout03.gif)
 
