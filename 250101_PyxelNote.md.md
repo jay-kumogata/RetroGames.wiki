@@ -165,4 +165,12 @@ Grok3で復刻した
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout03.gif)
 
+### 2025-03-20
+
+Grok3で復刻した
+[Amabie](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/amabie)
+ですが，白黒だと寂しいので，少しだけカラフルにしてみました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie02.gif)
+
 以上
