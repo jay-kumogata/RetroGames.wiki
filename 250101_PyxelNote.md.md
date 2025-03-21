@@ -170,6 +170,7 @@ Grok3で復刻した
 Grok3で復刻した
 [Amabie](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/amabie)
 ですが，白黒だと寂しいので，少しだけカラフルにしてみました．
+ドット絵をリソースファイルに書き出して，色を付けています．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie02.gif)
 
