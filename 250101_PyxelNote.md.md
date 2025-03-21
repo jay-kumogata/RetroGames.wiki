@@ -72,8 +72,6 @@ Pyxelでも，MasterMindを作ってみることにしました．
 Octo版の移植が楽しいかもしれないです．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind01.gif)
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind02.gif)
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind03.gif)
 
 ### 2025-03-02
 
@@ -81,11 +79,16 @@ Octo版の移植が楽しいかもしれないです．
 少し置いてみたのですが，テンションが低いです．
 今週は，[麻雀牌でMasterMind](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)ができたからいいことにします．
 
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind02.gif)
+
 ### 2025-03-07
 
+X(旧Twitter)に投稿しました．
 Chip8向け簡易版Mastermindをピクセルリマスタしてみました．先日公開した麻雀牌のドット絵を使っています．それにあわせて，点棒のドット絵も作ってみました．
 [リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)から遊べます．
 麻雀牌と点棒の組合せは，ランダムです．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind03.gif)
 
 ### 2025-03-08
 
@@ -110,8 +113,7 @@ Chip8のOctoアセンブラで書いたBreakoutを，Grok3に食わせて，Pyxe
 
 ### 2025-03-10
 
-現時点では，生成AIではミニゲーム位しか復刻できません．
-が，時間が経てば，ドラクエ位でも復刻できるようになるかもしれません．
+現時点では，生成AIではミニゲーム位しか復刻できませんが，時間が経てば，ドラクエ位でも復刻できるようになるかもしれません．
 翻訳系のように，バイナリを生成AIに食わせて，Pyxelコードに変換するようなこともできるかもしれません．
 そうなると，模擬器の重要性は下がるでしょう．
 やはり，その場合の著作権は，原作の著作者に留保するのでしょうかね．
@@ -120,9 +122,6 @@ Chip8のOctoアセンブラで書いたBreakoutを，Grok3に食わせて，Pyxe
 
 Chip8のOctoアセンブラで書いたAmabieを，Grok3に食わせて，Pyxel/Pythonに変換してみました．
 今回も普通に動いてしまいました．キャラクタの色は，青から白に変更しています．
-生成AIを使うと，高橋はるみちゃんのように，1日1ゲーム公開ペースが達成できます．
-高橋はるみちゃんは，高校に通いながら，1日3ミニゲーム作ってたのですから，驚きです．
-裏で生成AI使っていたのかもしれません．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie01.gif)
 
@@ -143,6 +142,9 @@ Grok君は，その位なら，余裕みたいです．次は，800ライン規�
 [ACLM](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/aclm)とか，
 [Autorace](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/autorace)とかです．
 でも，手動での変換は面倒なので，すぐに飽きてしまい中断してしまいました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/aclm/screenshots/aclm01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/autorace/screenshots/autorace01.gif)
 
 2025年になり， Chip8のゲームを復刻しはじめました．
 [Mastermind](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/mastermind)
