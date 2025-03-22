@@ -176,4 +176,21 @@ Grok3で復刻した
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie02.gif)
 
+### 2025-03-21
+
+宇治拾遺物語とかに，「わらしべ長者」という話があります．
+藁からはじまって，物々交換を繰り返して，長者になる話です．
+ビデオゲームの復刻にも，この手法が使えないかと考えています．
+最初，機械語のバイナリからはじめて，逆アセンブラで，アセンブリ言語に変換します．
+次に，アセンブリ言語を，生成AIで，Pythonに変換します．
+現時点では，ここまでですが，次は3Dゲームエンジンに変換かもしれないです．
+
+### 2025-03-22
+
+Chip8のOctoアセンブラで書いたLunar Landerを，Grok3(beta)に食わせて，Pyxel/Pythonに変換してみました．
+何度かダメ出ししたら，遊べるようになりました．
+着陸船をカーソルキー([←]/[↑]/[→])で操作して，着陸地点にゆっくりと着陸させてください．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander01.gif)
+
 以上
