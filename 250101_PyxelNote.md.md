@@ -193,4 +193,7 @@ Chip8のOctoアセンブラで書いたLunar Landerを，Grok3(beta)に食わせ
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander01.gif)
 
+生成AIが作るビデオゲームの不格好さと，経験が浅い方が作る資料の不格好さは，なんか似てる気がきます．
+なんかセンスがまだないんですよね．
+
 以上
