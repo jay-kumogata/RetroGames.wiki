@@ -72,14 +72,14 @@ Pyxelでも，MasterMindを作ってみることにしました．
 Octo版の移植が楽しいかもしれないです．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind02.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind03.gif)
 
 ### 2025-03-02
 
 昨日から，[Amabie](https://johnearnest.github.io/Octo/index.html?key=cXOhX6AA)を移植するために，Pyxelでドットを置き始めました．
 少し置いてみたのですが，テンションが低いです．
 今週は，[麻雀牌でMasterMind](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)ができたからいいことにします．
-
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind02.gif)
 
 ### 2025-03-07
 
@@ -88,11 +88,9 @@ Chip8向け簡易版Mastermindをピクセルリマスタしてみました．�
 [リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)から遊べます．
 麻雀牌と点棒の組合せは，ランダムです．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind03.gif)
-
 ### 2025-03-08
 
-Chip8のOctoアセンブラで書いたBreakoutを，Grok3に食わせて，Pyxel/Pythonに変換してみたら，結構普通に動いてしまいました．
+Chip8のOctoアセンブラで書いたBreakoutを，Grok3(beta)に食わせて，Pyxel/Pythonに変換してみたら，結構普通に動いてしまいました．
 ただ，人間が読むには読みづらいので，人間が読むには読みづらいので，少しリファクタリングは必要です．
 今ビデオゲームの復刻は，模擬器でやることが多いですが，生成AIでの変換も盛んになるかもしれません．
 
@@ -101,7 +99,7 @@ Chip8のOctoアセンブラで書いたBreakoutを，Grok3に食わせて，Pyxe
 ### 2025-03-09
 
 X(旧Twitter)に投稿しました．
-Chip8のOctoアセンブラで書いたBreakoutを，Grok3に食わせて，Pyxel/Pythonに変換してみました．
+Chip8のOctoアセンブラで書いたBreakoutを，Grok3(beta)に食わせて，Pyxel/Pythonに変換してみました．
 時々表示は崩れますが，普通に動いてしまいました．
 今ビデオゲームの復刻は，模擬器でやることが多いですが，生成AIでの変換も盛んになるかもしれませんね．
 
@@ -120,7 +118,7 @@ Chip8のOctoアセンブラで書いたBreakoutを，Grok3に食わせて，Pyxe
 
 ### 2025-03-11
 
-Chip8のOctoアセンブラで書いたAmabieを，Grok3に食わせて，Pyxel/Pythonに変換してみました．
+Chip8のOctoアセンブラで書いたAmabieを，Grok3(beta)に食わせて，Pyxel/Pythonに変換してみました．
 今回も普通に動いてしまいました．キャラクタの色は，青から白に変更しています．
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie01.gif)
@@ -143,9 +141,6 @@ Grok君は，その位なら，余裕みたいです．次は，800ライン規�
 [Autorace](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/autorace)とかです．
 でも，手動での変換は面倒なので，すぐに飽きてしまい中断してしまいました．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/aclm/screenshots/aclm01.gif)
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/autorace/screenshots/autorace01.gif)
-
 2025年になり， Chip8のゲームを復刻しはじめました．
 [Mastermind](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/mastermind)
 は手で書いてたのですが，
@@ -161,7 +156,7 @@ Grok君，君ならできる．
 
 ### 2025-03-15
 
-Grok3で復刻した
+Grok3(beta)で復刻した
 [Breakout](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/breakout)
 ですが，白黒だと寂しいので，少しだけカラフルにしてみました．色は毎回ランダムに決まります．
 
@@ -169,7 +164,7 @@ Grok3で復刻した
 
 ### 2025-03-20
 
-Grok3で復刻した
+Grok3(beta)で復刻した
 [Amabie](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/amabie)
 ですが，白黒だと寂しいので，少しだけカラフルにしてみました．
 ドット絵をリソースファイルに書き出して，色を付けています．
@@ -195,5 +190,18 @@ Chip8のOctoアセンブラで書いたLunar Landerを，Grok3(beta)に食わせ
 
 生成AIが作るビデオゲームの不格好さと，経験が浅い方が作る資料の不格好さは，なんか似てる気がきます．
 なんかセンスがまだないんですよね．
+
+### 2025-03-23
+
+breakoutが200L，amabie(deep)が400L，lunar landerが1KL，位の規模です．
+grok君は，特に問題なく，pyxel変換してくれました．
+しかも，「これはサンプルなので，残りは人間で作ってください」みたいな上から目線なこというようになりました．
+そこは，びしっと人間としての威厳をみせ，修正させました．
+
+ただ，全体的にデザインがよくない場合は，人間が直さないと駄目なので，結局コードは読めないと人間もダメかなという感じです．
+某銀行システムみたいに，発注側が丸投げだとうまくいかないのと同じです．
+その結果，人間もAIに負けずに勉強しないといけないので，特に楽にはならないです．
+そして，生産量が上がり，価格が下がるだけです．
+これまで工業製品でも起こったことが，まんまソフトウェアでも起こるだけです．
 
 以上
