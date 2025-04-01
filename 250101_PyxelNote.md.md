@@ -88,6 +88,10 @@ Chip8向け簡易版Mastermindをピクセルリマスタしてみました．�
 [リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.mastermind.mastermind&packages=numpy)から遊べます．
 麻雀牌と点棒の組合せは，ランダムです．
 
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind02.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind03.gif)
+
 ### 2025-03-08
 
 Chip8のOctoアセンブラで書いたBreakoutを，Grok3(beta)に食わせて，Pyxel/Pythonに変換してみたら，結構普通に動いてしまいました．
@@ -125,14 +129,14 @@ Chip8のOctoアセンブラで書いたAmabieを，Grok3(beta)に食わせて，
 
 ### 2025-03-12
 
-Breakoutは，200ライン規模，Amabieは，400ライン規模のアセンブラで書かれてます．
-Grok君は，その位なら，余裕みたいです．次は，800ライン規模で試してみます．
-既報では，3.8Kラインでもいけたらしいです．昔のELITEのワイヤーフレームデモとのことです．
+Breakoutは，200L規模，Amabieは，400L規模のアセンブラで書かれてます．
+Grok3(beta)は，その位なら，余裕みたいです．次は，800L規模で試してみます．
+既報では，3.8KLでもいけたらしいです．昔のELITEのワイヤーフレームデモとのことです．
 
 それ以外に，2名の方が，ご自身が中学の時に書いたゲームをPyxelで再実装しています．
 生成AIを使って，ゲームを作る様子をみていると，結構スクリプトを詳細に書いているようです．
 が，アセンブラを与える場合は，ほぼスクリプトを書かなくても大丈夫ですなので，そこは利点かもしれません．
-ただ，Grok君がタイトル画面や落下アニメーションを省略するので，追加をお願いする必要はありました．
+ただ，Grok3(beta)がタイトル画面や落下アニメーションを省略するので，追加でお願いする必要はありました．
 
 ### 2025-03-13
 
@@ -144,15 +148,15 @@ Grok君は，その位なら，余裕みたいです．次は，800ライン規�
 2025年になり， Chip8のゲームを復刻しはじめました．
 [Mastermind](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/mastermind)
 は手で書いてたのですが，
-[Breakout](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/breakout)以降はGrok君の力を借りることにしました．
+[Breakout](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/breakout)以降はGrok3(beta)の力を借りることにしました．
 いままで生成AIを敵視，もしくは無視してたのに，使えるとわかったら，急にGrok君とか言い出して，気持ちが悪いと言われそうです．
 
 ### 2025-03-14
 
 手元に，Defenderのアセンブラのソースリストがあるのですが，生成AIが進化したら，あれも復刻できるかもしれません．
 半導体の進化におけるムーアの法則と同じで，生成AIの進化は時間が解決するので，十分に有能になった時点で，復刻はやればいいです．
-まずは，Lunar Landerが1Kライン規模なので，これを試すことにしました．
-Grok君，君ならできる．
+まずは，Lunar Landerが1KL規模なので，これを試すことにしました．
+Grok君，君ならできるよ．
 
 ### 2025-03-15
 
@@ -160,6 +164,7 @@ Grok3(beta)で復刻した
 [Breakout](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/breakout)
 ですが，白黒だと寂しいので，少しだけカラフルにしてみました．色は毎回ランダムに決まります．
 
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout02.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout03.gif)
 
 ### 2025-03-20
@@ -169,16 +174,20 @@ Grok3(beta)で復刻した
 ですが，白黒だと寂しいので，少しだけカラフルにしてみました．
 ドット絵をリソースファイルに書き出して，色を付けています．
 
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie01.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie02.gif)
+
+_(2025-04-02) 3月18日に風邪になり，5日間自宅待機になりました．その期間で，ゲーム復刻と生成AIについて，少し論考しました．_
 
 ### 2025-03-21
 
 宇治拾遺物語とかに，「わらしべ長者」という話があります．
 藁からはじまって，物々交換を繰り返して，長者になる話です．
-ビデオゲームの復刻にも，この手法が使えないかと考えています．
+
+ビデオゲームの復刻にも，この手法が使えないかと思案しています．
 最初，機械語のバイナリからはじめて，逆アセンブラで，アセンブリ言語に変換します．
 次に，アセンブリ言語を，生成AIで，Pythonに変換します．
-現時点では，ここまでですが，次は3Dゲームエンジンに変換かもしれないです．
+現時点では，ここまでですが，最終的には3Dゲームエンジンに変換かもしれないです．
 
 ### 2025-03-22
 
@@ -188,20 +197,20 @@ Chip8のOctoアセンブラで書いたLunar Landerを，Grok3(beta)に食わせ
 
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander01.gif)
 
-生成AIが作るビデオゲームの不格好さと，経験が浅い方が作る資料の不格好さは，なんか似てる気がきます．
-なんかセンスがまだないんですよね．
+生成AIが作るビデオゲームの不格好さと，経験が浅い方が作る資料の不格好さは，なんとなく似てる気がきます．
+センスが，まだないんですよね．
 
 ### 2025-03-23
 
-breakoutが200L，amabie(deep)が400L，lunar landerが1KL，位の規模です．
-grok君は，特に問題なく，pyxel変換してくれました．
+Breakoutが200L，Amabie(旧Deep)が400L，Lunar Landerが1KL程度の規模です．
+Grok3(beta)は，特に問題なく，Pyxel変換してくれました．
 しかも，「これはサンプルなので，残りは人間で作ってください」みたいな上から目線なこというようになりました．
-そこは，びしっと人間としての威厳をみせ，修正させました．
+そこは，人間としての威厳をみせ，修正させています．
 
-ただ，全体的にデザインがよくない場合は，人間が直さないと駄目なので，結局コードは読めないと人間もダメかなという感じです．
+ただ，全体的にデザインがよくないことが多く，人間が直さないと駄目なので，結局コードは読める必要があります．
 某銀行システムみたいに，発注側が丸投げだとうまくいかないのと同じです．
-その結果，人間もAIに負けずに勉強しないといけないので，特に楽にはならないです．
-そして，生産量が上がり，価格が下がるだけです．
-これまで工業製品でも起こったことが，まんまソフトウェアでも起こるだけです．
+その結果として，人間もAIに負けずに勉強しないといけないので，特に楽にはならないのかもしません．
+そして，ソフトウェアでも，生産量が上がり，価格が低下します．
+これまで工業製品でも起こったことが，そのままソフトウェアでも起こるのでしょうか．
 
 以上
