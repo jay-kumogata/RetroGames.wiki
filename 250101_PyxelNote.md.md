@@ -213,4 +213,12 @@ Grok3(beta)は，特に問題なく，Pyxel変換してくれました．
 そして，ソフトウェアでも，生産量が上がり，価格が低下します．
 これまで工業製品でも起こったことが，そのままソフトウェアでも起こるのでしょうか．
 
+### 2025-03-30
+
+X(旧Twitter)に投稿しました．Grok3(beta)で復刻した
+[Amabie](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/amabie)
+ですが，白黒だと寂しいので，少しだけカラフルにしてみました．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.amabie.amabie)
+から遊べます．
+
 以上
