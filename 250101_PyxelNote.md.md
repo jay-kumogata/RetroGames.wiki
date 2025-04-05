@@ -107,6 +107,7 @@ Chip8のOctoアセンブラで書いたBreakoutを，Grok3(beta)に食わせて�
 時々表示は崩れますが，普通に動いてしまいました．
 今ビデオゲームの復刻は，模擬器でやることが多いですが，生成AIでの変換も盛んになるかもしれませんね．
 
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout01.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout02.gif)
 
 2021年頃から，BASICとかアセンブラとかで書かれたレトロゲームを，Pythonに書き換えて復刻してきました．
@@ -164,6 +165,7 @@ Grok3(beta)で復刻した
 [Breakout](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/breakout)
 ですが，白黒だと寂しいので，少しだけカラフルにしてみました．色は毎回ランダムに決まります．
 
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout01.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout02.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/breakout/screenshots/breakout03.gif)
 
