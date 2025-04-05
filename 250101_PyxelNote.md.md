@@ -224,4 +224,15 @@ X(旧Twitter)に投稿しました．Grok3(beta)で復刻した
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie01.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/amabie/screenshots/amabie02.gif)
 
+### 2025-04-04
+
+Grok3(beta)で復刻した
+[Lunar Lander](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/lander)
+ですが，全体的にバランスが悪かったので，少しだけ直してみました．色は毎回ランダムに決まります．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.lander.lander)
+から遊べます．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander02.gif)
+
 以上
