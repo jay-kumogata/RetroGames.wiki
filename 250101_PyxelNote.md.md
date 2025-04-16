@@ -237,4 +237,14 @@ Grok3(beta)で復刻した
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander01.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander02.gif)
 
+### 2025-04-17
+
+Chip8のOctoアセンブラで書いた
+[Snake](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/snake)
+を，Grok3(beta)に食わせて，Pyxel/Pythonに変換してみました．
+もう普通に動いても，驚きはありません．キャラクタの色は，白からグレーに変更しています．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/snake/screenshots/snake01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/snake/screenshots/snake02.gif)
+
 以上
