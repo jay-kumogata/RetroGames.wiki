@@ -255,4 +255,8 @@ Chip8のOctoアセンブラで書いた
 [Mastermind](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/mastermind)は，
 生成AI使ってないんです．
 
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind02.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind03.gif)
+
 以上
