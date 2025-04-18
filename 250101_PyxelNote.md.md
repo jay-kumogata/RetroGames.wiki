@@ -247,4 +247,12 @@ Chip8のOctoアセンブラで書いた
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/snake/screenshots/snake01.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/snake/screenshots/snake02.gif)
 
+### 2025-04-18
+
+よく木工品とかで，「人が削り出した「温かみ」がある」みたい解説がついてたりするけど，
+個人的には，生成AIを使わないで復刻したゲームには，似たような「温かみ」を感じる気が．
+製作者の苦労とかが，そう感じさせるのかも．
+[Mastermind](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/mastermind)は，
+生成AI使ってないんです．
+
 以上
