@@ -259,8 +259,19 @@ Chip8のOctoアセンブラで書いた
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind02.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mastermind/screenshots/mastermind03.gif)
 
-### 2024-04-22
+### 2025-04-22
 
 Grok君，なんでも知ってるな．怖い．
+
+### 2025-04-25
+
+Grok3で復刻したSnakeですが，画面が地味だったので，少しだけアレンジしてみました．
+Grok君のアイディアで，ネオン管をイメージしています．
+蛇と林檎の中央を完全に一致させないと，林檎は食べられません．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.snake.snake)から遊べます．
+面白いかは不明です．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/snake/screenshots/snake03.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/snake/screenshots/snake04.gif)
 
 以上
