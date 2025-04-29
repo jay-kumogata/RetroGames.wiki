@@ -83,7 +83,7 @@ _(2025-04-29) Chip8からPyxelへの変換系を書く試みをしていたの�
 BASICマガジン1983年10月号に掲載の「ASLM」というゲームをPyxel化しました．
 本日は大雨でした．
 
-### 2023-09-17
+### 2023-09-18
 
 ウィングマン氏の [ACLM](https://archive.org/details/micom-basic-magazine-issue-16-october-1983/page/n92/mode/1up) をPyxelに移植しました．
 オリジナルは，「マイコン BASIC Magazine（1983年10月号）」に掲載されています．
@@ -95,4 +95,12 @@ BASICマガジン1983年10月号に掲載の「ASLM」というゲームをPyxel
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/aclm/screenshots/aclm02.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/aclm/screenshots/aclm03.gif)
 
-### 2023-09-18
+### 2024-06-14
+
+[オートレース(1画面ソフト)](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/autorace)を公開しました．
+昔懐かしい[はるみのゲームライブラリ](https://archive.org/details/Fm-7Fm-8/page/n173/mode/2up)からの移植です．
+PyxelRogueを開発(移植)する過程で蓄積された「キャラクタ画面の扱い方のノウハウ」を再利用してみました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/autorace/screenshots/autorace01.gif)
+
+以上
