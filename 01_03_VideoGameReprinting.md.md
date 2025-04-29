@@ -5,6 +5,8 @@
 ビデオゲームを復刻した記録です．
 「復刻論」を論じるつもりも，能力もありません．
 
+## 日記
+
 ### 2021-11-09
 
 当初はゲーム製作という課題でしたが，古いゲームを復刻するという課題に移行していくことになりました．
@@ -315,6 +317,28 @@ Grok3(beta)で復刻した
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander01.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/lander/screenshots/lander02.gif)
 
+### 2025-04-10
+
+3月上旬から，生成AI(Grok3(beta))を使って，Chip8アセンブラをPyxelに移植してみています．
+アセンブラの方は，breakout(200L)，amabie(400L)，Lunar Lander(1KL)規模です．
+Pyxelの方は，最大でも200K規模です．
+昨日2KL規模のLua(pico8)を変換してみたが，200L規模のPyxelしかできなかった．
+現時点での，Grok3(beta)だけかもしれないが，性能限界は，200L規模のコード生成なのかもしれません．
+これ以上，前に進むためには，モジュール分割等が必要なのかもしれません．
+
+2年前位から，Chip8アセンブラとPythonの変換については，考えていました．
+なんなら，変換系を書こうと考えていた記憶もあります．
+
+### 2025-04-14
+
+ビデオゲームの復刻として，Chip8アセンブラからPythonへの変換については，結構長く考えてきた．
+朝川沿いの道を散歩して，そこを歩きながら，考えていました．
+
+### 2025-04-15
+
+StixというQixモドキがあり，試しにGrok3(beta)で変換してみたが，うまくいかなかった模様です．
+仕方がないので，手で変換していくことにしました．
+
 ### 2025-04-17
 
 Chip8のOctoアセンブラで書いた
@@ -341,6 +365,11 @@ Chip8のOctoアセンブラで書いた
 
 Grok君，なんでも知っていますね．怖いです．
 
+### 2025-04-24
+
+Grok君の変換シリーズです．
+少し前に，「円の喧伝」というProcessingデモを，Grok君で移植しました．
+
 ### 2025-04-25
 
 Grok3で復刻したSnakeですが，画面が地味だったので，少しだけアレンジしてみました．
@@ -355,5 +384,6 @@ Grok君のアイディアで，ネオン管をイメージしています．
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/snake/screenshots/snake03.gif)
 ![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/snake/screenshots/snake04.gif)
 
+### 2025-04-28
 
 以上
