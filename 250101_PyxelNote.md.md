@@ -17,6 +17,7 @@
 - [Pyxelによるゲーム開発記（2023年編）](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/doc/230409_PyxelNote.md)
 - [Pyxelによるゲーム開発記（2024年編）](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/doc/240420_PyxelNote.md)
 - [アステロイド開発記（2024年編）](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_03_AsteroidsNote.md)
+- [ビデオゲーム復刻記](https://github.com/jay-kumogata/RetroGames/blob/main/research/01_04_VideoGameReprinting.md)
 
 ### 2025-01-15
 
@@ -41,6 +42,6 @@ Pyxel界隈に貢献してるから，献本いただけたのかと勘違いし
 
 ### 2025-05-18
 
-chip8アセンブラからpyxelへの変換ですが、1.8KLだと難しいみたい。grok3の場合。もう少し進化したら、また試そう。仕方ないから、散歩に。
+chip8アセンブラからpyxelへの変換ですが，1.8KLだと難しいみたい．grok3の場合．もう少し進化したら，また試そう．仕方ないから，散歩に．
 
 以上
