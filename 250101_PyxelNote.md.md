@@ -44,4 +44,17 @@ Pyxel界隈に貢献してるから，献本いただけたのかと勘違いし
 
 chip8アセンブラからpyxelへの変換ですが，1.8KLだと難しいみたい．grok3の場合．もう少し進化したら，また試そう．仕方ないから，散歩に．
 
+### 2025-05-21
+
+Chip8からPyxelへの変換は，限界が見えてきたので，視点を変えて，古いBASICをターゲットに．
+検索する中で，古いゲームをJavaScriptで実装している
+[サイト](https://gist.github.com/straker/)
+を発見．BASICで書かれているのではなく，基本的な構造のみ(basic)という意味．
+
+Grok3で
+[Frogger](https://gist.github.com/straker/82a4368849cbd441b05bd6a044f2b2d3)
+をPyxelに変換．また動いてしまう．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/frogger/screenshots/frogger01.gif" width="208">
+
 以上
