@@ -38,22 +38,44 @@ Pyxel界隈に貢献してるから，献本いただけたのかと勘違いし
 
 ### 2025-02-19
 
-頭の中で，できるなって，わかって，できるから作るのやめようと思うのですが，時間がある時に作っちゃって，できて持て余すことが多いです．そして，githubにあげたり，Xでポストしたりしています．
+頭の中で，できるなって，わかって，できるから作るのやめようと思うのですが，時間がある時に作っちゃって，できて持て余すことが多いです．そして，Githubにあげたり，Xでポストしたりしています．
+
+### 2025-04-15
+
+[Stix](https://www.lexaloffle.com/bbs/?pid=66179)というQixモドキがあり，試しにGrok3(beta)で変換してみたのですが，うまくいきませんでした．
+仕方がないので，手で変換していくことにします．
+
+### 2025-04-22
+
+Grok君，なんでも知っていますね．怖いです．
+
+### 2025-04-24
+
+Grok君の変換シリーズです．
+少し前に，「円の喧伝」というProcessingデモを，Grok君で移植しました．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/circle/screenshots/circle01.gif" width="250" />
 
 ### 2025-05-18
 
-chip8アセンブラからpyxelへの変換ですが，1.8KLだと難しいみたい．grok3の場合．もう少し進化したら，また試そう．仕方ないから，散歩に．
+[GarlicScape](https://internet-janitor.itch.io/into-the-garlicscape)というXO-ChipスクリプトからPyxelへの変換を試みました．
+Grok3の場合，1.8KL規模あると難しいみたいです．
+生成AIがもう少し進化したら，また試そうと思います．
+仕方ないから，散歩にいくことにします．
 
 ### 2025-05-21
 
-Chip8からPyxelへの変換は，限界が見えてきたので，視点を変えて，古いBASICをターゲットに．
-検索する中で，古いゲームをJavaScriptで実装している
+Chip8からPyxelへの変換は，限界が見えてきましたので，視点を変えることにしました．
+今度は，古いBASICをターゲットにして，Pyxelへ変換していくことにしました．
+色々と検索する中で，古いゲームをJavaScriptで実装している
 [サイト](https://gist.github.com/straker/)
-を発見．BASICで書かれているのではなく，基本的な構造のみ(basic)という意味．
+を発見しました．
+このサイトのゲームは，JavaScriptで書かれており，基本的な構造のみ(Basic)という意味でした．
 
-Grok3で
+そこで，Grok3で
 [Frogger](https://gist.github.com/straker/82a4368849cbd441b05bd6a044f2b2d3)
-をPyxelに変換．また動いてしまう．
+をPyxelに変換してみました．
+ほぼ修正なく，動いてしまいました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/frogger/screenshots/frogger01.gif" width="208">
 
