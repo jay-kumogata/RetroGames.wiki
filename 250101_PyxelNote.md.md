@@ -101,4 +101,8 @@ Chip8からPyxelへの変換は，限界が見えてきたので，視点を変�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/vbrix/screenshots/vbrix02.gif" width="256">
 
+夕方に，バグを直して，色も修正しました．Arkanoid風色付けにしてみました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/vbrix/screenshots/vbrix03.gif" width="256">
+
 以上
