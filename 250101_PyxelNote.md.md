@@ -97,11 +97,13 @@ Chip8からPyxelへの変換は，限界が見えてきたので，視点を変�
 
 ### 2025-05-30
 
-パドルを青に変えたのと，角度にバリエーションを追加しました．Githubの方にもあげておきました．
+パドルを青に変えたのと，角度にバリエーションを追加しました．Github の方にもあげておきました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/vbrix/screenshots/vbrix02.gif" width="256">
 
-夕方に，バグを直して，色も修正しました．Arkanoid風色付けにしてみました．
+### 2025-05-31
+
+昨日夕方に，バグを直して，色も修正しました．Arkanoid 風の色付けにしてみました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/vbrix/screenshots/vbrix03.gif" width="256">
 
