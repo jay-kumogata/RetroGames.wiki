@@ -103,7 +103,9 @@ Chip8からPyxelへの変換は，限界が見えてきたので，視点を変�
 
 ### 2025-05-31
 
-昨日夕方に，バグを直して，色も修正しました．Arkanoid 風の色付けにしてみました．
+昨日の夕方に，バグを直しました．
+パドルの移動が2ピクセル単位になっていたので，1ピクセル単位に修正しています．
+色も修正しました．Arkanoid 風の色付けにしてみました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/vbrix/screenshots/vbrix03.gif" width="256">
 
