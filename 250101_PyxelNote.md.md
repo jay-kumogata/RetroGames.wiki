@@ -93,13 +93,13 @@ Chip8からPyxelへの変換は，限界が見えてきたので，視点を変�
 
 週末にChip8アセンブラから変換したVbrixスクリプトについて，Breakout風色付けをしてみました．Grok君に支援してもらっています．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/vbrix/screenshots/vbrix01.gif" width="256">
+<img src="https://github.com/jay-kumogata/PyxelChip8/blob/main/pyxel/vbrix/screenshots/vbrix01.gif" width="256">
 
 ### 2025-05-30
 
 パドルを青に変えたのと，角度にバリエーションを追加しました．Github の方にもあげておきました．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/vbrix/screenshots/vbrix02.gif" width="256">
+<img src="https://github.com/jay-kumogata/PyxelChip8/blob/main/pyxel/vbrix/screenshots/vbrix02.gif" width="256">
 
 ### 2025-05-31
 
@@ -107,6 +107,6 @@ Chip8からPyxelへの変換は，限界が見えてきたので，視点を変�
 パドルの移動が2ピクセル単位になっていたので，1ピクセル単位に修正しています．
 色も修正しました．Arkanoid 風の色付けにしてみました．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/vbrix/screenshots/vbrix03.gif" width="256">
+<img src="https://github.com/jay-kumogata/PyxelChip8/blob/main/pyxel/vbrix/screenshots/vbrix03.gif" width="256">
 
 以上
