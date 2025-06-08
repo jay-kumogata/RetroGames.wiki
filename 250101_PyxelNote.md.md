@@ -21,7 +21,7 @@
 
 ### 2025-01-15
 
-なんかドット絵は，もっとpico8みを出さないと駄目かもしれません．
+なんかドット絵は，もっとPico8みを出さないと駄目かもしれません．
 
 ### 2025-01-26
 
@@ -88,5 +88,10 @@ Chip8からPyxelへの変換は，限界が見えてきたので，視点を変�
 色を修正してみました．本物の色に近づけました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/frogger/screenshots/frogger02.gif" width="208">
+
+### 2025-06-08
+
+Chip8アセンブラをPyxel/Pythonに変換したゲームとデモを，
+[ここ](https://github.com/jay-kumogata/PyxelChip8/tree/main/pyxel)にまとめました．
 
 以上
