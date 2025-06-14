@@ -92,6 +92,15 @@ Chip8からPyxelへの変換は，限界が見えてきたので，視点を変�
 ### 2025-06-08
 
 Chip8アセンブラをPyxel/Pythonに変換したゲームとデモを，
-[ここ](https://github.com/jay-kumogata/PyxelChip8/tree/main/pyxel)にまとめました．
+[ここ](https://github.com/jay-kumogata/PyxelChip8/tree/main/pyxel)に移動させました．
+
+### 2025-06-14
+
+世界初のビデオゲーム(*1)である[Tennis for Two](https://ja.wikipedia.org/wiki/Tennis_for_Two)をPyxel/Pythonに移植しました．
+Proccessingの[ソース](https://openprocessing.org/sketch/9892/)を，Grok3で変換しました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/tennis/screenshots/tennis01.gif" width="256">
+
+_(2025-06-14) (*1) 諸説あります．_
 
 以上
