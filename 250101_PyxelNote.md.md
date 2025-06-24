@@ -96,7 +96,9 @@ Chip8アセンブラをPyxel/Pythonに変換したゲームとデモを，
 
 ### 2025-06-14
 
-世界初のビデオゲーム(*1)である[Tennis for Two](https://ja.wikipedia.org/wiki/Tennis_for_Two)をPyxel/Pythonに移植しました．
+世界初のビデオゲーム(*1)である[Tennis for Two](https://ja.wikipedia.org/wiki/Tennis_for_Two)をPyxel/Pythonに
+[移植](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/tennis)
+しました．
 Processingの[ソース](https://openprocessing.org/sketch/9892/)を，Grok3で変換しました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/tennis/screenshots/tennis01.gif" width="256">
@@ -105,15 +107,8 @@ _(2025-06-14) (*1) 諸説あります．_
 
 ### 2025-06-20
 
-Xに投稿しました．
-世界初のビデオゲームと言われるTennis for TwoをPyxel/Pythonに
-[移植](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/tennis)
-しました． 
-Processingのソースを，Grok3で変換しました．
-ビデオゲームの歴史を逆にたどる旅もいよいよ終着です．
+Xに投稿しました．ビデオゲームの歴史を逆にたどる旅もいよいよ終着です．
 [#pyxel](https://x.com/hashtag/pyxel?src=hashtag_click) 
 [#pixelart](https://x.com/hashtag/pixelart?src=hashtag_click)
-
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/tennis/screenshots/tennis01.gif" width="256">
 
 以上
