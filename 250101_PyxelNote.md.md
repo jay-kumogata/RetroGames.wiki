@@ -136,4 +136,8 @@ Xに投稿しました．ビデオゲームの歴史を逆にたどる旅もい�
 [#pyxel](https://x.com/hashtag/pyxel?src=hashtag_click) 
 [#pixelart](https://x.com/hashtag/pixelart?src=hashtag_click)
 
+### 2025-06-28
+
+Grok3で復刻したVbrixの記述を戻しました．
+
 以上
