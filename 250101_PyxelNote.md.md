@@ -140,4 +140,14 @@ Xに投稿しました．ビデオゲームの歴史を逆にたどる旅もい�
 
 Grok3で復刻したVbrixの記述を戻しました．
 
+### 2025-07-04
+
+5月頃に見かけたツイート(現在は削除されている模様)に創発されて，ギャラクシアンのドット絵を描きました．
+pyxelの回転機能で廻してみたら面白いかなと思い，デモを作ってみました．
+プログランマ氏の「
+[Pyxelの画像の回転、拡大縮小を使って雪の結晶を降らす](https://qiita.com/pro_gramma/items/ffe6c287e491f20cc7e5)
+」を参考にしています．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/galaxian/screenshots/galaxian01.gif" width="256">
+
 以上
