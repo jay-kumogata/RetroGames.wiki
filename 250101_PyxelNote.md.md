@@ -108,7 +108,7 @@ Xに投稿しました．ビデオゲームの歴史を逆にたどる旅もい�
 
 ### 2025-06-28
 
-Grok3で復刻したVbrixの記述を戻しました．
+Grok3で復刻したVbrixの日記を戻しました．
 
 ### 2025-07-04
 
@@ -119,5 +119,11 @@ pyxelの回転機能で廻してみたら面白いかなと思い，デモを作
 」を参考にしています．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/galaxian/screenshots/galaxian01.gif" width="256">
+
+### 2025-07-11
+
+Grok3で復刻したVbrixの日記を
+[ここ](https://github.com/jay-kumogata/PyxelChip8/blob/main/pyxel/doc/220424_PyxelNote.md)
+に移動しました．
 
 以上
