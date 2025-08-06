@@ -126,4 +126,10 @@ Grok3で復刻したVbrixの日記を
 [ここ](https://github.com/jay-kumogata/PyxelChip8/blob/main/pyxel/doc/220424_PyxelNote.md)
 に移動しました．
 
+### 2025-07-29
+
+Tea for TwoからのTennis for Twoへのコンボ．
+「Tennis for Two（二人でテニスを）」のタイトルは，アメリカの楽曲および映画「二人でお茶を」に由来すると思われる
+（なお『～大全』及び『～時代』では名前はなかったとしている）．
+
 以上
