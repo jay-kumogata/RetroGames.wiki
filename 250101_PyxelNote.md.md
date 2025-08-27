@@ -49,13 +49,6 @@ Pyxel界隈に貢献してるから，献本いただけたのかと勘違いし
 
 Grok君，なんでも知っていますね．怖いです．
 
-### 2025-04-24
-
-Grok君の変換シリーズです．
-少し前に，「円の喧伝」というProcessingデモを，Grok君で移植しました．
-
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/circle/screenshots/circle01.gif" width="250" />
-
 ### 2025-05-18
 
 [GarlicScape](https://internet-janitor.itch.io/into-the-garlicscape)というXO-ChipスクリプトからPyxelへの変換を試みました．
@@ -128,8 +121,8 @@ Grok3で復刻したVbrixの日記を
 
 ### 2025-07-29
 
-Tea for TwoからのTennis for Twoへのコンボ．
-「Tennis for Two（二人でテニスを）」のタイトルは，アメリカの楽曲および映画「二人でお茶を」に由来すると思われる
-（なお『～大全』及び『～時代』では名前はなかったとしている）．
+Tea for TwoからのTennis for Twoへのコンボです．
+「Tennis for Two（二人でテニスを）」のタイトルは，アメリカの楽曲および映画「二人でお茶を」に由来すると思われます
+（なお『～大全』及び『～時代』では名前はなかったとしています）．
 
 以上
