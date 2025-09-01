@@ -125,4 +125,13 @@ Tea for TwoからのTennis for Twoへのコンボです．
 「Tennis for Two（二人でテニスを）」のタイトルは，アメリカの楽曲および映画「二人でお茶を」に由来すると思われます
 （なお『～大全』及び『～時代』では名前はなかったとしています）．
 
+### 2025-09-02
+
+ビデオゲームを作る技法で，すでに化石になってしまった「疑似3D」に興味を持ちました．
+「[疑似3Dでかんたんアウトラン](https://zenn.dev/sdkfz181tiger/articles/5b96fc307510a3)」
+という記事を見つけたので，Grok4でjavascriptからpyxelに変換してみました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/outrun/screenshots/outrun01.gif" width="240">
+
+
 以上
