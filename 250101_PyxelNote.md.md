@@ -137,4 +137,14 @@ Grok4は，Grok3よりも変換に時間を要しますが，正確なコード�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/outrun/screenshots/outrun01.gif" width="240">
 
+### 2025-09-04
+
+今度，Grok3でだめだった変換を，Grok4でやってみる．
+
+### 2025-09-05
+
+背景を黒から青に変えました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/outrun/screenshots/outrun02.gif" width="240">
+
 以上
