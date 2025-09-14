@@ -147,4 +147,8 @@ Grok4は，Grok3よりも変換に時間を要しますが，正確なコード�
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/outrun/screenshots/outrun02.gif" width="240">
 
+### 2025-09-07
+
+お盆前に，ビデオゲームを作る技法で，すでに化石となってしまった「疑似3D」に興味を持ちました．「疑似3Dでかんたんアウトラン」 という記事を見つけたので，Grok4でPyxelに変換してみました． Grok4は，Grok3よりも正確なコードを出力するようです．
+
 以上
