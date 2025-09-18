@@ -299,4 +299,8 @@ parco gamesの試みはよいこと．こんなremasterとremakeとretro（ビ�
 
 YouTubeもps5で観てるので，[これ](https://x.com/PlayStation_jp/status/1966305765142180214)は地味に嬉しい．
 
+### 2025-09-13
+
+「光速船 nintendo classics」は，遠い未来に配信開始．その前に，vectrex miniは，買えるみたい． #NintendoDirectJP
+
 以上
