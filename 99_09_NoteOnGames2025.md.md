@@ -303,4 +303,8 @@ YouTubeもps5で観てるので，[これ](https://x.com/PlayStation_jp/status/1
 
 「光速船 nintendo classics」は，遠い未来に配信開始．その前に，vectrex miniは，買えるみたい． #NintendoDirectJP
 
+### 2025-09-23
+
+畑で野菜を育てる[特許](https://x.com/denfaminicogame/status/1970292406651339188)とかで，訴えられそう．
+
 以上
