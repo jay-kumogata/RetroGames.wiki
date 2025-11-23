@@ -131,7 +131,7 @@ Tea for TwoからのTennis for Twoへのコンボです．
 
 ビデオゲームを作る技法で，すでに化石になってしまった「疑似3D」に興味を持ちました．
 「[疑似3Dでかんたんアウトラン](https://zenn.dev/sdkfz181tiger/articles/5b96fc307510a3)」
-という記事を見つけたので，Grok4でjavascriptからpyxelに変換してみました．
+という記事を見つけたので，Grok4でJavascriptからPyxelに変換してみました．
 Grok4は，Grok3よりも変換に時間を要しますが，正確なコードを出力します．
 我々が数十年歩んできた「コードを書く楽しい時代」が，ほぼ正確に終わろうとしています．
 
