@@ -60,23 +60,6 @@ Grok3の場合，1.8KL規模あると難しいみたいです．
 
 今後を考えて，Pyxelはまだしも、MSX Basicはどうなんだろう。
 
-### 2025-06-14
-
-世界初のビデオゲーム(*1)である[Tennis for Two](https://ja.wikipedia.org/wiki/Tennis_for_Two)をPyxel/Pythonに
-[移植](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/tennis)
-しました．
-Processingの[ソース](https://openprocessing.org/sketch/9892/)を，Grok3で変換しました．
-
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/tennis/screenshots/tennis01.gif" width="256">
-
-_(2025-06-14) (*1) 諸説あります．_
-
-### 2025-06-20
-
-Xに投稿しました．ビデオゲームの歴史を逆にたどる旅もいよいよ終着です．
-[#pyxel](https://x.com/hashtag/pyxel?src=hashtag_click) 
-[#pixelart](https://x.com/hashtag/pixelart?src=hashtag_click)
-
 ### 2025-06-28
 
 Grok3で復刻したVbrixの日記を戻しました．
@@ -97,37 +80,13 @@ Grok3で復刻したVbrixの日記を
 [ここ](https://github.com/jay-kumogata/PyxelChip8/blob/main/pyxel/doc/220424_PyxelNote.md)
 に移動しました．
 
-### 2025-07-29
-
-Tea for TwoからのTennis for Twoへのコンボです．
-「Tennis for Two（二人でテニスを）」のタイトルは，アメリカの楽曲および映画「二人でお茶を」に由来すると思われます
-（なお『～大全』及び『～時代』では名前はなかったとしています）．
-
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/tennis/screenshots/tennis01.gif" width="256">
-
-### 2025-09-02
-
-ビデオゲームを作る技法で，すでに化石になってしまった「疑似3D」に興味を持ちました．
-「[疑似3Dでかんたんアウトラン](https://zenn.dev/sdkfz181tiger/articles/5b96fc307510a3)」
-という記事を見つけたので，Grok4でJavascriptからPyxelに変換してみました．
-Grok4は，Grok3よりも変換に時間を要しますが，正確なコードを出力します．
-我々が数十年歩んできた「コードを書く楽しい時代」が，ほぼ正確に終わろうとしています．
-
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/outrun/screenshots/outrun01.gif" width="240">
+_(2025-07-11) Chip8からPyxelへの移植については，
+[こちら](https://github.com/jay-kumogata/PyxelChip8/blob/main/pyxel/doc/220424_PyxelNote.md)
+に，移動しました．_
 
 ### 2025-09-04
 
 今度，Grok3でだめだった変換を，Grok4でやってみる．
-
-### 2025-09-05
-
-背景を黒から青に変えました．
-
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/outrun/screenshots/outrun02.gif" width="240">
-
-### 2025-09-07
-
-お盆前に，ビデオゲームを作る技法で，すでに化石となってしまった「疑似3D」に興味を持ちました．「疑似3Dでかんたんアウトラン」 という記事を見つけたので，Grok4でPyxelに変換してみました． Grok4は，Grok3よりも正確なコードを出力するようです．
 
 ### 2025-11-08
 
