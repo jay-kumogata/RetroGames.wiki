@@ -6,7 +6,7 @@
 
 ### 2025-01-01
 
-過去のゲーム開発記は，以下にあります．
+過去のPyxelによるゲーム開発記は，以下にあります．
 
 - [アステロイド開発記（2021年編）](https://github.com/jay-kumogata/RetroGames/blob/main/haskell/doc/210427_AsteroidsNote.md)
 - [Pyxelによるゲーム開発記（2022年編）](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/doc/220217_PyxelNote.md)
