@@ -637,4 +637,8 @@ NPBも[台湾🇹🇼シリーズ](https://x.com/MLB/status/1998838285854966228)
 <img src="https://pbs.twimg.com/grok-img-share/1984375500115230725.jpg" width=240 />
 <img src="https://pbs.twimg.com/grok-img-share/1984375500475940865.jpg" width=240 />
 
+### 2025-12-13
+
+メッツからドジャースに移籍したクローザーのエドウィン・ディアスは，登場する時にトランペット曲を流すということらしいです．
+
 以上
