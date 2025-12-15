@@ -292,4 +292,6 @@ dead or alive (PlayStation1)，そう言えば，持ってなかった．
 
 [なつかしい](https://x.com/loudscotsbloke/status/1995191618089992575)．
 
+<img src="https://pbs.twimg.com/media/G7BYM7fXcAARkJD?format=jpg&name=small" width=300 />
+
 以上
