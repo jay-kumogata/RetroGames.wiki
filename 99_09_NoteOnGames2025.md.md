@@ -216,6 +216,8 @@ Atari 2600のドット絵が萌える．
 
 クリケット🏏の[ビデオゲーム](https://x.com/JazRignall/status/1945460938821292344)．
 
+<img src="https://pbs.twimg.com/media/Gv-owqaXwAECQDn?format=jpg&name=small" width=300 />
+
 ### 2025-08-04
 
 なにかやるときに，自分しかできないかは，結構重要．絶滅が危惧されるビデオゲームを救うのは，業界にいる人にはできない．いない人の仕事でしょう．
