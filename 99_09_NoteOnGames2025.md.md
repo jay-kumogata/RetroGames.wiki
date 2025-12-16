@@ -217,6 +217,7 @@ Atari 2600のドット絵が萌える．
 クリケット🏏の[ビデオゲーム](https://x.com/JazRignall/status/1945460938821292344)．
 
 <img src="https://pbs.twimg.com/media/Gv-owqaXwAECQDn?format=jpg&name=small" width=300 />
+<img src="https://pbs.twimg.com/media/Gv-ovowXgAAldPo?format=jpg&name=small" width=300 />
 
 ### 2025-08-04
 
