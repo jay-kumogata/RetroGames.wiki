@@ -48,6 +48,8 @@ Bookoffで，あるお母さんが娘に，「そんなの家にたくさんあ�
 [写真](https://x.com/HAMSTER_Corp/status/1828010617837670440)
 の場所だとすると，世田谷ビジネススクエアでしょうか．同じ用賀でも，昔ジャレコがあった場所とは，少し離れてますね．
 
+<img src="https://pbs.twimg.com/media/GV5lqSAaIAAvzP_?format=jpg&name=medium" width=300 />
+
 今日はゲーム買えなかった．明日にしよう．
 
 ### 2025-02-02
