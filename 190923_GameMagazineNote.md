@@ -143,6 +143,8 @@ ASCIIは，結構アカデミックで，レイトレの記事とかがよく掲
 「[今週号](https://twitter.com/famitsu/status/1445765871197057036)はナムコの特集があるのです．」とかいう言い訳をすると，やぶへびなので，そそくさと退散しました．
 ちなみに，雑誌の方は，全体的に赤みがかっていて，より色艶があります．
 
+<img src="https://pbs.twimg.com/media/FBBkZejVcA4ijFq?format=jpg&name=small" width=200 />
+
 ### 2022-07-30
 
 [2022年夏号](https://www.nintendo.co.jp/software/feature/magazine_2022summer/index.html?page=1&device=pc)です．ツタヤで冊子も貰っておこう．
