@@ -185,7 +185,7 @@ Continue vol.50を入手．面白い雑誌．一旦休刊になり，Otome Conti
 
 書店で，[CONTINUE Vol.87](https://x.com/CONTINUE_mag/status/1993905763862151275)を立ち読み．グノーシア特集．
 
-<img src="https://pbs.twimg.com/media/G6vGfRca0AIp2Nh?format=jpg&name=small" width=300 />
+<img src="https://pbs.twimg.com/media/G6vGfRca0AIp2Nh?format=jpg&name=small" width=200 />
 
 ### 2025-11-29
 
