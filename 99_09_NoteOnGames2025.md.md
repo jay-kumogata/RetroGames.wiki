@@ -301,4 +301,12 @@ dead or alive (PlayStation1)，そう言えば，持ってなかった．
 
 <img src="https://pbs.twimg.com/media/G7BYM7fXcAARkJD?format=jpg&name=small" width=300 />
 
+### 2025-12-17
+
+ナムコのキャロット巣鴨店って，僕達の頃は，聖地🕋扱いだったけど．
+
+### 2025-12-18
+
+イーグレットツーミニ，買おうかな．スイッチ2もあるし，悩むけど．
+
 以上
