@@ -118,6 +118,12 @@ AtariのSuper Sprintという2D鳥瞰型レースゲームがあったので，1
 秋葉原のGIGO3号店で，スター・ウォーズ （アタリ/1983年）が，一瞬だけ動いてたことがありました．
 数プレイしました．今はありません．レトロゲームは，一期一会ですね．
 
+### 2025-12-24
+
+[シェリフ](https://x.com/AlsArcade/status/2003500976326738371)ですね(興奮気味)．
+
+<img src="https://pbs.twimg.com/media/G83dg5jWoAkNYMM?format=jpg&name=small" width=200 />
+
 ## 1980年代後半
 
 ### 地元/新宿: 1986年から1990年まで
@@ -213,6 +219,6 @@ AtariのSuper Sprintという2D鳥瞰型レースゲームがあったので，1
 飛翔鮫をプレイ．最も簡単な設定だったけど，2エリアでゲームオーバー．昔は1周できたのに．
 楽しい時間でした．
 
-<img src="https://pbs.twimg.com/media/Gnb4UvPasAE2h1l?format=jpg&name=small" width=300 />
+<img src="https://pbs.twimg.com/media/Gnb4UvPasAE2h1l?format=jpg&name=small" width=200 />
 
 以上
