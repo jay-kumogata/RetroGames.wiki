@@ -20,6 +20,12 @@
 
 オクトパス，お年玉🧧貯めて買った記憶です．Bモードは，999点いかず，ゲームの才能がないことを知りました．
 
+### 2025-12-01
+
+[なつかしい](https://x.com/loudscotsbloke/status/1995191618089992575)．
+
+<img src="https://pbs.twimg.com/media/G7BYM7fXcAARkJD?format=jpg&name=small" width=200 />
+
 ### 2025-12-30
 
 [LSIミサイルインベーダー](https://x.com/curry_oh/status/1703959308265042243)．
