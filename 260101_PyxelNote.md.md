@@ -13,4 +13,11 @@
 - [Pyxelによるゲーム開発記（2024年編）](240420_PyxelNote.md)
 - [Pyxelによるゲーム開発記（2025年編）](250101_PyxelNote.md)
 
+### 2026-01-02
+
+新年なので，新しいフォントでも作ろうかな．
+ロシア🇷🇺の[8セグメント](https://imgur.com/gallery/russian-8-segment-display-ebIgmsB)を参考にしてみようかな．
+
+<img src="https://i.imgur.com/ebIgmsB.png" width=400 />
+
 以上
