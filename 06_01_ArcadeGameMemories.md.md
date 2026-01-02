@@ -39,6 +39,8 @@
 
 これは絶対やるべき[ゲーム](https://twitter.com/SEGA_akiba3ac/status/1448857236340494339)です．SEGA/Gremlinの名作です．
 
+<img src="https://pbs.twimg.com/media/Fk7j2lEakAAvP4w?format=jpg&name=large" width=200 />
+
 ### 2022-11-03
 
 ミサイルコマンドとか，今考えると結構実用的なゲームなのかもしれません．
