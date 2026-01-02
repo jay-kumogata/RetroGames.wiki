@@ -29,7 +29,7 @@
 スペースインベーダーは，最初レバーで移動ではなくて，ボタンで移動となにかに書いてありました．
 [実機](https://twitter.com/sincespacies/status/1424943415364448256)は，初めてみました．
 
-<img src="https://pbs.twimg.com/media/E8Zqe-KVoAcZJ9m?format=jpg&name=900x900" width=300 />
+<img src="https://pbs.twimg.com/media/E8Zqe-KVoAcZJ9m?format=jpg&name=900x900" width=200 />
 
 ### 2021-08-17
 
