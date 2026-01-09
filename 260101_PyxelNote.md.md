@@ -24,4 +24,22 @@
 
 2011年頃から，ビデオゲーム🕹️の復刻について考えてみた．最初，誰も知らないChip8という通訳系を使って，ウイルスと闘うアマビエというゲームを作ってみた．それから，Pyxelを使って，昔のゲームを手動で変換してみたり．ただBASICとか機械語のゲームは，構造化もオブジェクト化もされておらず，Pythonに移すのは結構面倒ということだった．翻訳系を書くことも考えたが，構造化もオブジェクト化もされていないソースができるだけなので，躊躇していた．そんな時に，生成AIでコード変換できることを知り，目星いのは変換してみる．復刻というテーマもある程度完了してしまう．ということで，新年を迎えるにあたり，新しいテーマを設定した方がいいのかもしれない．年末に向けて，「記憶の復刻」をしていて，結構まとまりつつある．しばらくはこのテーマでいいかな．そのなかで，象徴的な実装を復刻するのが楽しいかも．LSIゲームとかは何もできてないし．スクランブルとかもありかも．
 
+### 2026-01-06
+
+年末に，アーケードアーカイブスで「スペースインベーダー」が配信されたのを見て，Pyxelでの実装を探しました．
+[1]に存在はしていたのですが，古くて動かなかったので，ソースコードを少しいじって，キャラクタは新しく作ることにしました．
+昔ドットを置いたギャラクシアンを縮小させて，使うことにしました．
+そして，[2]を参考にして，ショット音と爆発音を追加して，完成としました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/invaders/screenshots/invaders01.gif)
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/invaders/screenshots/invaders02.gif)
+
+また，[ここ](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.invaders.invaders&packages=numpy)
+から，ブラウザでも遊べます．
+
+参考文献
+
+- [1] [Python(Pyxel)でインベーダーゲームを作ってみた](https://tiratom.hatenablog.com/entry/2019/01/01/Pyxelでインベーダーゲームを作ってみた).
+- [2] [Pyxel BGMの再生](https://kinutani.hateblo.jp/entry/2023/02/05/215337).
+
 以上
