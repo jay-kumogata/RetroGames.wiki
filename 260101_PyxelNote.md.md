@@ -45,7 +45,8 @@
 ### 2026-01-11
 
 年始に作っていた「ロシア製8セグメントLED」を，少し作りました．
-AからLまでは，表示できるようになったので，githubの方にあげておきます．
+AからLまでは，表示できるようになったので，Githubの方にあげておきます．
+'D'が間違えています．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/russian8seg/screenshots/russian8seg01.png" width=300 />
 
