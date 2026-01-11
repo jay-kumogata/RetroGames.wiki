@@ -42,7 +42,7 @@
 - [1] [Python(Pyxel)でインベーダーゲームを作ってみた](https://tiratom.hatenablog.com/entry/2019/01/01/Pyxelでインベーダーゲームを作ってみた).
 - [2] [Pyxel BGMの再生](https://kinutani.hateblo.jp/entry/2023/02/05/215337).
 
-### 2026-01-11
+### 2026-01-10
 
 年始に作っていた「ロシア製8セグメントLED」を，少し作りました．
 AからLまでは，表示できるようになったので，Githubの方にあげておきます．
@@ -55,5 +55,11 @@ AからLまでは，表示できるようになったので，Githubの方にあ
 参考文献
 
 - [1] [ロシア語 8 セグメントディスプレイのデザイン](https://www.reddit.com/r/worldbuilding/comments/8887km/russian_8_segment_display_design/?tl=ja).
+
+### 2026-01-11
+
+MからXまで，表示できるようになりました．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/russian8seg/screenshots/russian8seg02.png" width=300 />
 
 以上
