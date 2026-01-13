@@ -66,6 +66,7 @@ MからXまで，表示できるようになりました．
 
 Yから0まで，表示できるようになりました．
 とりあえず，完成にしようかなと考えてます．
+今日は，眠いので，これでおしまいです．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/russian8seg/screenshots/russian8seg03.png" width=300 />
 
