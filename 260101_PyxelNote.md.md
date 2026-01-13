@@ -62,4 +62,11 @@ MからXまで，表示できるようになりました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/russian8seg/screenshots/russian8seg02.png" width=300 />
 
+### 2026-01-13
+
+Yから0まで，表示できるようになりました．
+とりあえず，完成にしようかなと考えてます．
+
+<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/russian8seg/screenshots/russian8seg03.png" width=300 />
+
 以上
