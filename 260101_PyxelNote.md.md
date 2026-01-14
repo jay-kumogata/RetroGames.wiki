@@ -70,4 +70,9 @@ Yから0まで，表示できるようになりました．
 
 <img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/russian8seg/screenshots/russian8seg03.png" width=300 />
 
+### 2026-01-14
+
+帰宅して，昨日の続きをしました．
+[ここ](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.russian8seg.russian8seg)から，表示できます．
+
 以上
