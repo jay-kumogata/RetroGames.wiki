@@ -75,4 +75,12 @@ Yから0まで，表示できるようになりました．
 帰宅して，昨日の続きをしました．
 [ここ](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.russian8seg.russian8seg)から，表示できます．
 
+### 2026-03-06
+
+Pyxelの進化をみていると，ピクセル期からポリゴン期へのゲーム機の進化が追体験できるかもしれません．
+
+### 2026-03-11
+
+Pyxelと生成AIで昔作れなかったゲームを作るのブームなのかもしれません．
+
 以上
