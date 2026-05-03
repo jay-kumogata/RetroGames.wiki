@@ -75,6 +75,22 @@ Yから0まで，表示できるようになりました．
 帰宅して，昨日の続きをしました．
 [ここ](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.RetroGames.pyxel.russian8seg.russian8seg)から，表示できます．
 
+### 2026-02-08
+
+年末に，アーケードアーカイブスで「スペースインベーダー」が配信されたので，Pyxelでの実装を探しました．
+[存在](https://tiratom.hatenablog.com/entry/2019/01/01/Pyxelでインベーダーゲームを作ってみた)
+はしていたのですが，古くて動かなかったので，コードを少しいじり，キャラクタは，昔ドットを置いたギャラクシアンを縮小させました．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/invaders/screenshots/invaders01.gif)
+
+そして，[リンク](https://kinutani.hateblo.jp/entry/2023/02/05/215337)
+を参考にして，ショット音と爆発音を追加して，完成としました．「スペースインベーダー」は，今遊んでも面白いです．
+
+![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/invaders/screenshots/invaders02.gif)
+
+また，[リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.RetroGames.pyxel.invaders.invaders&packages=numpy)
+から，ブラウザでも遊べます．
+
 ### 2026-03-06
 
 Pyxelの進化をみていると，ピクセル期からポリゴン期へのゲーム機の進化が追体験できるかもしれません．
