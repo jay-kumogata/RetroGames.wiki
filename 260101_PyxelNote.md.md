@@ -91,20 +91,4 @@ Yから0まで，表示できるようになりました．
 また，[リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.RetroGames.pyxel.invaders.invaders&packages=numpy)
 から，ブラウザでも遊べます．
 
-### 2026-03-06
-
-Pyxelの進化をみていると，ピクセル期からポリゴン期へのゲーム機の進化が追体験できるかもしれません．
-
-### 2026-03-11
-
-Pyxelと生成AIで昔作れなかったゲームを作るのブームなのかもしれません．
-
-### 2026-04-22
-
-メキシカンハットって，PC-6001とかだと，そんなに遅いんですね．Pythonだと，見えないくらい速いです．
-
-### 2026-05-07
-
-Exidyの[Circus](https://x.com/Honzinac_/status/953354145632849921)は，生成AIで，作れそうです．
-
 以上
