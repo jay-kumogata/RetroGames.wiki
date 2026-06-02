@@ -91,4 +91,9 @@ Yから0まで，表示できるようになりました．
 また，[リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.RetroGames.pyxel.invaders.invaders&packages=numpy)
 から，ブラウザでも遊べます．
 
+### 2026-05-31
+
+懐かしいゲームとデモの[作品リスト](https://github.com/jay-kumogata/RetroGames/)を整理しました．
+①PICO-8/Luaから移植(Ported from PICO-8/Lua)，②BASICから移植(Ported from BASIC)，③Pythonから移植(Ported from Python)，④Haskellから移植(Ported from Haskell)，⑤JavaScriptから移植(Ported from JavaScript)，⑥その他(Miscellaneous)の6種類に分類しました．
+
 以上
