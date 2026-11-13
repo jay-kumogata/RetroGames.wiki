@@ -96,4 +96,9 @@ Yから0まで，表示できるようになりました．
 懐かしいゲームとデモの[作品リスト](https://github.com/jay-kumogata/RetroGames/)を整理しました．
 ①PICO-8/Luaから移植(Ported from PICO-8/Lua)，②BASICから移植(Ported from BASIC)，③Pythonから移植(Ported from Python)，④Haskellから移植(Ported from Haskell)，⑤JavaScriptから移植(Ported from JavaScript)，⑥その他(Miscellaneous)の6種類に分類しました．
 
+### 2026-11-14
+
+懐かしいゲームとデモの[作品リスト](https://github.com/jay-kumogata/RetroGames/)を再整理しました．
+これまで通りのゲームとデモに再分類しました．
+
 以上
